@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "document": "industrial_design.md",
+  "researched_on": "2026-12-22",
+  "scope": "Official manufacturer evidence for industrial design; original V2 proposals are not verified product facts.",
+  "dimension_order": "length_width_height_mm",
+  "method_notes": [
+    "Manufacturer-published dimensions were not physically measured; width conventions may differ.",
+    "Embedded specification data was inspected where text-only page extraction omitted expandable specifications.",
+    "Announcement dates identify generations within the selected set, not the newest products available in 2026.",
+    "No prices or battery-runtime claims are carried into the V2 brief.",
+    "Only A03 relies on an official-domain search excerpt rather than a retrieved page body.",
+    "The G903 Bluetooth conclusion is an inference from documented supported interfaces, not an explicit no-Bluetooth statement."
+  ],
+  "sources": [
+    {
+      "id": "C01",
+      "publisher": "Corsair",
+      "title": "CORSAIR M75 and M75 WIRELESS: Everything you need to know",
+      "url": "https://www.corsair.com/us/en/explorer/gamer/mice/corsair-m75-and-m75-wireless-everything-you-need-to-know/",
+      "retrieved_on": "2026-12-22",
+      "access": "full_page",
+      "product": "M75 WIRELESS, not M75 AIR",
+      "facts": [
+        {"claim": "Published dimensions are 128 x 65 x 42 mm.", "value": [128, 65, 42], "locator": "M75 WIRELESS comparison-table column / Dimensions (L x W x H)"},
+        {"claim": "Connectivity includes 2.4 GHz SLIPSTREAM, Bluetooth 4.2 and USB Type-C.", "locator": "M75 WIRELESS comparison-table column / Connectivity"},
+        {"claim": "Lighting is 2-zone RGB.", "locator": "Comparison table / Lighting"},
+        {"claim": "Magnetic replacement caps allow any combination of four protruding or flush side buttons.", "quote": "make all four buttons poke out, or blend in with the surface", "locator": "Ambidextrous side-button discussion / replacement-button paragraph"}
+      ]
+    },
+    {
+      "id": "C02",
+      "publisher": "Corsair",
+      "title": "M75 WIRELESS manual",
+      "url": "https://www.corsair.com/us/en/explorer/gamer/mice/m75-wireless/",
+      "retrieved_on": "2026-12-22",
+      "access": "full_page",
+      "product": "M75 WIRELESS",
+      "facts": [
+        {"claim": "Four side controls are identified: left forward/back and right forward/back.", "locator": "Getting to know your mouse / labels K, L, M, N"},
+        {"claim": "The port and cable support charging and data; wired mode is documented.", "quote": "USB CHARGING/DATA PORT", "locator": "Control legend F and P; Charging the mouse; wired-mode configuration note"},
+        {"claim": "Side buttons can be removed and replaced with side-button covers on either flank.", "locator": "Swapping your side buttons"}
+      ]
+    },
+    {
+      "id": "C03",
+      "publisher": "Corsair",
+      "title": "CORSAIR Makes Another Leap in FPS Gaming Mice with New Additions to M75 Family",
+      "url": "https://www.corsair.com/newsroom/press-release/corsair-makes-another-leap-in-fps-gaming-mice-with-new-additions-to-m75-family",
+      "retrieved_on": "2026-12-22",
+      "published_on": "2024-02-29",
+      "access": "full_page",
+      "facts": [
+        {"claim": "M75 and M75 WIRELESS were announced with immediate availability on 2024-02-29.", "quote": "MILPITAS, CA, February 29, 2024", "locator": "Opening dateline and Availability, Warranty, and Pricing"},
+        {"claim": "The manufacturer describes true ambidextrous shape and swappable magnetic side buttons.", "locator": "Main announcement body / shape and side-button paragraph"}
+      ]
+    },
+    {
+      "id": "A01",
+      "publisher": "ASUS Republic of Gamers",
+      "title": "ROG Pugio II Gaming Mouse - Tech Specs",
+      "url": "https://rog.asus.com/mice-mouse-pads/mice/ambidextrous/rog-pugio-ii-model/spec/",
+      "retrieved_on": "2026-12-22",
+      "access": "full_page",
+      "facts": [
+        {"claim": "Published dimensions are L126 x W57 x H40 mm.", "value": [126, 57, 40], "locator": "Dimensions"},
+        {"claim": "Connectivity lists USB 2.0 Type-C to Type-A, Bluetooth 5.1 and RF 2.4 GHz.", "locator": "Connectivity"},
+        {"claim": "Shape is classified as ambidextrous.", "locator": "Shape"}
+      ]
+    },
+    {
+      "id": "A02",
+      "publisher": "ASUS Republic of Gamers",
+      "title": "ROG Pugio II - Features (United Kingdom)",
+      "url": "https://rog.asus.com/uk/mice-mouse-pads/mice/ambidextrous/rog-pugio-ii-model/",
+      "retrieved_on": "2026-12-22",
+      "access": "full_page",
+      "facts": [
+        {"claim": "Configurable magnetic buttons are present on both flanks, with up to four side buttons or none.", "quote": "Configurable magnetic buttons on both flanks", "locator": "Configurable Magnetic Side Buttons"},
+        {"claim": "ASUS describes an upgraded flatter, more ergonomic side-button finish.", "locator": "Configurable Magnetic Side Buttons"},
+        {"claim": "Three RGB zones are specified for Pugio II.", "quote": "3 zones RGB", "locator": "Compare ROG Pugio Series / Pugio II column / RGB Lighting; do not mix with original Pugio column"},
+        {"claim": "Wired USB, 2.4 GHz and Bluetooth LE modes are documented.", "locator": "Tri-Mode Connectivity"}
+      ],
+      "access_notes": "The global features URL returned HTTP 504; the official UK regional features page was successfully retrieved."
+    },
+    {
+      "id": "A03",
+      "publisher": "ASUS Republic of Gamers",
+      "title": "The ROG Pugio II is an upgraded go-anywhere, do-anything gaming mouse",
+      "url": "https://rog.asus.com/us/articles/the-rog-pugio-ii-is-an-upgraded-go-anywhere-do-anything-gaming-mouse/",
+      "retrieved_on": "2026-12-22",
+      "published_on": "2020-01-06",
+      "access": "official_search_excerpt_only",
+      "facts": [
+        {"claim": "The indexed ASUS announcement is dated Jan 06, 2020.", "quote": "Jan 06, 2020", "locator": "Official-domain search-result excerpt", "verification": "partial: search excerpt; page body unavailable"}
+      ],
+      "access_notes": "Direct fetch returned HTTP 504 for this article and regional/category-path variants. Date supports generation classification only."
+    },
+    {
+      "id": "L01",
+      "publisher": "Logitech G",
+      "title": "G903 LIGHTSPEED Wireless Gaming Mouse with HERO sensor",
+      "url": "https://www.logitechg.com/en-us/shop/p/g903-hero-wireless-gaming-mouse",
+      "retrieved_on": "2026-12-22",
+      "access": "full_html_including_embedded_specification_data",
+      "product": "Current G903 HERO product listing; not G903 SE",
+      "facts": [
+        {"claim": "Published dimensions are length 130, width 67, height 40 mm.", "value": [130, 67, 40], "locator": "Embedded productDimensions.specs.spec: Length, Width, Height"},
+        {"claim": "The design is ambidextrous and side buttons are removable.", "locator": "Embedded inRiverTechSpecs.generalspecifications: Right- or left-handed ambidextrous design; Removable side buttons"},
+        {"claim": "The package supplies two left and two right optional side buttons, plus one cover for each flank.", "quote": "Optional side buttons (2x left, 2x right)", "locator": "Embedded packageContents.row"},
+        {"claim": "LIGHTSPEED wireless, USB receiver and USB charging/data cable are specified.", "locator": "Embedded inRiverTechSpecs.responsiveness / Wireless technology; packageContents.row"}
+      ],
+      "inferences": [
+        {"claim": "Do not count G903 as Bluetooth-capable or tri-mode: the reviewed official specification supports LIGHTSPEED receiver and USB, with no Bluetooth interface documented.", "basis": "Supported-interface specification and package contents; L02 confirms receiver setup and cable data for the related SE variant.", "limitation": "No explicit manufacturer sentence stating no Bluetooth was retrieved. Absence from the supported-interface list is labeled as inference, not direct quotation."}
+      ]
+    },
+    {
+      "id": "L02",
+      "publisher": "Logitech G",
+      "title": "G903 SE LIGHTSPEED Wireless Gaming Mouse - Setup Guide",
+      "url": "https://www.logitech.com/assets/65843/g903-lightspeed-wireless-gaming-mouse-qsg.pdf",
+      "retrieved_on": "2026-12-22",
+      "access": "pdf_text",
+      "product": "G903 SE, as identified on PDF cover",
+      "facts": [
+        {"claim": "Receiver setup and wired data-over-cable operation are documented for G903 SE.", "locator": "Printed English pages 3-4 and 8", "quote": "Your mouse will operate in data-over-cable mode whenever it is plugged in directly to a PC"},
+        {"claim": "Magnetic replaceable buttons/caps support left-handed, right-handed, no-button and full-button arrangements.", "locator": "Printed English page 5 / Button configurations"},
+        {"claim": "Control legend identifies back/forward controls on both flanks.", "locator": "Printed English page 6 / 11 fully programmable buttons"}
+      ],
+      "limitations": ["SE guide corroborates control-layout principles only; do not transfer its battery capacity, runtime, software or sensor specifications to G903 HERO."]
+    },
+    {
+      "id": "L03",
+      "publisher": "Logitech Investor Relations",
+      "title": "Logitech G Expands HERO 16K Sensor to New Line-Up of Gaming Mice",
+      "url": "https://ir.logitech.com/news/news-details/2019/Logitech-G-Expands-HERO-16K-Sensor-to-New-Line-Up-of-Gaming-Mice/default.aspx",
+      "retrieved_on": "2026-12-22",
+      "published_on": "2019-06-11",
+      "access": "full_page",
+      "facts": [
+        {"claim": "The G903 HERO sensor refresh was announced on June 11, 2019.", "quote": "June 11, 2019", "locator": "Article dateline and announcement of the G903, G703 and G403 HERO additions"}
+      ],
+      "limitations": ["This is the HERO refresh date, not the original G903 launch date or the date of the current 25K sensor designation."]
+    },
+    {
+      "id": "R01",
+      "publisher": "Razer",
+      "title": "Razer Cobra Pro",
+      "url": "https://www.razer.com/gaming-mice/razer-cobra-pro",
+      "retrieved_on": "2026-12-22",
+      "access": "full_html_including_embedded_specification_data",
+      "facts": [
+        {"claim": "Published dimensions are 119.6 x 62.5 x 38.1 mm.", "value": [119.6, 62.5, 38.1], "locator": "Embedded mice-mice-specifications.size / Size featureValues: Length, Width, Height"},
+        {"claim": "Razer classifies the form as right-handed symmetrical, not true bilateral control ambidexterity.", "quote": "right-handed symmetrical compact form factor", "locator": "FAQ / What is the form factor of the Razer Cobra Pro?; embedded Form Factor specification"},
+        {"claim": "Connectivity includes HyperSpeed Wireless 2.4 GHz, Bluetooth and wired USB Type-C cable.", "locator": "Embedded mice-mice-specifications.connectivity / Connectivity; main-page connectivity section"},
+        {"claim": "Lighting has 11 individually programmable zones and underglow.", "quote": "11 individually programmable lighting zones", "locator": "Product introduction and Chroma underglow section"},
+        {"claim": "USB Type-C recharging is documented.", "locator": "Razer HyperSpeed Wireless, Bluetooth, Wired section"}
+      ]
+    },
+    {
+      "id": "R02",
+      "publisher": "Razer Newsroom",
+      "title": "The Razer Cobra Pro and Razer Cobra emerge - a distinct new mouse line that's perfect for play",
+      "url": "https://www.razer.com/newsroom/product-news/the-razer-cobra-pro-and-razer-cobra-emerge-a-distinct-new-mouse-line-thats-perfect-for-play",
+      "retrieved_on": "2026-12-22",
+      "published_on": "2023-06-29",
+      "access": "full_page",
+      "facts": [
+        {"claim": "The Cobra line, including Cobra Pro, was announced June 29, 2023.", "quote": "June 29, 2023", "locator": "Article byline / Razer PR"}
+      ]
+    }
+  ],
+  "original_v2_proposals": {
+    "evidence_status": "Original design targets only; no V2 CAD, ergonomic, RF, electrical or manufacturing verification performed.",
+    "concept": "split-arc monocoque",
+    "envelope_mm": [124, 66, 40],
+    "symmetry_plane": "X=0",
+    "crown_xyz_mm": [0, -8, 40],
+    "grip_width_mm_at_y0_z16": 58,
+    "side_buttons_per_flank": 2,
+    "top_dpi_button_behind_wheel": true,
+    "visible_light_paths": {"side_arcs": 2, "rear_halo": 1, "nominal_width_mm": 1.2},
+    "required_transports": ["Bluetooth", "2.4 GHz receiver", "USB-C wired data and charging"],
+    "detail_location": "industrial_design.md sections 2-3",
+    "ownership": "Only industrial_design.md and sources.json; no wireless-agent files edited."
+  }
+}

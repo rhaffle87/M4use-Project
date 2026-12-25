@@ -1,0 +1,318 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T19:24:10",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-SBU1-PadA8))",
+            "items": [
+                {
+                    "description": "Pad A8 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 98.75,
+                        "y": 50.195
+                    },
+                    "uuid": "925fbb88-0814-40cc-84d3-0e0dc6593354"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-SBU2-PadB8))",
+            "items": [
+                {
+                    "description": "Pad B8 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 101.75,
+                        "y": 50.195
+                    },
+                    "uuid": "0cc41ea7-26de-4f89-b770-88e8dbd6122a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO21-Pad32))",
+            "items": [
+                {
+                    "description": "Pad 32 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 119.4
+                    },
+                    "uuid": "269bc5f9-88fd-4999-a100-f2497b499c38"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO22-Pad34))",
+            "items": [
+                {
+                    "description": "Pad 34 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 118.6
+                    },
+                    "uuid": "67a54223-0b73-4fcb-8325-946753338c43"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO23-Pad35))",
+            "items": [
+                {
+                    "description": "Pad 35 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 118.2
+                    },
+                    "uuid": "6aa48491-c252-4f3b-9150-8a06d4e06b28"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO24-Pad36))",
+            "items": [
+                {
+                    "description": "Pad 36 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 117.8
+                    },
+                    "uuid": "d0c4b628-380e-482d-bfe6-4b38907b50d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO25-Pad37))",
+            "items": [
+                {
+                    "description": "Pad 37 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 117.4
+                    },
+                    "uuid": "49300955-385f-4f3f-bc9e-e81d84f84c42"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO27{slash}ADC1-Pad39))",
+            "items": [
+                {
+                    "description": "Pad 39 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 116.6
+                    },
+                    "uuid": "90d5480f-4998-43c9-9623-2aca8cd9c524"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO28{slash}ADC2-Pad40))",
+            "items": [
+                {
+                    "description": "Pad 40 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 116.2
+                    },
+                    "uuid": "701b4470-9da6-4a11-b62f-ec4b6c7bd975"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-GPIO29{slash}ADC3-Pad41))",
+            "items": [
+                {
+                    "description": "Pad 41 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 103.4375,
+                        "y": 115.8
+                    },
+                    "uuid": "80f1fe28-bc99-4d1b-94b8-69e3c3dd7e6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC1-Pad1))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of U5",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 93.77
+                    },
+                    "uuid": "00ec20de-2faf-45d2-9658-2615035ddf1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC2-Pad2))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [<no net>] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 95.55
+                    },
+                    "uuid": "50f96299-2f4a-4d1d-9b08-b98adeeaea9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC6-Pad6))",
+            "items": [
+                {
+                    "description": "PTH pad 6 [<no net>] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 102.67
+                    },
+                    "uuid": "95c800dc-73b1-4293-ade3-6ff31bdcf07f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC14-Pad14))",
+            "items": [
+                {
+                    "description": "PTH pad 14 [<no net>] of U5",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 97.33
+                    },
+                    "uuid": "0df5f009-86a5-4a49-b326-69198536bc67"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC16-Pad16))",
+            "items": [
+                {
+                    "description": "PTH pad 16 [<no net>] of U5",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 93.77
+                    },
+                    "uuid": "33c02f5e-d598-4175-bf27-bdd03240b787"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW1-NC-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of SW1",
+                    "pos": {
+                        "x": 82.5,
+                        "y": 59.92
+                    },
+                    "uuid": "41b3da4e-c12b-495d-92d8-7b6acd528343"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW2-NC-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of SW2",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 59.92
+                    },
+                    "uuid": "efaa088e-3162-445a-96b9-2cb5c1a1d2d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U3-NC-Pad4))",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U3 on F.Cu",
+                    "pos": {
+                        "x": 115.7375,
+                        "y": 115.75
+                    },
+                    "uuid": "85eeb39c-1018-4a75-912f-c554fed4b30a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U4-NC-Pad4))",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U4 on F.Cu",
+                    "pos": {
+                        "x": 84.3375,
+                        "y": 100.95
+                    },
+                    "uuid": "b93e93c8-6f55-4939-91e2-6d762170d9f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "mouse_electronics.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 46.15
+                    },
+                    "uuid": "5e861f2d-1def-4b89-aa29-d606e611d31c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

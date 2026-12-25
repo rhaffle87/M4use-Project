@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "PROVISIONAL_KEEPOUTS_NOT_ROUTED_PARTS",
+  "units": "mm",
+  "axes": {"x": "left/right; positive right", "y": "positive cable nose", "z": "up"},
+  "origin": "optical axis XY; parent chassis Z datum",
+  "external_target_LWH": [124, 66, 40],
+  "lens_bottom_target_z": 2.4,
+  "possible_radio_zone": {"min": [5, 2, 6.6], "max": [21, 20, 12]},
+  "boxes": [
+    {"id": "main_pcb", "kind": "parent_allocation", "min": [-22, -18, 5], "max": [22, 55, 6.6]},
+    {"id": "battery", "kind": "parent_keepout_not_cell_spec", "min": [-13.5, -48, 10], "max": [13.5, -12, 17]},
+    {"id": "sensor", "kind": "parent_unqualified_sensor_allocation", "min": [-5.45, -8.1, 6.6], "max": [5.45, 8.1, 11.6]},
+    {"id": "side_pcb_left", "kind": "parent_allocation", "min": [-24.6, -14, 13], "max": [-23, 24, 25]},
+    {"id": "side_pcb_right", "kind": "parent_allocation", "min": [23, -14, 13], "max": [24.6, 24, 25]},
+    {"id": "wheel_swept_bbox", "kind": "bbox_of_parent_wheel_not_supports", "min": [-3.7, 31, 16], "max": [3.7, 51, 36]},
+    {"id": "radio_body_candidate", "kind": "verified_module_size_unqualified_placement", "part": "Raytac MDBT50Q-1MV2", "min": [7, 2, 6.6], "max": [17.5, 17.5, 8.65], "source": "S02", "antenna_orientation": "not qualified; must follow manufacturer drawing"},
+    {"id": "rf_exploration_halo", "kind": "assumed_space_claim_not_vendor_keepout", "min": [2, -3, 6.6], "max": [22.5, 22.5, 18.65], "reason": "5 mm XY around full module and 10 mm above; exploratory only; known sensor conflict"},
+    {"id": "power_circuit_allocation", "kind": "proposed_circuit_area_not_package", "min": [-21, 2, 6.6], "max": [-6, 20, 10.6]},
+    {"id": "usb_nose_allocation", "kind": "proposed_space_not_connector_spec", "min": [-6, 48, 5], "max": [6, 58, 11]}
+  ],
+  "controls": {
+    "wheel": {"center": [0, 41, 26], "axis": "X", "outer_diameter": 20, "width": 7.4},
+    "dpi": {"center_target": [0, 15, 36], "z_is_approximate": true},
+    "side_caps": {"y_centers": [-4, 14], "z_center": 20, "outer_x_targets": [-32, 32], "x_is_approximate": true}
+  },
+  "mounting_holes": "not assigned; do not reuse canonical board hole coordinates",
+  "known_conflicts": [
+    {"a": "rf_exploration_halo", "b": "sensor", "expected_aabb_overlap_mm3": 191.475, "disposition": "OPEN_RF_FLOORPLAN_BLOCKER_not_accepted_interference"}
+  ],
+  "intentional_allocation_overlaps": [
+    {"a": "rf_exploration_halo", "b": "radio_body_candidate", "reason": "reservation intentionally contains module body; not two physical solids"},
+    {"a": "main_pcb", "b": "usb_nose_allocation", "reason": "unqualified connector circuit/mating reservation includes PCB volume; not a fitted connector"}
+  ],
+  "unqualified": ["antenna copper and metal clearances", "optical lens stack", "switch actuators and travel", "wheel supports and encoder height", "battery cell and connector", "PCB routing and mounting", "USB receptacle"]
+}

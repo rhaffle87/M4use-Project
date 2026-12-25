@@ -1,0 +1,15 @@
+Observed host-test record, 2026-12-22 (not an embedded build)
+
+Compiler: GNU C 15.2.0 (Windows MinGW)
+Configuration: CMake Release, C11, warnings as errors
+Build directory: E:/Temp/opencode/mouse-v2-research/host-build
+Command: ctest --test-dir E:/Temp/opencode/mouse-v2-research/host-build --output-on-failure --verbose
+
+Captured test stdout:
+PASS: 1675 checks; DPI indices 0..255 and full cycle; 3 hand modes x 256 masks; 3 preferences x 32 link states; invalid enums
+
+CTest outcome: 1/1 mouse_policy passed; 100% tests passed; 0 tests failed.
+Original CTest log: E:/Temp/opencode/mouse-v2-research/host-build/Testing/Temporary/LastTest.log
+
+This record covers the portable policy only. No sensor, charger, USB stack,
+BLE/ESB stack, firmware image or physical mouse/receiver was exercised.

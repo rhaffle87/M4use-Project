@@ -1,0 +1,72 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T10:23:49",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def",
+            "violations": []
+        },
+        {
+            "path": "/01_USB_C/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/34348a1b-a2a8-4485-b576-5ee99943ad7f",
+            "violations": []
+        },
+        {
+            "path": "/02_MCU_RF/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/b53f1702-3332-4684-88a9-1400ca6cd531",
+            "violations": []
+        },
+        {
+            "path": "/03_Optical_Sensor/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/6d9ccf84-27a4-4dcd-801d-ed00a2d54490",
+            "violations": []
+        },
+        {
+            "path": "/04_Mouse_Buttons_DPI/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/124431ce-905c-48b6-881d-07a3954cda1c",
+            "violations": []
+        },
+        {
+            "path": "/05_Scroll_Encoder_RGB/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/17e932d3-f828-41eb-9443-7022b2607671",
+            "violations": []
+        },
+        {
+            "path": "/06_Power_Charger_LiPo/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/3d1553a3-4a47-4bd3-9f4c-f649fd3f6614",
+            "violations": []
+        },
+        {
+            "path": "/07_Programming_Debug/",
+            "uuid_path": "/127a3353-6bcd-40aa-ba04-63d796373def/e031576e-5d01-4526-8d5f-31be70d693b1",
+            "violations": []
+        }
+    ],
+    "source": "mouse_v2_electronics.kicad_sch"
+}

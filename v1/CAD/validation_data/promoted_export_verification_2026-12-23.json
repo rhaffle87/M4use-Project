@@ -1,0 +1,280 @@
+{
+  "promoted_master_sc": {
+    "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\CAD\\mouse_master.sc",
+    "sha256": "1293529904ed7a9f1fa2825df6d9148241a02ad895fa97b97f522c81ba0060f8",
+    "bytes": 9511604,
+    "source_candidate": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\CAD\\validation_data\\v1_construction_2026-12-22\\dependency_repair_02\\mouse_master_construction_candidate.sc"
+  },
+  "step_exports": {
+    "mouse_assembly.step": {
+      "bytes": 4539914,
+      "sha256": "825be694343473a85ca2be968a1ef7bc1756b3ed54108f7f2df482ed0da5205b",
+      "warnings": []
+    },
+    "mouse_upper_shell.step": {
+      "bytes": 2214581,
+      "sha256": "fc29bdb48ab4eae386035a5eb8e29bc18727c76e9df1ca9efceec9cf82ca5ae5",
+      "warnings": []
+    },
+    "mouse_lower_chassis.step": {
+      "bytes": 663323,
+      "sha256": "9e1b3d5779824bbd76a29f53c2bd66b8b113e956ab3ab3d77dfdbe0f2a1929dd",
+      "warnings": []
+    },
+    "mouse_buttons.step": {
+      "bytes": 959774,
+      "sha256": "58cf0862f17658c923fa16f881b4af84ad4695af307730997fd0d05136b17bd1",
+      "warnings": []
+    },
+    "mouse_scroll_wheel.step": {
+      "bytes": 277096,
+      "sha256": "1fb18d4036417cd9d4aff76cb7e86b2869fb5193207de15b61c0b770d8384e1b",
+      "warnings": []
+    }
+  },
+  "stl_reports": {
+    "mouse_lower_chassis.stl": {
+      "file": "mouse_lower_chassis.stl",
+      "bytes": 793584,
+      "triangles": 15870,
+      "byte_exact": true,
+      "bbox_min": [
+        -31.0507,
+        -61.0,
+        0.0
+      ],
+      "bbox_max": [
+        32.8476,
+        61.0,
+        7.0
+      ],
+      "bed_ready": true
+    },
+    "mouse_upper_shell.stl": {
+      "file": "mouse_upper_shell.stl",
+      "bytes": 1863984,
+      "triangles": 37278,
+      "byte_exact": true,
+      "bbox_min": [
+        -32.1769,
+        -61.0,
+        0.0
+      ],
+      "bbox_max": [
+        34.0924,
+        61.0,
+        35.0342
+      ],
+      "bed_ready": true
+    },
+    "mouse_buttons.stl": {
+      "file": "mouse_buttons.stl",
+      "bytes": 1866084,
+      "triangles": 37320,
+      "byte_exact": true,
+      "bbox_min": [
+        -48.7279,
+        -11.2,
+        0.0011
+      ],
+      "bbox_max": [
+        31.8075,
+        61.0,
+        18.5334
+      ],
+      "bed_ready": true
+    },
+    "mouse_scroll_wheel.stl": {
+      "file": "mouse_scroll_wheel.stl",
+      "bytes": 2122884,
+      "triangles": 42456,
+      "byte_exact": true,
+      "bbox_min": [
+        -12.429,
+        14.2,
+        0.0
+      ],
+      "bbox_max": [
+        32.4,
+        42.0,
+        17.5473
+      ],
+      "bed_ready": true
+    }
+  },
+  "threemf_report": {
+    "file": "mouse_parts.3mf",
+    "bytes": 1946601,
+    "objects": [
+      {
+        "name": "lower_chassis",
+        "vertices": 7929,
+        "triangles": 15874,
+        "bbox_min": [
+          -73.0507,
+          -61.0,
+          0.0
+        ],
+        "bbox_max": [
+          -9.1524,
+          61.0,
+          7.0
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "upper_shell",
+        "vertices": 18790,
+        "triangles": 37604,
+        "bbox_min": [
+          9.8231,
+          -61.0,
+          0.0
+        ],
+        "bbox_max": [
+          76.0924,
+          61.0,
+          35.0378
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_left",
+        "vertices": 5795,
+        "triangles": 11590,
+        "bbox_min": [
+          85.3531,
+          -7.2,
+          0.005
+        ],
+        "bbox_max": [
+          109.4,
+          43.0,
+          18.5334
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_right",
+        "vertices": 5314,
+        "triangles": 10628,
+        "bbox_min": [
+          122.5833,
+          -7.2,
+          0.0019
+        ],
+        "bbox_max": [
+          147.8074,
+          43.0,
+          17.5845
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_back",
+        "vertices": 3629,
+        "triangles": 7254,
+        "bbox_min": [
+          113.5416,
+          -56.2,
+          0.0022
+        ],
+        "bbox_max": [
+          121.087,
+          -42.8,
+          9.1398
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_fwd",
+        "vertices": 3855,
+        "triangles": 7706,
+        "bbox_min": [
+          113.2721,
+          -41.0,
+          0.002
+        ],
+        "bbox_max": [
+          119.8469,
+          -28.0,
+          6.8291
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "scroll_wheel",
+        "vertices": 19168,
+        "triangles": 38356,
+        "bbox_min": [
+          103.571,
+          43.0,
+          0.0008
+        ],
+        "bbox_max": [
+          128.429,
+          67.0,
+          17.5473
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "scroll_cradle",
+        "vertices": 2046,
+        "triangles": 4092,
+        "bbox_min": [
+          146.6,
+          39.2,
+          0.0
+        ],
+        "bbox_max": [
+          152.4,
+          57.7,
+          13.6498
+        ],
+        "bed_ready": true
+      }
+    ],
+    "all_bed_ready": true
+  },
+  "solidcraft_export_replies": {
+    "mouse_lower_chassis.stl": {
+      "bytes": 793584,
+      "format": "StlBinary",
+      "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\Manufacturing\\mouse_lower_chassis.stl"
+    },
+    "mouse_upper_shell.stl": {
+      "bytes": 1863984,
+      "format": "StlBinary",
+      "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\Manufacturing\\mouse_upper_shell.stl",
+      "warning_count": 9,
+      "warnings": [
+        "9 faces short of the 25\u00b0 asked (stopped by: Points, Rounds, Crowded, Corner); the sharpest: smallest angle 0.00\u00b0 (\"upper_shell\": face 1); bodies: \"upper_shell\" (9)"
+      ]
+    },
+    "mouse_buttons.stl": {
+      "bytes": 1866084,
+      "format": "StlBinary",
+      "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\Manufacturing\\mouse_buttons.stl",
+      "warning_count": 12,
+      "warnings": [
+        "12 faces short of the 25\u00b0 asked (stopped by: Corner, Points, Rounds, Crowded); the sharpest: smallest angle 0.00\u00b0 (\"btn_left\": face 2); bodies: \"btn_left\" (3), \"btn_right\" (5), \"btn_side_fwd\" (4)"
+      ]
+    },
+    "mouse_scroll_wheel.stl": {
+      "bytes": 2122884,
+      "format": "StlBinary",
+      "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\Manufacturing\\mouse_scroll_wheel.stl"
+    },
+    "mouse_parts.3mf": {
+      "bytes": 1946601,
+      "format": "ThreeMf",
+      "path": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\Manufacturing\\mouse_parts.3mf",
+      "warning_count": 21,
+      "warnings": [
+        "21 faces short of the 25\u00b0 asked (stopped by: Points, Rounds, Crowded, Corner); the sharpest: smallest angle 0.00\u00b0 (\"upper_shell\": face 1); bodies: \"upper_shell\" (9), \"btn_left\" (3), \"btn_right\" (5), \"btn_side_fwd\" (4)"
+      ]
+    }
+  },
+  "elapsed_s": 60.4
+}

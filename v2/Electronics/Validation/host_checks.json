@@ -1,0 +1,613 @@
+{
+  "generated_utc": "2026-12-22T15:31:52.430330+00:00",
+  "status": "FAIL",
+  "meaning": "bookkeeping/arithmetic pass only, NOT electronics or CAD qualification",
+  "checks": [
+    {
+      "name": "unique allocation IDs",
+      "status": "PASS",
+      "actual": 10,
+      "expected": 10,
+      "units": ""
+    },
+    {
+      "name": "all boxes have positive XYZ extent",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "provisional status",
+      "status": "PASS",
+      "actual": "PROVISIONAL_KEEPOUTS_NOT_ROUTED_PARTS",
+      "expected": "PROVISIONAL_KEEPOUTS_NOT_ROUTED_PARTS",
+      "units": ""
+    },
+    {
+      "name": "parent datum: main_pcb",
+      "status": "PASS",
+      "actual": [
+        [
+          -22,
+          -18,
+          5
+        ],
+        [
+          22,
+          55,
+          6.6
+        ]
+      ],
+      "expected": [
+        [
+          -22,
+          -18,
+          5
+        ],
+        [
+          22,
+          55,
+          6.6
+        ]
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "parent datum: battery",
+      "status": "PASS",
+      "actual": [
+        [
+          -13.5,
+          -48,
+          10
+        ],
+        [
+          13.5,
+          -12,
+          17
+        ]
+      ],
+      "expected": [
+        [
+          -13.5,
+          -48,
+          10
+        ],
+        [
+          13.5,
+          -12,
+          17
+        ]
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "parent datum: sensor",
+      "status": "PASS",
+      "actual": [
+        [
+          -5.45,
+          -8.1,
+          6.6
+        ],
+        [
+          5.45,
+          8.1,
+          11.6
+        ]
+      ],
+      "expected": [
+        [
+          -5.45,
+          -8.1,
+          6.6
+        ],
+        [
+          5.45,
+          8.1,
+          11.6
+        ]
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "parent datum: side_pcb_left",
+      "status": "PASS",
+      "actual": [
+        [
+          -24.6,
+          -14,
+          13
+        ],
+        [
+          -23,
+          24,
+          25
+        ]
+      ],
+      "expected": [
+        [
+          -24.6,
+          -14,
+          13
+        ],
+        [
+          -23,
+          24,
+          25
+        ]
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "parent datum: side_pcb_right",
+      "status": "PASS",
+      "actual": [
+        [
+          23,
+          -14,
+          13
+        ],
+        [
+          24.6,
+          24,
+          25
+        ]
+      ],
+      "expected": [
+        [
+          23,
+          -14,
+          13
+        ],
+        [
+          24.6,
+          24,
+          25
+        ]
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "dimensions: main_pcb",
+      "status": "PASS",
+      "actual": [
+        44,
+        73,
+        1.5999999999999996
+      ],
+      "expected": [
+        44,
+        73,
+        1.6
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "dimensions: battery",
+      "status": "PASS",
+      "actual": [
+        27.0,
+        36,
+        7
+      ],
+      "expected": [
+        27,
+        36,
+        7
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "dimensions: radio_body_candidate",
+      "status": "PASS",
+      "actual": [
+        10.5,
+        15.5,
+        2.0500000000000007
+      ],
+      "expected": [
+        10.5,
+        15.5,
+        2.05
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "module body inside possible radio zone",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "module body above allocated board XY",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "radio inner X exceeds 6.5 mm guard",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "module-to-sensor X gap",
+      "status": "PASS",
+      "actual": 1.5499999999999998,
+      "expected": 1.55,
+      "units": "mm"
+    },
+    {
+      "name": "board-top to battery keepout gap",
+      "status": "PASS",
+      "actual": 3.4000000000000004,
+      "expected": 3.4,
+      "units": "mm"
+    },
+    {
+      "name": "lens-bottom target only",
+      "status": "PASS",
+      "actual": 2.4,
+      "expected": 2.4,
+      "units": "mm"
+    },
+    {
+      "name": "external LWH target only",
+      "status": "PASS",
+      "actual": [
+        124,
+        66,
+        40
+      ],
+      "expected": [
+        124,
+        66,
+        40
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "wheel center",
+      "status": "PASS",
+      "actual": [
+        0,
+        41,
+        26
+      ],
+      "expected": [
+        0,
+        41,
+        26
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "wheel OD and width",
+      "status": "PASS",
+      "actual": [
+        20,
+        7.4
+      ],
+      "expected": [
+        20,
+        7.4
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "DPI center target only",
+      "status": "PASS",
+      "actual": [
+        0,
+        15,
+        36
+      ],
+      "expected": [
+        0,
+        15,
+        36
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "side controls: two per flank",
+      "status": "PASS",
+      "actual": [
+        [
+          -4,
+          14
+        ],
+        [
+          -32,
+          32
+        ],
+        20
+      ],
+      "expected": [
+        [
+          -4,
+          14
+        ],
+        [
+          -32,
+          32
+        ],
+        20
+      ],
+      "units": "mm"
+    },
+    {
+      "name": "wheel axle above board",
+      "status": "PASS",
+      "actual": 19.4,
+      "expected": 19.4,
+      "units": "mm"
+    },
+    {
+      "name": "DPI target above board",
+      "status": "PASS",
+      "actual": 29.4,
+      "expected": 29.4,
+      "units": "mm"
+    },
+    {
+      "name": "all 45 allocation-box pairs accounted for",
+      "status": "PASS",
+      "actual": [
+        [
+          "main_pcb",
+          "usb_nose_allocation"
+        ],
+        [
+          "radio_body_candidate",
+          "rf_exploration_halo"
+        ],
+        [
+          "rf_exploration_halo",
+          "sensor"
+        ]
+      ],
+      "expected": [
+        [
+          "main_pcb",
+          "usb_nose_allocation"
+        ],
+        [
+          "radio_body_candidate",
+          "rf_exploration_halo"
+        ],
+        [
+          "rf_exploration_halo",
+          "sensor"
+        ]
+      ],
+      "units": ""
+    },
+    {
+      "name": "declared RF exploration conflict volume (NOT clearance pass)",
+      "status": "PASS",
+      "actual": 191.47500000000002,
+      "expected": 191.475,
+      "units": "mm^3"
+    },
+    {
+      "name": "RF halo extends past right board edge",
+      "status": "PASS",
+      "actual": 0.5,
+      "expected": 0.5,
+      "units": "mm"
+    },
+    {
+      "name": "application GPIO count",
+      "status": "PASS",
+      "actual": 35,
+      "expected": 35,
+      "units": ""
+    },
+    {
+      "name": "reserved GPIO count",
+      "status": "PASS",
+      "actual": 3,
+      "expected": 3,
+      "units": ""
+    },
+    {
+      "name": "unique allocated GPIO",
+      "status": "PASS",
+      "actual": 38,
+      "expected": 38,
+      "units": ""
+    },
+    {
+      "name": "unique module pads",
+      "status": "PASS",
+      "actual": 42,
+      "expected": 42,
+      "units": ""
+    },
+    {
+      "name": "GPIO-to-module pad mapping",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "fast signals avoid restricted GPIO",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "units": ""
+    },
+    {
+      "name": "dedicated USB/SWD pad mapping",
+      "status": "PASS",
+      "actual": {
+        "SWDIO": "51",
+        "SWDCLK": "53",
+        "USB_DM": "34",
+        "USB_DP": "35"
+      },
+      "expected": {
+        "SWDIO": "51",
+        "SWDCLK": "53",
+        "USB_DM": "34",
+        "USB_DP": "35"
+      },
+      "units": ""
+    },
+    {
+      "name": "unassigned GPIO count (includes two NFC configurable pads)",
+      "status": "PASS",
+      "actual": 10,
+      "expected": 10,
+      "units": ""
+    },
+    {
+      "name": "charge bound is below proposed 167 mA ceiling",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "340 mAh qualification floor allows <=0.5C",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "units": ""
+    },
+    {
+      "name": "LP5018 nominal channel current",
+      "status": "PASS",
+      "actual": 5.0,
+      "expected": 5,
+      "units": "mA"
+    },
+    {
+      "name": "six RGB emitters nominal full-white LED current",
+      "status": "PASS",
+      "actual": 90.0,
+      "expected": 90,
+      "units": "mA"
+    },
+    {
+      "name": "converter design-budget margin",
+      "status": "PASS",
+      "actual": 25,
+      "expected": 25,
+      "units": "mA"
+    },
+    {
+      "name": "local Markdown links exist (not external URL verification)",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "units": ""
+    },
+    {
+      "name": "canonical snapshot file contents unchanged",
+      "status": "PASS",
+      "actual": [
+        [],
+        []
+      ],
+      "expected": [
+        [],
+        []
+      ],
+      "units": ""
+    },
+    {
+      "name": "canonical directory membership unchanged",
+      "status": "FAIL",
+      "actual": {
+        "added_count": 689,
+        "removed_count": 0
+      },
+      "expected": {
+        "added_count": 0,
+        "removed_count": 0
+      },
+      "units": ""
+    }
+  ],
+  "allocation_intersections": [
+    {
+      "pair": [
+        "main_pcb",
+        "usb_nose_allocation"
+      ],
+      "aabb_mm3": 134.39999999999998
+    },
+    {
+      "pair": [
+        "rf_exploration_halo",
+        "sensor"
+      ],
+      "aabb_mm3": 191.47500000000002
+    },
+    {
+      "pair": [
+        "radio_body_candidate",
+        "rf_exploration_halo"
+      ],
+      "aabb_mm3": 333.6375000000001
+    }
+  ],
+  "all_box_pairs_tested": 45,
+  "spare_gpio": [
+    "P0.04",
+    "P0.05",
+    "P0.09",
+    "P0.10",
+    "P0.19",
+    "P0.28",
+    "P0.29",
+    "P0.30",
+    "P0.31",
+    "P1.00"
+  ],
+  "charge_current_min_typ_max_ma": [
+    133.747273032388,
+    150.84745762711864,
+    166.92347200821777
+  ],
+  "canonical_electronics": {
+    "status": "FAIL",
+    "files_checked": 261,
+    "baseline_path": "E:\\Temp\\opencode\\mouse-v2-research\\canonical-before.json",
+    "baseline_content_status": "PASS",
+    "current_file_count": 950,
+    "changed": [],
+    "removed": [],
+    "added_count": 689,
+    "added_path_sample": [
+      "Electronics/Validation/v1_firmware_2026-12-22/.ruff_cache/.gitignore",
+      "Electronics/Validation/v1_firmware_2026-12-22/.ruff_cache/0.13.3/16827549104381980098",
+      "Electronics/Validation/v1_firmware_2026-12-22/.ruff_cache/CACHEDIR.TAG",
+      "Electronics/Validation/v1_firmware_2026-12-22/CMakeLists.txt",
+      "Electronics/Validation/v1_firmware_2026-12-22/boards/mouse_v1.h"
+    ],
+    "additions_by_subdirectory": {
+      "Electronics/Validation/v1_firmware_2026-12-22": 198,
+      "Electronics/Validation/v1_independent_electrical_2026-12-22": 155,
+      "Electronics/Validation/v1_layout_2026-12-22": 153,
+      "Electronics/Validation/v1_library_parity_2026-12-22": 183
+    },
+    "note": "Additions have not been edited/deleted or attributed by this task"
+  },
+  "release_status": "BLOCKED",
+  "open_engineering_gates": [
+    "RF placement and antenna clearance",
+    "sensor rights and optical stack",
+    "cell/protection/temperature and USB suspend safety",
+    "schematic/PCB/actuator fit",
+    "embedded SDK builds and hardware tests"
+  ]
+}

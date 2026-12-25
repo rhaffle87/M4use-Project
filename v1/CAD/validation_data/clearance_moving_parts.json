@@ -1,0 +1,15 @@
+{
+  "bodies": 5,
+  "elapsed_ms": 6.5116000000000005,
+  "ms": 6.5116000000000005,
+  "near": [],
+  "nearest": {},
+  "overlaps": [],
+  "pairs_checked": 3,
+  "pairs_pruned": 7,
+  "pairs_reused": 0,
+  "pairs_tested": 3,
+  "truncated": false,
+  "unchecked": [],
+  "unchecked_count": 0
+}

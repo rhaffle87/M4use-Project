@@ -1,0 +1,1590 @@
+{
+  "project": "OpenSource-Mouse",
+  "kicad_version": "10.0.9",
+  "stackup": "JLCPCB JLC04161H-7628 4-Layer (1.60mm nominal, 1.57mm stackup sum)",
+  "coordinate_transform": {
+    "rule": "X_SolidCraft = X_KiCad - 100.0; Y_SolidCraft = 100.0 - Y_KiCad; Z_SolidCraft = Z_STEP + 5.00 (KiCad STEP Z=0 is B.Cu / PCB bottom; +5.00 seats PCB at Z=5.00..6.52 mm and LM19-LSI bottom at Z=2.406 mm)",
+    "main_pcb_drill_origin_kicad_mm": [
+      100.0,
+      100.0
+    ],
+    "main_pcb_bottom_z_mm": 5.0,
+    "main_pcb_top_z_mm": 6.6,
+    "lens_lm19_lsi_bottom_z_mm": 2.4,
+    "side_pcb_center_solidcraft_mm": [
+      -19.65,
+      2.0,
+      21.5
+    ],
+    "side_pcb_orientation": "Vertical YZ plane (world_X=-step_Z-19.65, world_Y=step_X+2.00, world_Z=-step_Y+21.50); front-top corner chamfered 5.0x3.0mm for upper_shell dome clearance; F.Cu (SW1/SW2) faces -X (thumb caps), B.Cu (J1) faces +X (inward)"
+  },
+  "step_files": {
+    "main_pcb": "e:\\Projects\\3d-mouse\\OpenSource-Mouse\\Electronics\\Manufacturing\\STEP\\mouse_pcb.step",
+    "side_pcb": "e:\\Projects\\3d-mouse\\OpenSource-Mouse\\Electronics\\Manufacturing\\STEP\\mouse_side_pcb.step"
+  },
+  "battery_keepout_violations": [],
+  "main_components": [
+    {
+      "ref": "C1",
+      "value": "15pF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        95.4,
+        125.6
+      ],
+      "solidcraft_xy_mm": [
+        -4.6,
+        -25.6
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C10",
+      "value": "1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        104.4,
+        112.9
+      ],
+      "solidcraft_xy_mm": [
+        4.4,
+        -12.9
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C11",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        101.8,
+        123.3
+      ],
+      "solidcraft_xy_mm": [
+        1.8,
+        -23.3
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C12",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        98.2,
+        112.8
+      ],
+      "solidcraft_xy_mm": [
+        -1.8,
+        -12.8
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C13",
+      "value": "4.7uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.2,
+        95.8
+      ],
+      "solidcraft_xy_mm": [
+        -12.8,
+        4.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C14",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.9,
+        97.1
+      ],
+      "solidcraft_xy_mm": [
+        -11.1,
+        2.9
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C15",
+      "value": "10uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.2,
+        98.8
+      ],
+      "solidcraft_xy_mm": [
+        -12.8,
+        1.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C16",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.9,
+        99.11
+      ],
+      "solidcraft_xy_mm": [
+        -11.1,
+        0.89
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C17",
+      "value": "1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.2,
+        102.0
+      ],
+      "solidcraft_xy_mm": [
+        -12.8,
+        -2.0
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C18",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.9,
+        101.2
+      ],
+      "solidcraft_xy_mm": [
+        -11.1,
+        -1.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C19",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.2,
+        65.5
+      ],
+      "solidcraft_xy_mm": [
+        -12.8,
+        34.5
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C2",
+      "value": "15pF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        95.4,
+        128.0
+      ],
+      "solidcraft_xy_mm": [
+        -4.6,
+        -28.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C20",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        74.2
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        25.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C21",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        108.5,
+        80.2
+      ],
+      "solidcraft_xy_mm": [
+        8.5,
+        19.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C22",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.0,
+        119.8
+      ],
+      "solidcraft_xy_mm": [
+        -13.0,
+        -19.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C23",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.0,
+        125.4
+      ],
+      "solidcraft_xy_mm": [
+        -13.0,
+        -25.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C24",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.0,
+        73.6
+      ],
+      "solidcraft_xy_mm": [
+        -12.0,
+        26.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C25",
+      "value": "10nF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.0,
+        79.6
+      ],
+      "solidcraft_xy_mm": [
+        -12.0,
+        20.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C26",
+      "value": "4.7uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        111.5,
+        111.95
+      ],
+      "solidcraft_xy_mm": [
+        11.5,
+        -11.95
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C27",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        113.4,
+        111.95
+      ],
+      "solidcraft_xy_mm": [
+        13.4,
+        -11.95
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C28",
+      "value": "10uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        118.6
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        -18.6
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C29",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        79.6,
+        99.05
+      ],
+      "solidcraft_xy_mm": [
+        -20.4,
+        0.95
+      ],
+      "rotation_deg": 180.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C3",
+      "value": "10uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        79.4,
+        96.8
+      ],
+      "solidcraft_xy_mm": [
+        -20.6,
+        3.2
+      ],
+      "rotation_deg": 180.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C30",
+      "value": "10uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        118.1,
+        111.95
+      ],
+      "solidcraft_xy_mm": [
+        18.1,
+        -11.95
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C31",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        116.1,
+        111.95
+      ],
+      "solidcraft_xy_mm": [
+        16.1,
+        -11.95
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C32",
+      "value": "10uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        82.4,
+        96.8
+      ],
+      "solidcraft_xy_mm": [
+        -17.6,
+        3.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C33",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        84.4,
+        97.0
+      ],
+      "solidcraft_xy_mm": [
+        -15.6,
+        3.0
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C34",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        118.4,
+        90.6
+      ],
+      "solidcraft_xy_mm": [
+        18.4,
+        9.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C4",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        89.4,
+        115.6
+      ],
+      "solidcraft_xy_mm": [
+        -10.6,
+        -15.6
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C5",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        89.4,
+        118.2
+      ],
+      "solidcraft_xy_mm": [
+        -10.6,
+        -18.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C6",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        89.4,
+        120.8
+      ],
+      "solidcraft_xy_mm": [
+        -10.6,
+        -20.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C7",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        110.6,
+        116.8
+      ],
+      "solidcraft_xy_mm": [
+        10.6,
+        -16.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C8",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        110.6,
+        119.4
+      ],
+      "solidcraft_xy_mm": [
+        10.6,
+        -19.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "C9",
+      "value": "0.1uF",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        97.5,
+        109.6
+      ],
+      "solidcraft_xy_mm": [
+        -2.5,
+        -9.6
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "D1",
+      "value": "USBLC6-2SC6",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        100.0,
+        53.75
+      ],
+      "solidcraft_xy_mm": [
+        0.0,
+        46.25
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 1.0,
+      "world_z_top_mm": 7.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "D2",
+      "value": "GREEN",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        82.6,
+        106.8
+      ],
+      "solidcraft_xy_mm": [
+        -17.4,
+        -6.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.65,
+      "world_z_top_mm": 7.25,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "ENC1",
+      "value": "CEN98_11mm",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        92.8,
+        70.0
+      ],
+      "solidcraft_xy_mm": [
+        -7.2,
+        30.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 15.0,
+      "world_z_top_mm": 21.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "F1",
+      "value": "500mA",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        91.5,
+        51.8
+      ],
+      "solidcraft_xy_mm": [
+        -8.5,
+        48.2
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.6,
+      "world_z_top_mm": 7.2,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "H1",
+      "value": "M2",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        80.5,
+        126.5
+      ],
+      "solidcraft_xy_mm": [
+        -19.5,
+        -26.5
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "H2",
+      "value": "M2",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        119.5,
+        126.5
+      ],
+      "solidcraft_xy_mm": [
+        19.5,
+        -26.5
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "H3",
+      "value": "M2",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        80.5,
+        76.5
+      ],
+      "solidcraft_xy_mm": [
+        -19.5,
+        23.5
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "H4",
+      "value": "M2",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        119.5,
+        76.5
+      ],
+      "solidcraft_xy_mm": [
+        19.5,
+        23.5
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "J1",
+      "value": "TYPE-C-31-M-12",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        100.0,
+        46.15
+      ],
+      "solidcraft_xy_mm": [
+        0.0,
+        53.85
+      ],
+      "rotation_deg": 180.0,
+      "height_above_pcb_top_mm": 3.16,
+      "world_z_top_mm": 9.76,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "J2",
+      "value": "SM04B-SRSS-TB",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        82.0,
+        113.0
+      ],
+      "solidcraft_xy_mm": [
+        -18.0,
+        -13.0
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 2.9,
+      "world_z_top_mm": 9.5,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "J3",
+      "value": "J_SWD_DNP",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        115.2,
+        123.4
+      ],
+      "solidcraft_xy_mm": [
+        15.2,
+        -23.4
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "J4",
+      "value": "J_EXP_DNP",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        119.2,
+        100.0
+      ],
+      "solidcraft_xy_mm": [
+        19.2,
+        0.0
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R1",
+      "value": "0R",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        92.0,
+        46.2
+      ],
+      "solidcraft_xy_mm": [
+        -8.0,
+        53.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R10",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        94.5
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        5.5
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R11",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        97.5
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        2.5
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R12",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        100.5
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        -0.5
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.2,
+        62.5
+      ],
+      "solidcraft_xy_mm": [
+        -12.8,
+        37.5
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R14",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        116.6,
+        74.2
+      ],
+      "solidcraft_xy_mm": [
+        16.6,
+        25.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R15",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        108.5,
+        77.6
+      ],
+      "solidcraft_xy_mm": [
+        8.5,
+        22.4
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R16",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.0,
+        117.0
+      ],
+      "solidcraft_xy_mm": [
+        -13.0,
+        -17.0
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R17",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.0,
+        122.6
+      ],
+      "solidcraft_xy_mm": [
+        -13.0,
+        -22.6
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R18",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        90.8,
+        86.2
+      ],
+      "solidcraft_xy_mm": [
+        -9.2,
+        13.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R19",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.0,
+        70.6
+      ],
+      "solidcraft_xy_mm": [
+        -12.0,
+        29.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R2",
+      "value": "5.1k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        104.6,
+        53.0
+      ],
+      "solidcraft_xy_mm": [
+        4.6,
+        47.0
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R20",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.0,
+        76.6
+      ],
+      "solidcraft_xy_mm": [
+        -12.0,
+        23.4
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R21",
+      "value": "1k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        87.8,
+        86.2
+      ],
+      "solidcraft_xy_mm": [
+        -12.2,
+        13.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R22",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        90.4
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        9.6
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R3",
+      "value": "5.1k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        95.4,
+        53.0
+      ],
+      "solidcraft_xy_mm": [
+        -4.6,
+        47.0
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R4",
+      "value": "27R",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        101.0,
+        110.8
+      ],
+      "solidcraft_xy_mm": [
+        1.0,
+        -10.8
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R5",
+      "value": "27R",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        102.6,
+        110.8
+      ],
+      "solidcraft_xy_mm": [
+        2.6,
+        -10.8
+      ],
+      "rotation_deg": -90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R6",
+      "value": "10k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        90.2,
+        110.8
+      ],
+      "solidcraft_xy_mm": [
+        -9.8,
+        -10.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R7",
+      "value": "1k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        104.8,
+        126.8
+      ],
+      "solidcraft_xy_mm": [
+        4.8,
+        -26.8
+      ],
+      "rotation_deg": 90.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R8",
+      "value": "1k",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        86.4,
+        106.8
+      ],
+      "solidcraft_xy_mm": [
+        -13.6,
+        -6.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "R9",
+      "value": "15R",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        88.0,
+        90.2
+      ],
+      "solidcraft_xy_mm": [
+        -12.0,
+        9.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.55,
+      "world_z_top_mm": 7.15,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "SW1",
+      "value": "D2FC-F-7N",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        82.5,
+        65.0
+      ],
+      "solidcraft_xy_mm": [
+        -17.5,
+        35.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 7.35,
+      "world_z_top_mm": 13.95,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "SW2",
+      "value": "D2FC-F-7N",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        117.5,
+        65.0
+      ],
+      "solidcraft_xy_mm": [
+        17.5,
+        35.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 7.35,
+      "world_z_top_mm": 13.95,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "SW3",
+      "value": "CMI627301D07",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        108.5,
+        70.0
+      ],
+      "solidcraft_xy_mm": [
+        8.5,
+        30.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 7.3,
+      "world_z_top_mm": 13.9,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "SW4",
+      "value": "BOOTSEL",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        83.2,
+        86.2
+      ],
+      "solidcraft_xy_mm": [
+        -16.8,
+        13.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 1.5,
+      "world_z_top_mm": 8.1,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "SW5",
+      "value": "RESET",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        117.8,
+        86.2
+      ],
+      "solidcraft_xy_mm": [
+        17.8,
+        13.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 1.5,
+      "world_z_top_mm": 8.1,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP1",
+      "value": "TP_DPI",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        90.8,
+        89.2
+      ],
+      "solidcraft_xy_mm": [
+        -9.2,
+        10.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP2",
+      "value": "TP_VBUS",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        112.0,
+        109.2
+      ],
+      "solidcraft_xy_mm": [
+        12.0,
+        -9.2
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP3",
+      "value": "TP_VDD3V3",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        115.0,
+        109.2
+      ],
+      "solidcraft_xy_mm": [
+        15.0,
+        -9.2
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP4",
+      "value": "TP_VDD1V9",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        118.0,
+        109.2
+      ],
+      "solidcraft_xy_mm": [
+        18.0,
+        -9.2
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP5",
+      "value": "TP_GND",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        111.0,
+        127.0
+      ],
+      "solidcraft_xy_mm": [
+        11.0,
+        -27.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "TP6",
+      "value": "TP_GP15",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.0,
+        127.0
+      ],
+      "solidcraft_xy_mm": [
+        14.0,
+        -27.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.0,
+      "world_z_top_mm": 6.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "U1",
+      "value": "RP2040",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        100.0,
+        118.0
+      ],
+      "solidcraft_xy_mm": [
+        0.0,
+        -18.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.9,
+      "world_z_top_mm": 7.5,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "U2",
+      "value": "W25Q16JVUXIQ",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        93.6,
+        110.8
+      ],
+      "solidcraft_xy_mm": [
+        -6.4,
+        -10.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.6,
+      "world_z_top_mm": 7.2,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "U3",
+      "value": "AP2112K-3.3",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        114.6,
+        114.8
+      ],
+      "solidcraft_xy_mm": [
+        14.6,
+        -14.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 1.15,
+      "world_z_top_mm": 7.75,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "U4",
+      "value": "TLV75519PDBVR",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        83.2,
+        100.0
+      ],
+      "solidcraft_xy_mm": [
+        -16.8,
+        0.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 1.15,
+      "world_z_top_mm": 7.75,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "U5",
+      "value": "PMW3360DM-T2QU",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        100.0,
+        100.0
+      ],
+      "solidcraft_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 5.0,
+      "world_z_top_mm": 11.6,
+      "under_battery_keepout": false,
+      "battery_clearance_ok": true
+    },
+    {
+      "ref": "Y1",
+      "value": "12MHz",
+      "layer": "F.Cu",
+      "kicad_xy_mm": [
+        100.0,
+        126.8
+      ],
+      "solidcraft_xy_mm": [
+        0.0,
+        -26.8
+      ],
+      "rotation_deg": 0.0,
+      "height_above_pcb_top_mm": 0.8,
+      "world_z_top_mm": 7.4,
+      "under_battery_keepout": true,
+      "battery_clearance_ok": true
+    }
+  ],
+  "side_components": [
+    {
+      "ref": "J1",
+      "value": "SM04B-SRSS-TB",
+      "layer": "B.Cu",
+      "local_xy_mm": [
+        1.0,
+        0.0
+      ],
+      "rotation_deg": 180.0
+    },
+    {
+      "ref": "SW1",
+      "value": "D2LS-21_BACK",
+      "layer": "F.Cu",
+      "local_xy_mm": [
+        -6.5,
+        -0.5
+      ],
+      "rotation_deg": 0.0
+    },
+    {
+      "ref": "SW2",
+      "value": "D2LS-21_FWD",
+      "layer": "F.Cu",
+      "local_xy_mm": [
+        8.5,
+        0.0
+      ],
+      "rotation_deg": 180.0
+    }
+  ]
+}

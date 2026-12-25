@@ -1,0 +1,32 @@
+Reference,Qty,Value,MPN,Manufacturer,Footprint,LCSC_PN,Est_Unit_USD,Datasheet_URL,DNP,Notes
+J1,1,TYPE-C-31-M-12,TYPE-C-31-M-12,Korean Hroparts (HRO),Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,0.25,https://jlcpcb.com/partdetail/KoreanHropartsElec-TYPE_C_31_M_12/C165948,No,USB-C 16P 2.0 receptacle
+F1,1,500mA,MF-FSMF050X-2,Bourns,Fuse:Fuse_0603_1608Metric,VERIFY_STOCK,0.12,https://www.bourns.com/,No,500mA hold / 1A trip PPTC
+D1,1,USBLC6-2SC6,USBLC6-2SC6,STMicroelectronics,Package_TO_SOT_SMD:SOT-23-6,C7519,0.18,https://www.st.com/en/protections-and-emi-filters/usblc6-2sc6.html,No,USB 2.0 ESD TVS
+U1,1,RP2040,RP2040,Raspberry Pi Ltd,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias,C2040,0.70,https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf,No,Dual Cortex-M0+ MCU
+U2,1,W25Q16JVUXIQ,W25Q16JVUXIQ,Winbond,Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm,VERIFY_STOCK,0.30,https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/,No,16Mbit QSPI NOR Flash
+Y1,1,12MHz,ABM8-272-T3,Abracon,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,VERIFY_STOCK,0.35,https://abracon.com/Resonators/abm8.pdf,No,12.000MHz 10pF crystal
+U3,1,AP2112K-3.3,AP2112K-3.3TRG1,Diodes Inc.,Package_TO_SOT_SMD:SOT-23-5,C51118,0.12,https://www.diodes.com/part/view/AP2112,No,3.3V 600mA LDO
+U4,1,TLV75519PDBVR,TLV75519PDBVR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-5,VERIFY_STOCK,0.20,https://www.ti.com/product/TLV755P,No,1.9V 500mA LDO (PMW3360 VDD)
+U5,1,PMW3360DM-T2QU,PMW3360DM-T2QU,PixArt Imaging,Mouse_Custom:PMW3360DM-T2QU,NICHE_SOURCING,7.50,https://www.codico.com/en/pmw3360dm-t2qu,No,Optical sensor + LM19-LSI lens
+"SW1,SW2",2,D2FC-F-7N,D2FC-F-7N,Omron,Mouse_Custom:SW_Micro_Omron_D2FC-F-7N,VERIFY_STOCK,0.45,https://components.omron.com/,No,Main L/R click microswitches
+SW3,1,CMI627301D07,CMI627301D07,Kaihua (Kailh),Mouse_Custom:SW_Tact_Kailh_CMI627301D07,VERIFY_STOCK,0.25,https://www.kailhswitch.com/,No,Silent square middle click
+ENC1,1,CEN98_11mm,CEN98-11mm,Kaihua (Kailh),Mouse_Custom:RotaryEncoder_Kailh_CEN98_11mm,VERIFY_STOCK,0.60,https://www.kailhswitch.com/,No,11mm scroll encoder
+J2,1,SM04B-SRSS-TB,SM04B-SRSS-TB(LF)(SN),JST,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,0.20,https://www.jst-mfg.com/product/index.php?series=231,No,Side-PCB interconnect (main)
+"SW4,SW5",2,TS-1187A,TS-1187A-B-A-B,XKB,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,VERIFY_STOCK,0.08,https://jlcpcb.com/,No,BOOTSEL & RESET tact switches
+D2,1,GREEN,19-217/GHC-YR1S2/3T,Everlight,LED_SMD:LED_0603_1608Metric,BASIC,0.02,https://jlcpcb.com/,No,Internal status LED
+R1,1,0R,RC0402JR-070RL,Yageo,Resistor_SMD:R_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,USB-C shield to GND tie
+"R2,R3",2,5.1k,RC0402FR-075K1L,Yageo,Resistor_SMD:R_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,USB-C CC1/CC2 Rd 1%
+"R4,R5",2,27R,RC0402FR-0727RL,Yageo,Resistor_SMD:R_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,USB series termination 1%
+"R6,R10-R20,R22",13,10k,RC0402FR-0710KL,Yageo,Resistor_SMD:R_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,Pull-ups (CS/sensor/btns/enc/RUN)
+"R7,R8,R21",3,1k,RC0402FR-071KL,Yageo,Resistor_SMD:R_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,XOUT damp / LED / BOOTSEL
+R9,1,15R,RC0603FR-0715RL,Yageo,Resistor_SMD:R_0603_1608Metric,BASIC,0.01,https://www.yageo.com/,No,PMW3360 LED_P series (verify vs PixArt PDF)
+"C1,C2",2,15pF,CC0402JRNPO9BN150,Yageo,Capacitor_SMD:C_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,12MHz crystal load caps C0G
+"C4-C9,C11,C12,C14,C16,C18,C27,C29,C31,C33,C34",16,0.1uF,CC0402KRX5R6BB104,Yageo,Capacitor_SMD:C_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,Decoupling & reset filter
+"C10,C17",2,1uF,CL05A105KA5NQNC,Samsung,Capacitor_SMD:C_0402_1005Metric,BASIC,0.01,https://www.samsungsem.com/,No,VREG_VOUT & VDDIO
+"C13,C26",2,4.7uF,CL10A475KP8NNNC,Samsung,Capacitor_SMD:C_0603_1608Metric,BASIC,0.02,https://www.samsungsem.com/,No,VDDPIX & VBUS IN (<=10uF)
+"C3,C15,C28,C30,C32",5,10uF,CL10A106KP8NNNC,Samsung,Capacitor_SMD:C_0603_1608Metric,BASIC,0.02,https://www.samsungsem.com/,No,Rail bulk decoupling
+C19-C25,7,10nF,CC0402KRX7R7BB103,Yageo,Capacitor_SMD:C_0402_1005Metric,BASIC,0.01,https://www.yageo.com/,No,Button & encoder RC filters
+J3,1,J_SWD_DNP,N/A,Generic,Mouse_Custom:Conn_PadHeader_1x03_P1.27mm_SMD_DNP,DNP,0.00,,Yes,Unpopulated SWD debug pads
+J4,1,J_EXP_DNP,N/A,Generic,Mouse_Custom:Conn_PadHeader_1x08_P1.27mm_SMD_DNP,DNP,0.00,,Yes,Unpopulated wireless expansion pads
+"SIDE:SW1,SW2",2,D2LS-21,D2LS-21,Omron,Mouse_Custom:SW_Micro_Omron_D2LS-21,VERIFY_STOCK,0.55,https://components.omron.com/us-en/products/switches/D2LS,No,Side-PCB thumb switches
+SIDE:J1,1,SM04B-SRSS-TB,SM04B-SRSS-TB(LF)(SN),JST,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,C160404,0.20,https://www.jst-mfg.com/product/index.php?series=231,No,Side-PCB interconnect (inward +X)

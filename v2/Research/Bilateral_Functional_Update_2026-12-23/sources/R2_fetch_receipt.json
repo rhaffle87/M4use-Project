@@ -1,0 +1,18 @@
+{
+  "id": "R2_viper_product",
+  "requested_url": "https://www.razer.com/ap-en/gaming-mice/razer-viper-ultimate",
+  "retrieved_at_utc": "2026-12-23T09:53:45.748070+00:00",
+  "status": 200,
+  "final_url": "https://www.razer.com/ap-en/gaming-mice/razer-viper-ultimate",
+  "content_type": "text/html; charset=utf-8",
+  "pdf_links": [
+    "//assets2.razerzone.com/transcripts/Razer Viper Ultimate.pdf"
+  ],
+  "ok": true,
+  "raw_path": "Revision_V2\\Research\\Bilateral_Functional_Update_2026-12-23\\sources\\R2_viper_product.html",
+  "raw_bytes": 1375977,
+  "raw_sha256": "c57e6646657bd51d774656f3f17d17ff12de3dde5b11442ab3302162be35e8af",
+  "text_path": "Revision_V2\\Research\\Bilateral_Functional_Update_2026-12-23\\sources\\R2_viper_product.txt",
+  "text_sha256": "15ba085dd39282ad003af798f479e6f2b3b63c4d8f2d976281967941bc605047",
+  "extractor": "BeautifulSoup html.parser; script/style/nav/footer/header removed"
+}

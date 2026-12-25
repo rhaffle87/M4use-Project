@@ -1,0 +1,199 @@
+{
+  "boolean_ms": 39579.607,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 135,
+  "count": 2,
+  "interferences": [
+    {
+      "a": "mouse_electronics_PCB",
+      "a_part": {
+        "component": "mouse_electronics_PCB",
+        "path": [
+          "KiCad_Main_PCB:1",
+          "mouse_electronics_PCB:1"
+        ],
+        "path_ids": [
+          374,
+          509
+        ]
+      },
+      "area_mm2": 91.8616,
+      "b": "PMW3360DM-T2QU (2)",
+      "b_part": {
+        "component": "PMW3360DM-T2QU",
+        "path": [
+          "KiCad_Main_PCB:1",
+          "U5",
+          "PMW3360DM-T2QU:1"
+        ],
+        "path_ids": [
+          374,
+          447,
+          449
+        ]
+      },
+      "bbox": {
+        "max": [
+          5.45,
+          8.1,
+          5.0058
+        ],
+        "min": [
+          -5.45,
+          -8.1,
+          5.0
+        ]
+      },
+      "center": [
+        -1.1522665689700107e-16,
+        -2.090626505749375e-16,
+        5.0028999999999995
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.265523999999991
+    },
+    {
+      "a": "CEN98_11mm",
+      "a_part": {
+        "component": "CEN98_11mm",
+        "path": [
+          "KiCad_Main_PCB:1",
+          "ENC1",
+          "CEN98_11mm:1"
+        ],
+        "path_ids": [
+          374,
+          498,
+          500
+        ]
+      },
+      "area_mm2": 129.99999999999997,
+      "b": "CEN98_11mm (2)",
+      "b_part": {
+        "component": "CEN98_11mm",
+        "path": [
+          "KiCad_Main_PCB:1",
+          "ENC1",
+          "CEN98_11mm:1"
+        ],
+        "path_ids": [
+          374,
+          498,
+          500
+        ]
+      },
+      "bbox": {
+        "max": [
+          -5.2,
+          32.5,
+          20.105800000000002
+        ],
+        "min": [
+          -9.2,
+          27.5,
+          15.1058
+        ]
+      },
+      "center": [
+        -7.199999999999999,
+        30.0,
+        17.605800000000002
+      ],
+      "intent": "unintended",
+      "volume_mm3": 100.00000000000003
+    }
+  ],
+  "ms": 18880.387,
+  "pairs_below_threshold": 0,
+  "pairs_candidate": 192,
+  "pairs_cleared": 140,
+  "pairs_excluded": 2,
+  "pairs_intersected": 52,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "upper_shell",
+      "b": "btn_right",
+      "boolean_ms": 14689.427,
+      "ms": 14689.439,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "upper_shell",
+      "b": "btn_left",
+      "boolean_ms": 10946.177,
+      "ms": 10946.192,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (18)",
+      "b": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (36)",
+      "boolean_ms": 2083.448,
+      "ms": 2083.478,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "mouse_electronics_PCB",
+      "boolean_ms": 1281.057,
+      "ms": 1281.068,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (27)",
+      "b": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (36)",
+      "boolean_ms": 1015.615,
+      "ms": 1015.632,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (9)",
+      "b": "USB_C_Receptacle_16P_TopMnt_Horizontal_GCT_USB4105-xx-A (18)",
+      "boolean_ms": 1014.949,
+      "ms": 1014.964,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "skate_sensor",
+      "boolean_ms": 892.56,
+      "ms": 892.573,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "mouse_electronics_PCB",
+      "b": "PMW3360DM-T2QU (2)",
+      "boolean_ms": 236.008,
+      "ms": 778.502,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 8,
+  "truncated": false,
+  "unchecked": [],
+  "verification": {
+    "complete": true,
+    "passed": false,
+    "expected_source_bodies": 135,
+    "incomplete_reasons": [],
+    "unintended_overlap_count": 2,
+    "scope": "render_all_body_pairs",
+    "request": {
+      "exclude_pairs": [
+        [
+          "scroll_wheel",
+          "CEN98_11mm",
+          "intentional 1.74mm hex shaft engagement into encoder core"
+        ],
+        [
+          "scroll_wheel",
+          "CEN98_11mm (2)",
+          "intentional 1.74mm hex shaft engagement into encoder core"
+        ]
+      ]
+    }
+  }
+}

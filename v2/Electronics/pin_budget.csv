@@ -1,0 +1,43 @@
+group,signal,gpio,module_pad,direction,frequency_class,notes
+application,SENSOR_SCK,P0.13,37,out,fast,Fixed-direction translation pending sensor IO approval
+application,SENSOR_MOSI,P0.14,36,out,fast,Fixed-direction translation pending sensor IO approval
+application,SENSOR_MISO,P0.15,39,in,fast,Fixed-direction translation pending sensor IO approval
+application,SENSOR_NCS,P0.16,38,out,fast,Pull to sensor domain through reviewed translator
+application,SENSOR_MOTION,P0.17,41,in,slow,Interrupt and wake
+application,SENSOR_RESET_N,P0.20,44,out,slow,Optional sensor pin requires complete datasheet
+application,I2C_SDA,P0.24,48,bidir,fast,RGB control pull-up to valid 3V3 domain
+application,I2C_SCL,P0.25,49,out,fast,RGB control up to 400 kHz
+application,BTN_MAIN_LEFT,P0.11,27,in,slow,Active-low physical left
+application,BTN_MAIN_RIGHT,P0.12,29,in,slow,Active-low physical right
+application,BTN_MIDDLE,P0.27,16,in,slow,Wheel press
+application,BTN_DPI,P0.26,19,in,slow,Local debounced DPI event
+application,ENC_A,P0.06,22,in,slow,Quadrature decoder not implemented
+application,ENC_B,P0.07,23,in,slow,Quadrature decoder not implemented
+application,BTN_LEFT_REAR,P1.10,3,in,slow,RF-near standard drive low frequency only
+application,BTN_LEFT_FRONT,P1.11,4,in,slow,RF-near standard drive low frequency only
+application,BTN_RIGHT_REAR,P1.12,5,in,slow,RF-near standard drive low frequency only
+application,BTN_RIGHT_FRONT,P1.13,6,in,slow,RF-near standard drive low frequency only
+application,MODE_RF_N,P1.14,7,in,slow,RF-near selector input
+application,MODE_BLE_N,P1.15,8,in,slow,RF-near selector input
+application,CHARGER_EN1,P0.08,24,out,slow,Reset pull-down USB100 truth table uses EN2 then EN1
+application,CHARGER_EN2,P1.08,25,out,slow,Suspend retention hardware remains unresolved
+application,CHARGE_ARM,P1.09,26,out,slow,To fail-safe CE gate not directly to a 5V pull-up
+application,CHARGER_PGOOD_N,P1.01,61,in,slow,RF-near open drain pull-up 3V3
+application,CHARGER_CHG_N,P1.02,50,in,slow,RF-near status is not temperature approval
+application,RGB_EN,P0.21,43,out,slow,Hardware off at reset
+application,SENSOR_RAIL_EN,P0.22,46,out,slow,Sequence sensor and translator enables
+application,BATTERY_ADC,P0.02,11,analog,slow,AIN0 protected divider sample settling and leakage review
+application,BATTERY_DIV_EN,P0.23,45,out,slow,Gate divider with reviewed high-side circuit
+application,PACK_TEMP_ADC,P0.03,9,analog,slow,AIN1 independent network not raw TS loading
+application,TEMP_OK,P1.03,60,in,slow,RF-near independent hardware window proposed
+application,CELL_APPROVED,P1.04,56,in,slow,RF-near qualification interlock proposed
+application,RGB_POWER_EN,P1.05,59,out,slow,RF-near optional gated supply standard drive
+application,POWER_FAULT_N,P1.06,57,in,slow,RF-near reserved safety monitor allocation
+application,POWER_KEY_N,P1.07,58,in,slow,RF-near wake or service allocation
+reserved,LF_XL1,P0.00,17,analog,clock,External LF crystal reserved
+reserved,LF_XL2,P0.01,18,analog,clock,External LF crystal reserved
+reserved,RESET_N,P0.18,40,in,slow,System reset UICR configuration required
+dedicated,SWDIO,,51,bidir,debug,Dedicated debug pad
+dedicated,SWDCLK,,53,in,debug,Dedicated debug pad
+dedicated,USB_DM,,34,bidir,usb,Dedicated USB pad not GPIO
+dedicated,USB_DP,,35,bidir,usb,Dedicated USB pad not GPIO

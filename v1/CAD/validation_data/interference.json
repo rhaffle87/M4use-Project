@@ -1,0 +1,78 @@
+{
+  "boolean_ms": 44925.147,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 27,
+  "count": 0,
+  "interferences": [],
+  "ms": 58558.245,
+  "pairs_below_threshold": 1,
+  "pairs_candidate": 61,
+  "pairs_cleared": 38,
+  "pairs_excluded": 0,
+  "pairs_intersected": 23,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "upper_shell",
+      "b": "btn_right",
+      "boolean_ms": 13181.347,
+      "ms": 13181.356,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "upper_shell",
+      "b": "btn_left",
+      "boolean_ms": 10214.217,
+      "ms": 10214.228,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "upper_shell",
+      "b": "scroll_wheel",
+      "boolean_ms": 8298.457,
+      "ms": 8298.475,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "upper_shell",
+      "boolean_ms": 7538.08,
+      "ms": 7538.101,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "upper_shell",
+      "b": "btn_side_fwd",
+      "boolean_ms": 3064.811,
+      "ms": 3083.227,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "pcb_main",
+      "boolean_ms": 450.247,
+      "ms": 450.258,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "skate_heel",
+      "boolean_ms": 331.502,
+      "ms": 331.514,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "lower_chassis",
+      "b": "skate_fr",
+      "boolean_ms": 320.89,
+      "ms": 320.9,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 8,
+  "truncated": false,
+  "unchecked": []
+}

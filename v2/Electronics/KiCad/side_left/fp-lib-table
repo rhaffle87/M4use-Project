@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Mouse_Custom")(type "KiCad")(uri "${KIPRJMOD}/../../Libraries/Footprints/Mouse_Custom.pretty")(options "")(descr "OpenSource-Mouse V2 Footprints"))
+)

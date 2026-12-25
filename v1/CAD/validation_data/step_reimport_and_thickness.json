@@ -1,0 +1,525 @@
+{
+  "mouse_upper_shell.step": {
+    "measure": {
+      "bodies": [
+        {
+          "bbox": {
+            "max": [
+              34.098478652878136,
+              61.00000000000002,
+              41.04066067246112
+            ],
+            "min": [
+              -32.186270298030294,
+              -61.00000000000002,
+              5.999999999999977
+            ]
+          },
+          "closed": true,
+          "faces": 121,
+          "name": "upper_shell",
+          "volume_mm3": 18919.27555254501
+        }
+      ],
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 18919.27555254501
+      }
+    },
+    "thickness": {
+      "analysis": {
+        "edge_margin": 0.0,
+        "focus": false,
+        "max": null,
+        "method": "ray",
+        "min": 1.8,
+        "type": "thickness"
+      },
+      "bodies": [
+        {
+          "below_min": 11,
+          "body": "upper_shell",
+          "measured": 51,
+          "near_edge": 0,
+          "not_measured": "6428 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 8,
+            "point": [
+              5.8,
+              18.5,
+              28.72417858395427
+            ],
+            "thickness": 61.62841748050257
+          },
+          "thinnest": {
+            "face": 80,
+            "point": [
+              -28.742075262018048,
+              18.7,
+              14.5
+            ],
+            "thickness": 0.20000000000000076
+          },
+          "unmeasured": 6446
+        }
+      ],
+      "method": "ray",
+      "thickest": {
+        "body": "upper_shell",
+        "face": 8,
+        "point": [
+          5.8,
+          18.5,
+          28.72417858395427
+        ],
+        "thickness": 61.62841748050257
+      },
+      "thinnest": {
+        "body": "upper_shell",
+        "face": 80,
+        "point": [
+          -28.742075262018048,
+          18.7,
+          14.5
+        ],
+        "thickness": 0.20000000000000076
+      }
+    }
+  },
+  "mouse_lower_chassis.step": {
+    "measure": {
+      "bodies": [
+        {
+          "bbox": {
+            "max": [
+              32.85347465123051,
+              61.0,
+              7.500000000000003
+            ],
+            "min": [
+              -31.050856846593465,
+              -61.0,
+              0.49999999999998934
+            ]
+          },
+          "closed": true,
+          "faces": 167,
+          "name": "lower_chassis",
+          "volume_mm3": 16919.578155984203
+        }
+      ],
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 16919.578155984203
+      }
+    },
+    "thickness": {
+      "analysis": {
+        "edge_margin": 0.0,
+        "focus": false,
+        "max": null,
+        "method": "ray",
+        "min": 1.65,
+        "type": "thickness"
+      },
+      "bodies": [
+        {
+          "below_min": 78,
+          "body": "lower_chassis",
+          "measured": 295,
+          "near_edge": 0,
+          "not_measured": "5793 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 45,
+            "point": [
+              -18.0,
+              32.3,
+              0.4999999999999999
+            ],
+            "thickness": 54.10000000000001
+          },
+          "thinnest": {
+            "face": 42,
+            "point": [
+              6.0,
+              -3.999999999999999,
+              0.4999999999999999
+            ],
+            "thickness": 0.3000000000000001
+          },
+          "unmeasured": 5794
+        }
+      ],
+      "method": "ray",
+      "thickest": {
+        "body": "lower_chassis",
+        "face": 45,
+        "point": [
+          -18.0,
+          32.3,
+          0.4999999999999999
+        ],
+        "thickness": 54.10000000000001
+      },
+      "thinnest": {
+        "body": "lower_chassis",
+        "face": 42,
+        "point": [
+          6.0,
+          -3.999999999999999,
+          0.4999999999999999
+        ],
+        "thickness": 0.3000000000000001
+      }
+    }
+  },
+  "mouse_buttons.step": {
+    "measure": {
+      "bodies": [
+        {
+          "bbox": {
+            "max": [
+              -6.599999995626432,
+              61.0,
+              31.328353730944976
+            ],
+            "min": [
+              -30.648128334233466,
+              10.8,
+              12.799999999999809
+            ]
+          },
+          "closed": true,
+          "faces": 23,
+          "name": "btn_left",
+          "volume_mm3": 2303.9808583899467
+        },
+        {
+          "bbox": {
+            "max": [
+              31.80852064676689,
+              61.000000000000014,
+              30.37947311090123
+            ],
+            "min": [
+              6.599999996469737,
+              10.8,
+              12.799999999999844
+            ]
+          },
+          "closed": true,
+          "faces": 23,
+          "name": "btn_right",
+          "volume_mm3": 2049.861014303988
+        },
+        {
+          "bbox": {
+            "max": [
+              -24.8,
+              2.2,
+              24.6
+            ],
+            "min": [
+              -33.52686192638819,
+              -11.2,
+              18.4
+            ]
+          },
+          "closed": true,
+          "faces": 24,
+          "name": "btn_side_back",
+          "volume_mm3": 335.8000332235922
+        },
+        {
+          "bbox": {
+            "max": [
+              -24.8,
+              17.0,
+              24.550000000000004
+            ],
+            "min": [
+              -31.237131645061705,
+              4.0,
+              19.449999999999992
+            ]
+          },
+          "closed": true,
+          "faces": 27,
+          "name": "btn_side_fwd",
+          "volume_mm3": 289.62022556705796
+        }
+      ],
+      "body_count": 4,
+      "total": {
+        "volume_mm3": 4979.262131484585
+      }
+    },
+    "thickness": {
+      "analysis": {
+        "edge_margin": 0.0,
+        "focus": false,
+        "max": null,
+        "method": "ray",
+        "min": 1.6,
+        "type": "thickness"
+      },
+      "bodies": [
+        {
+          "below_min": 1,
+          "body": "btn_left",
+          "measured": 10,
+          "near_edge": 0,
+          "not_measured": "1291 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 5,
+            "point": [
+              -27.08281330650471,
+              19.3,
+              12.8
+            ],
+            "thickness": 28.12517238910493
+          },
+          "thinnest": {
+            "face": 16,
+            "point": [
+              -16.0,
+              19.8,
+              23.400000000000006
+            ],
+            "thickness": 1.5999999999999988
+          },
+          "unmeasured": 1292
+        },
+        {
+          "below_min": 1,
+          "body": "btn_right",
+          "measured": 10,
+          "near_edge": 0,
+          "not_measured": "1897 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 5,
+            "point": [
+              6.6,
+              57.92804207291193,
+              12.8
+            ],
+            "thickness": 12.757909123628304
+          },
+          "thinnest": {
+            "face": 16,
+            "point": [
+              11.0,
+              19.8,
+              23.4
+            ],
+            "thickness": 1.5999999999999988
+          },
+          "unmeasured": 1898
+        },
+        {
+          "below_min": 2,
+          "body": "btn_side_back",
+          "measured": 13,
+          "near_edge": 0,
+          "not_measured": "1394 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 7,
+            "point": [
+              -26.800000000000004,
+              1.3842343647101472,
+              20.849999999999998
+            ],
+            "thickness": 7.62601044786623
+          },
+          "thinnest": {
+            "face": 0,
+            "point": [
+              -26.8,
+              -10.0,
+              18.4
+            ],
+            "thickness": 0.3500200000000042
+          },
+          "unmeasured": 1394
+        },
+        {
+          "below_min": 4,
+          "body": "btn_side_fwd",
+          "measured": 17,
+          "near_edge": 0,
+          "not_measured": "1263 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 8,
+            "point": [
+              -25.6,
+              4.6157656352898515,
+              21.349999999999998
+            ],
+            "thickness": 7.626010447866203
+          },
+          "thinnest": {
+            "face": 5,
+            "point": [
+              -25.450000000000006,
+              15.442072184069588,
+              19.699999999999285
+            ],
+            "thickness": 0.15000000000000568
+          },
+          "unmeasured": 1263
+        }
+      ],
+      "method": "ray",
+      "thickest": {
+        "body": "btn_left",
+        "face": 5,
+        "point": [
+          -27.08281330650471,
+          19.3,
+          12.8
+        ],
+        "thickness": 28.12517238910493
+      },
+      "thinnest": {
+        "body": "btn_side_fwd",
+        "face": 5,
+        "point": [
+          -25.450000000000006,
+          15.442072184069588,
+          19.699999999999285
+        ],
+        "thickness": 0.15000000000000568
+      }
+    }
+  },
+  "mouse_scroll_wheel.step": {
+    "measure": {
+      "bodies": [
+        {
+          "bbox": {
+            "max": [
+              6.700000000000002,
+              42.0,
+              29.60000000000001
+            ],
+            "min": [
+              -9.0,
+              17.999999999999996,
+              5.6
+            ]
+          },
+          "closed": true,
+          "faces": 98,
+          "name": "scroll_wheel",
+          "volume_mm3": 1994.7173559361368
+        },
+        {
+          "bbox": {
+            "max": [
+              10.4,
+              32.70000000000001,
+              20.300000000000008
+            ],
+            "min": [
+              4.599999999999999,
+              14.2,
+              6.6499999999999995
+            ]
+          },
+          "closed": true,
+          "faces": 24,
+          "name": "scroll_cradle",
+          "volume_mm3": 266.22993000226705
+        }
+      ],
+      "body_count": 2,
+      "total": {
+        "volume_mm3": 2260.9472859384036
+      }
+    },
+    "thickness": {
+      "analysis": {
+        "edge_margin": 0.0,
+        "focus": false,
+        "max": null,
+        "method": "ray",
+        "min": 1.2,
+        "type": "thickness"
+      },
+      "bodies": [
+        {
+          "below_min": 371,
+          "body": "scroll_wheel",
+          "measured": 719,
+          "near_edge": 0,
+          "not_measured": "3977 points were not measured, to keep the analysis to about a second: the points measured are spread over every face, and each face is coloured from its own",
+          "thickest": {
+            "face": 97,
+            "point": [
+              6.700000000000001,
+              29.373986227937653,
+              17.383383570822534
+            ],
+            "thickness": 15.700000000000001
+          },
+          "thinnest": {
+            "face": 53,
+            "point": [
+              -3.1999999999999997,
+              30.473923736861583,
+              5.609362139917702
+            ],
+            "thickness": 0.599999999999999
+          },
+          "unmeasured": 3977
+        },
+        {
+          "below_min": 48,
+          "body": "scroll_cradle",
+          "measured": 458,
+          "near_edge": 0,
+          "thickest": {
+            "face": 14,
+            "point": [
+              6.2,
+              32.2,
+              16.034752415750148
+            ],
+            "thickness": 18.000000000000004
+          },
+          "thinnest": {
+            "face": 12,
+            "point": [
+              6.8,
+              27.800000000000004,
+              15.8
+            ],
+            "thickness": 0.18753882025018603
+          },
+          "unmeasured": 2
+        }
+      ],
+      "method": "ray",
+      "thickest": {
+        "body": "scroll_cradle",
+        "face": 14,
+        "point": [
+          6.2,
+          32.2,
+          16.034752415750148
+        ],
+        "thickness": 18.000000000000004
+      },
+      "thinnest": {
+        "body": "scroll_cradle",
+        "face": 12,
+        "point": [
+          6.8,
+          27.800000000000004,
+          15.8
+        ],
+        "thickness": 0.18753882025018603
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(mouse_v2_policy LANGUAGES C)
+
+add_library(mouse_policy STATIC src/mouse_policy.c)
+target_include_directories(mouse_policy PUBLIC include)
+target_compile_features(mouse_policy PUBLIC c_std_11)
+set_target_properties(mouse_policy PROPERTIES C_EXTENSIONS OFF)
+
+add_executable(test_policy tests/test_policy.c)
+target_link_libraries(test_policy PRIVATE mouse_policy)
+foreach(target mouse_policy test_policy)
+    set_target_properties(${target} PROPERTIES C_STANDARD 11 C_STANDARD_REQUIRED YES C_EXTENSIONS OFF)
+    if(MSVC)
+        target_compile_options(${target} PRIVATE /W4 /WX)
+    else()
+        target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic -Werror -Wconversion -Wshadow)
+    endif()
+endforeach()
+
+enable_testing()
+add_test(NAME mouse_policy COMMAND test_policy)

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-23T10:04:47.021681+00:00",
+  "scope": "DOCUMENT_CONSISTENCY_AND_ALLOCATION_ARITHMETIC_ONLY",
+  "proposal_identity": {
+    "bytes": 2377,
+    "sha256": "a63411ffcfb48b1d7c70df32b1d887837f394e372b926ee5f1d84f31a0788bea"
+  },
+  "arithmetic_absolute_tolerance_mm": 1e-12,
+  "tolerance_is_not_a_CAD_acceptance_change": true,
+  "results": [
+    {
+      "name": "nominal_envelope_preserved",
+      "actual": [
+        124,
+        66,
+        40
+      ],
+      "expected": [
+        124,
+        66,
+        40
+      ],
+      "passed": true
+    },
+    {
+      "name": "four_side_caps",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "both_flanks_mirrored",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "flank_-1_has_two_caps",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "flank_-1_projected_gap",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "flank_-1_outer_abs_x",
+      "actual": 32.0,
+      "expected": 32,
+      "passed": true
+    },
+    {
+      "name": "flank_1_has_two_caps",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "flank_1_projected_gap",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "flank_1_outer_abs_x",
+      "actual": 32.0,
+      "expected": 32,
+      "passed": true
+    },
+    {
+      "name": "wheel_lateral_projection_only",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "wheel_rear_projection_only",
+      "actual": 2.0,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "wheel_front_projection_only",
+      "actual": 2.0,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "top_dpi_projected_gap_only",
+      "actual": 10.0,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "name": "existing_cpi_stages",
+      "actual": [
+        400,
+        800,
+        1600,
+        3200,
+        6400
+      ],
+      "expected": [
+        400,
+        800,
+        1600,
+        3200,
+        6400
+      ],
+      "passed": true
+    },
+    {
+      "name": "default_cpi",
+      "actual": 800,
+      "expected": 800,
+      "passed": true
+    },
+    {
+      "name": "seven_host_plus_local_dpi",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "name": "proposed_mapping_case_count",
+      "actual": 63,
+      "expected": 63,
+      "passed": true
+    },
+    {
+      "name": "proposed_dpi_press_case_count",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "name": "three_light_allocations",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "rear_unpowered_preserved",
+      "actual": "RearHalo_Unpowered",
+      "expected": "RearHalo_Unpowered",
+      "passed": true
+    },
+    {
+      "name": "topology_gate_not_waived",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "print_gate_not_waived",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "no_native_interval_authorized",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "all_document_checks_pass": true,
+  "new_native_or_hardware_tests_executed": false,
+  "CAD_acceptance": false,
+  "release": "HOLD"
+}

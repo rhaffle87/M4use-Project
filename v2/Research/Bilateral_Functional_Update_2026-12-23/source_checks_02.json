@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-23T10:04:47.020121+00:00",
+  "scope": "FRESH_CAPTURE_IDENTITIES_AND_TEXT_QUOTATIONS_NOT_PRODUCT_VALIDATION",
+  "sources": [
+    {
+      "id": "D1_aw720m",
+      "raw_actual_identity": {
+        "bytes": 2742319,
+        "sha256": "1ebcb45c7e8791d5b28fd33ef743b596379c957c89ece6d0c30eafef90e729fa"
+      },
+      "raw_receipt_matches": true,
+      "text_actual_identity": {
+        "bytes": 49324,
+        "sha256": "4396a7edbab3426d98319cc5ba4ba1cee05a6d1407626fc52aa3ebfc20753164"
+      },
+      "receipt_text_matches_saved_bytes": false,
+      "receipt_text_matches_explicit_LF_normalization": true,
+      "substantive_mouse_evidence": true
+    },
+    {
+      "id": "R1_viper_support",
+      "raw_actual_identity": {
+        "bytes": 16146,
+        "sha256": "d662e8d4652284f7b110fcaec586d629471096711b9826e886f68b31108cb4cb"
+      },
+      "raw_receipt_matches": true,
+      "text_actual_identity": {
+        "bytes": 18,
+        "sha256": "ff9109bbce01145ad511c9200500c606972280c5e02499901c1671b6bc9e9c0c"
+      },
+      "receipt_text_matches_saved_bytes": true,
+      "receipt_text_matches_explicit_LF_normalization": true,
+      "substantive_mouse_evidence": false
+    },
+    {
+      "id": "S1_aerox_guide",
+      "raw_actual_identity": {
+        "bytes": 1034265,
+        "sha256": "377856eeb089005f4ad1cb7b9f27b8288cfb680b8008f0d5177f495d3dbe3e91"
+      },
+      "raw_receipt_matches": true,
+      "text_actual_identity": {
+        "bytes": 68876,
+        "sha256": "48764ba9dfc2c3a64d80c96e8abe44895cc5c60c3a0ce0836bd323be68a273af"
+      },
+      "receipt_text_matches_saved_bytes": false,
+      "receipt_text_matches_explicit_LF_normalization": true,
+      "substantive_mouse_evidence": true
+    },
+    {
+      "id": "S2_aerox_product",
+      "raw_actual_identity": {
+        "bytes": 805888,
+        "sha256": "7db94d05ba990168036809c0a364de1ef65df25f731ab9d6856be31d2a2bf340"
+      },
+      "raw_receipt_matches": true,
+      "text_actual_identity": {
+        "bytes": 3703,
+        "sha256": "36712946afcd488d2bada45511eec7e63fab5c130d6603ef7267471311a0c04b"
+      },
+      "receipt_text_matches_saved_bytes": false,
+      "receipt_text_matches_explicit_LF_normalization": true,
+      "substantive_mouse_evidence": true
+    },
+    {
+      "id": "R2_viper_product",
+      "raw_actual_identity": {
+        "bytes": 1375977,
+        "sha256": "c57e6646657bd51d774656f3f17d17ff12de3dde5b11442ab3302162be35e8af"
+      },
+      "raw_receipt_matches": true,
+      "text_actual_identity": {
+        "bytes": 6807,
+        "sha256": "84fddf39398f41b73a7d24fd7b658ebbabafd5ca86e50a1754a35605bb691e4e"
+      },
+      "receipt_text_matches_saved_bytes": false,
+      "receipt_text_matches_explicit_LF_normalization": true,
+      "substantive_mouse_evidence": true
+    }
+  ],
+  "usable_manufacturer_documents": 4,
+  "quotations": [
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Left Side",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Right Side",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Forward button",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Backward button",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 7,
+      "quote_whitespace_normalized": "DPI setting is indicated by the DPI indicator color.",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 7,
+      "quote_whitespace_normalized": "1200:",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 7,
+      "quote_whitespace_normalized": "(default)",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 9,
+      "quote_whitespace_normalized": "Wireless mode (2.4GHz)",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 11,
+      "quote_whitespace_normalized": "Wireless mode (Bluetooth)",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 13,
+      "quote_whitespace_normalized": "The battery starts charging automatically in wired mode.",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 16,
+      "quote_whitespace_normalized": "Wireless mode",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 17,
+      "quote_whitespace_normalized": "12 seconds. After 12 seconds, it reverts to the user default lighting.",
+      "present": true
+    },
+    {
+      "source": "D1_aw720m",
+      "pdf_page": 22,
+      "quote_whitespace_normalized": "cannot be configured using Bluetooth mode",
+      "present": true
+    },
+    {
+      "source": "R2_viper_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "The Razer Viper Ultimate features an improved ambidextrous design.",
+      "present": true
+    },
+    {
+      "source": "R2_viper_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "8 PROGRAMMABLE BUTTONS",
+      "present": true
+    },
+    {
+      "source": "R2_viper_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "DPI cycle button at the bottom of the mouse",
+      "present": true
+    },
+    {
+      "source": "R2_viper_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "400, 800 (default), 1600, 2400 & 3200",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "CPI Button",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Side Button 1",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 6,
+      "quote_whitespace_normalized": "Side Button 2",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 7,
+      "quote_whitespace_normalized": "Data/Charging",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 8,
+      "quote_whitespace_normalized": "2.4 GHZ WIRELESS",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 9,
+      "quote_whitespace_normalized": "When charging, the lighting will flash green for 10 seconds, before resuming default lighting.",
+      "present": true
+    },
+    {
+      "source": "S2_aerox_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "3 zones of RGB",
+      "present": true
+    },
+    {
+      "source": "S2_aerox_product",
+      "pdf_page": null,
+      "quote_whitespace_normalized": "Bluetooth 5.0",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 8,
+      "quote_whitespace_normalized": "PAIRING VIA",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 8,
+      "quote_whitespace_normalized": "BLUETOOTH",
+      "present": true
+    },
+    {
+      "source": "S1_aerox_guide",
+      "pdf_page": 8,
+      "quote_whitespace_normalized": "Hold the CPI Button",
+      "present": true
+    }
+  ],
+  "all_quotes_present": true,
+  "raw_and_logical_text_bindings_pass": true,
+  "retained_failed_receipt": {
+    "path": "source_checks.json",
+    "identity": {
+      "bytes": 10287,
+      "sha256": "9bc704ff8b169f30b6b243241f995cbf65d8f4acf9f5ff2a3d7f5d351f85e02b"
+    },
+    "cause": "Checker concatenated a two-column heading across interleaved text. Corrected checks use actual separated fragments and CPI-hold instruction. Source bytes and product claims unchanged."
+  },
+  "normalization_scope": "QUOTATION_WHITESPACE_AND_EXPLICIT_LF_EXTRACTION_INTERPRETATION_ONLY_NOT_CAD",
+  "visual_approval": false
+}

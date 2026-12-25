@@ -1,0 +1,13 @@
+(footprint "MountingHole_2.3mm_M2_NPTH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "M2 clearance mounting hole 2.30mm NPTH")
+	(tags "mounting hole M2")
+	(attr through_hole)
+	(property "Reference" "H**" (at 0 -2.40 0) (layer "F.SilkS") (uuid "01423935-cc58-48ee-a54e-25905533de31") (effects (font (size 0.8 0.8) (thickness 0.12))))
+	(property "Value" "M2" (at 0 2.40 0) (layer "F.Fab") (uuid "4b00544e-e9c9-40da-8e0e-188358a272f7") (effects (font (size 0.8 0.8) (thickness 0.12))))
+	(fp_circle (center 0.00 0.00) (end 2.00 0.00) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "bb19483a-1b3d-4d63-b613-01eb643fd5b5"))
+	(pad "" np_thru_hole circle (at 0.000 0.000) (size 2.30 2.30) (drill 2.30) (layers "*.Cu" "*.Mask") (uuid "21adcb3b-7ede-491f-87ea-4a8ec978d19e"))
+)

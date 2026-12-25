@@ -1,0 +1,714 @@
+{
+  "overhang": {
+    "lower_chassis": {
+      "angle_deg": 45.0,
+      "angle_tolerance_deg": 0.0,
+      "complete": false,
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "effective_angle_deg": 45.0,
+      "face_count": 6,
+      "faces": [
+        {
+          "area_mm2": 103.417694409324,
+          "body": "lower_chassis",
+          "face": 51,
+          "lowest_point_mm": [
+            -19.0,
+            32.65625,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -19.0,
+            32.65625,
+            0.8
+          ]
+        },
+        {
+          "area_mm2": 103.417694409324,
+          "body": "lower_chassis",
+          "face": 60,
+          "lowest_point_mm": [
+            19.0,
+            32.65625,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            19.0,
+            32.65625,
+            0.8
+          ]
+        },
+        {
+          "area_mm2": 113.81769440932396,
+          "body": "lower_chassis",
+          "face": 69,
+          "lowest_point_mm": [
+            -19.0,
+            -33.8125,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -19.0,
+            -33.8125,
+            0.8
+          ]
+        },
+        {
+          "area_mm2": 113.81769440932396,
+          "body": "lower_chassis",
+          "face": 78,
+          "lowest_point_mm": [
+            19.0,
+            -33.8125,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            19.0,
+            -33.8125,
+            0.8
+          ]
+        },
+        {
+          "area_mm2": 176.40840342764443,
+          "body": "lower_chassis",
+          "face": 87,
+          "lowest_point_mm": [
+            0.0,
+            -53.4375,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            0.0,
+            -53.4375,
+            0.8
+          ]
+        },
+        {
+          "area_mm2": 273.47433147075975,
+          "body": "lower_chassis",
+          "face": 96,
+          "lowest_point_mm": [
+            -3.552713678800501e-15,
+            -10.5,
+            0.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -3.552713678800501e-15,
+            -10.5,
+            0.8
+          ]
+        }
+      ],
+      "lowest_point_mm": [
+        -19.0,
+        32.65625,
+        0.8
+      ],
+      "plate_level_mm": 0.49999999999998934,
+      "steepest_angle_deg": 90.0,
+      "steepest_point_mm": [
+        -3.552713678800501e-15,
+        -10.5,
+        0.8
+      ],
+      "total_area_mm2": 884.3535125357,
+      "unchecked": [
+        {
+          "body": "lower_chassis",
+          "face": 1,
+          "reason": "could not measure the overhang on the trimmed face"
+        },
+        {
+          "body": "lower_chassis",
+          "face": 4,
+          "reason": "could not measure the overhang on the trimmed face"
+        },
+        {
+          "body": "lower_chassis",
+          "face": 146,
+          "reason": "could not measure the overhang on the trimmed face"
+        },
+        {
+          "body": "lower_chassis",
+          "face": 152,
+          "reason": "could not measure the overhang on the trimmed face"
+        }
+      ]
+    },
+    "upper_shell": {
+      "angle_deg": 45.0,
+      "angle_tolerance_deg": 0.0,
+      "complete": true,
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "effective_angle_deg": 45.0,
+      "face_count": 26,
+      "faces": [
+        {
+          "area_mm2": 4262.658868461594,
+          "body": "upper_shell",
+          "face": 1,
+          "lowest_point_mm": [
+            5.799999869831882,
+            57.57253774867537,
+            13.315732393117104
+          ],
+          "steepest_angle_deg": 89.99704667012644,
+          "steepest_point_mm": [
+            -3.387568662403539,
+            -7.202591614378361,
+            39.08778963707475
+          ]
+        },
+        {
+          "area_mm2": 4.123301784317493,
+          "body": "upper_shell",
+          "face": 24,
+          "lowest_point_mm": [
+            5.467761366462737,
+            58.90000000021,
+            10.847772539452345
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            3.7000000000000006,
+            59.88,
+            11.58
+          ]
+        },
+        {
+          "area_mm2": 15.539999999999962,
+          "body": "upper_shell",
+          "face": 25,
+          "lowest_point_mm": [
+            -3.4687500000000004,
+            59.95,
+            11.58
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -3.4687500000000004,
+            59.95,
+            11.58
+          ]
+        },
+        {
+          "area_mm2": 4.123301784317477,
+          "body": "upper_shell",
+          "face": 26,
+          "lowest_point_mm": [
+            -5.467761366462742,
+            58.90000000021,
+            10.847772539452341
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -3.70000000000001,
+            59.88,
+            11.58
+          ]
+        },
+        {
+          "area_mm2": 3.5402771315726924,
+          "body": "upper_shell",
+          "face": 31,
+          "lowest_point_mm": [
+            -29.574791866997536,
+            1.2556300024871971,
+            23.855639834718062
+          ],
+          "steepest_angle_deg": 89.99999999999994,
+          "steepest_point_mm": [
+            -29.769925126757656,
+            -0.3000000000000066,
+            24.499999999999993
+          ]
+        },
+        {
+          "area_mm2": 17.16275650787642,
+          "body": "upper_shell",
+          "face": 32,
+          "lowest_point_mm": [
+            -28.805411325275088,
+            -0.5625000000000002,
+            24.5
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -28.805411325275088,
+            -0.5625000000000002,
+            24.5
+          ]
+        },
+        {
+          "area_mm2": 3.4763811451326174,
+          "body": "upper_shell",
+          "face": 33,
+          "lowest_point_mm": [
+            -31.949364916191918,
+            -10.255630002487205,
+            23.85563983471807
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -29.821230730321375,
+            -8.7,
+            24.5
+          ]
+        },
+        {
+          "area_mm2": 4.705659220383673,
+          "body": "upper_shell",
+          "face": 35,
+          "lowest_point_mm": [
+            -27.97621188271465,
+            16.255630002487216,
+            24.35563983471806
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -27.6916059635137,
+            14.700000000000015,
+            25.0
+          ]
+        },
+        {
+          "area_mm2": 20.957177642275735,
+          "body": "upper_shell",
+          "face": 36,
+          "lowest_point_mm": [
+            -26.372957894398077,
+            14.437499999999998,
+            25.0
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -26.372957894398077,
+            14.437499999999998,
+            25.0
+          ]
+        },
+        {
+          "area_mm2": 3.8021153866837505,
+          "body": "upper_shell",
+          "face": 37,
+          "lowest_point_mm": [
+            -28.04320356662759,
+            4.744369997512797,
+            24.35563983471805
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -26.253984671577417,
+            6.300000000000001,
+            24.999999999999982
+          ]
+        },
+        {
+          "area_mm2": 17.229672209531504,
+          "body": "upper_shell",
+          "face": 65,
+          "lowest_point_mm": [
+            -11.105310646937552,
+            13.0,
+            23.6
+          ],
+          "steepest_angle_deg": 89.99999999999989,
+          "steepest_point_mm": [
+            -11.105310646937552,
+            13.0,
+            23.6
+          ]
+        },
+        {
+          "area_mm2": 17.229672209531504,
+          "body": "upper_shell",
+          "face": 67,
+          "lowest_point_mm": [
+            15.894689353062448,
+            13.0,
+            23.6
+          ],
+          "steepest_angle_deg": 89.99999999999989,
+          "steepest_point_mm": [
+            15.894689353062448,
+            13.0,
+            23.6
+          ]
+        },
+        {
+          "area_mm2": 12.921430828776478,
+          "body": "upper_shell",
+          "face": 68,
+          "lowest_point_mm": [
+            -20.269262177392218,
+            -13.25,
+            14.5
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -20.269262177392218,
+            -13.25,
+            14.5
+          ]
+        },
+        {
+          "area_mm2": 11.295997770563496,
+          "body": "upper_shell",
+          "face": 77,
+          "lowest_point_mm": [
+            -20.273189851938064,
+            17.95,
+            14.5
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -20.273189851938064,
+            17.95,
+            14.5
+          ]
+        },
+        {
+          "area_mm2": 58.31999999999997,
+          "body": "upper_shell",
+          "face": 79,
+          "lowest_point_mm": [
+            -6.81875,
+            18.9,
+            18.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -6.81875,
+            18.9,
+            18.8
+          ]
+        },
+        {
+          "area_mm2": 65.72257333199789,
+          "body": "upper_shell",
+          "face": 85,
+          "lowest_point_mm": [
+            27.86552094942182,
+            17.7,
+            18.8
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            27.86552094942182,
+            17.7,
+            18.8
+          ]
+        },
+        {
+          "area_mm2": 4.800000000000007,
+          "body": "upper_shell",
+          "face": 98,
+          "lowest_point_mm": [
+            -24.80625,
+            32.0,
+            10.4
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -24.80625,
+            32.0,
+            10.4
+          ]
+        },
+        {
+          "area_mm2": 56.15408031527109,
+          "body": "upper_shell",
+          "face": 100,
+          "lowest_point_mm": [
+            -25.082557285687415,
+            32.0,
+            9.6
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -25.082557285687415,
+            32.0,
+            9.6
+          ]
+        },
+        {
+          "area_mm2": 4.799999999999957,
+          "body": "upper_shell",
+          "face": 108,
+          "lowest_point_mm": [
+            24.99375,
+            32.0,
+            10.4
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            24.99375,
+            32.0,
+            10.4
+          ]
+        },
+        {
+          "area_mm2": 86.01044710835018,
+          "body": "upper_shell",
+          "face": 110,
+          "lowest_point_mm": [
+            28.968818226474863,
+            25.590425359613143,
+            9.6
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            28.968818226474863,
+            25.590425359613143,
+            9.6
+          ]
+        },
+        {
+          "area_mm2": 8.042477193189914,
+          "body": "upper_shell",
+          "face": 111,
+          "lowest_point_mm": [
+            -18.5,
+            -41.53260118595997,
+            10.800000000000002
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            -18.5,
+            -41.53260118595997,
+            10.800000000000002
+          ]
+        },
+        {
+          "area_mm2": 8.042477193189914,
+          "body": "upper_shell",
+          "face": 113,
+          "lowest_point_mm": [
+            18.5,
+            -41.53260118595997,
+            10.800000000000002
+          ],
+          "steepest_angle_deg": 90.0,
+          "steepest_point_mm": [
+            18.5,
+            -41.53260118595997,
+            10.800000000000002
+          ]
+        },
+        {
+          "area_mm2": 8.042477193189917,
+          "body": "upper_shell",
+          "face": 115,
+          "lowest_point_mm": [
+            -20.0,
+            46.467398814040024,
+            10.800000000000002
+          ],
+          "steepest_angle_deg": 89.99999999999994,
+          "steepest_point_mm": [
+            -20.0,
+            46.467398814040024,
+            10.800000000000002
+          ]
+        },
+        {
+          "area_mm2": 8.042477193189917,
+          "body": "upper_shell",
+          "face": 117,
+          "lowest_point_mm": [
+            20.0,
+            46.467398814040024,
+            10.800000000000002
+          ],
+          "steepest_angle_deg": 89.99999999999994,
+          "steepest_point_mm": [
+            20.0,
+            46.467398814040024,
+            10.800000000000002
+          ]
+        },
+        {
+          "area_mm2": 2.405281875404685,
+          "body": "upper_shell",
+          "face": 119,
+          "lowest_point_mm": [
+            -13.5,
+            12.161858726428141,
+            27.399999999999995
+          ],
+          "steepest_angle_deg": 89.9999999999999,
+          "steepest_point_mm": [
+            -13.5,
+            12.161858726428141,
+            27.399999999999995
+          ]
+        },
+        {
+          "area_mm2": 2.405281875404685,
+          "body": "upper_shell",
+          "face": 121,
+          "lowest_point_mm": [
+            13.5,
+            12.161858726428141,
+            27.399999999999995
+          ],
+          "steepest_angle_deg": 89.9999999999999,
+          "steepest_point_mm": [
+            13.5,
+            12.161858726428141,
+            27.399999999999995
+          ]
+        }
+      ],
+      "lowest_point_mm": [
+        -25.082557285687415,
+        32.0,
+        9.6
+      ],
+      "plate_level_mm": 5.999999999999977,
+      "steepest_angle_deg": 90.0,
+      "steepest_point_mm": [
+        18.5,
+        -41.53260118595997,
+        10.800000000000002
+      ],
+      "total_area_mm2": 4711.554185361747,
+      "unchecked": []
+    }
+  },
+  "print_faces": {
+    "all_set": false,
+    "bodies": [
+      {
+        "body": "lower_chassis",
+        "face": "F54:side:l3",
+        "status": "set"
+      },
+      {
+        "body": "upper_shell",
+        "face": "F147:start",
+        "status": "set"
+      },
+      {
+        "body": "btn_left",
+        "face": "F231:-z",
+        "status": "set"
+      },
+      {
+        "body": "btn_right",
+        "face": "F264:-z",
+        "status": "set"
+      },
+      {
+        "body": "btn_side_back",
+        "face": "F277:cap:high:f7aa7741be57f7518b626c092491c9b68c95ce101e46c8c4340b7298bf55b644",
+        "status": "set"
+      },
+      {
+        "body": "btn_side_fwd",
+        "face": "F290:cap:high:f7aa7741be57f7518b626c092491c9b68c95ce101e46c8c4340b7298bf55b644",
+        "status": "set"
+      },
+      {
+        "body": "scroll_wheel",
+        "face": "F292:bottom",
+        "status": "set"
+      },
+      {
+        "body": "scroll_cradle",
+        "face": "F303:-z",
+        "status": "set"
+      },
+      {
+        "body": "pcb_main",
+        "status": "none"
+      },
+      {
+        "body": "sensor_pmw3360",
+        "status": "none"
+      },
+      {
+        "body": "lens_lm19_lsi",
+        "status": "none"
+      },
+      {
+        "body": "switch_left",
+        "status": "none"
+      },
+      {
+        "body": "switch_right",
+        "status": "none"
+      },
+      {
+        "body": "scroll_encoder",
+        "status": "none"
+      },
+      {
+        "body": "switch_middle",
+        "status": "none"
+      },
+      {
+        "body": "mcu_rp2040",
+        "status": "none"
+      },
+      {
+        "body": "usb_c_port",
+        "status": "none"
+      },
+      {
+        "body": "pcb_side_carrier",
+        "status": "none"
+      },
+      {
+        "body": "switch_side_back",
+        "status": "none"
+      },
+      {
+        "body": "switch_side_fwd",
+        "status": "none"
+      },
+      {
+        "body": "battery_keepout",
+        "status": "none"
+      },
+      {
+        "body": "skate_fl",
+        "status": "none"
+      },
+      {
+        "body": "skate_fr",
+        "status": "none"
+      },
+      {
+        "body": "skate_rl",
+        "status": "none"
+      },
+      {
+        "body": "skate_rr",
+        "status": "none"
+      },
+      {
+        "body": "skate_heel",
+        "status": "none"
+      },
+      {
+        "body": "skate_sensor",
+        "status": "none"
+      }
+    ]
+  }
+}

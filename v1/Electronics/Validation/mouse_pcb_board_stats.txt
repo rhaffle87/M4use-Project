@@ -1,0 +1,63 @@
+PCB statistics report
+=====================
+- Date: 23/12/2026 18:37:56
+- Project: mouse_electronics
+- Board name: mouse_electronics
+
+Board
+-----
+- Width: 46,0000 mm
+- Height: 88,0000 mm
+- Area: 3801,50 mm²
+- Front copper area: 2629,731 mm²
+- Back copper area: 3084,749 mm²
+- Min track clearance: 0,1270 mm
+- Min track width: 0,1000 mm
+- Min drill diameter: 0,2000 mm
+- Board stackup thickness: 1,6108 mm
+
+- Front footprint area: 1218,422 mm²
+- Back footprint area: 112,28 mm²
+- Front component density: 32,05 %
+- Back component density: 2,95 %
+Pads
+----
+- Through hole: 37
+- SMD: 255
+- Connector: 0
+- NPTH: 6
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 131
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |          9 |         0 |     9 |
+|SMD:          |         70 |         0 |    70 |
+|Unspecified:  |          6 |         0 |     6 |
+|Total:        |         85 |         0 |    85 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|   131 | Round | 0,2000 mm | 0,2000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|    19 | Round | 0,8500 mm | 0,8500 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     6 | Round | 1,3500 mm | 1,3500 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 2,3000 mm | 2,3000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     4 | Round | 0,2000 mm | 0,2000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 | Round | 0,6500 mm | 0,6500 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0,6000 mm | 1,7000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 |  Slot | 0,6000 mm | 1,2000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 | Round | 1,1000 mm | 1,1000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+|     2 | Round | 1,2500 mm | 1,2500 mm |    PTH |     Pad |        F.Cu |       B.Cu |

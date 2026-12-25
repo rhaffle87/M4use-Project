@@ -1,0 +1,501 @@
+{
+  "joints": {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 310
+      },
+      {
+        "dof": 0,
+        "occurrence": 312
+      },
+      {
+        "dof": 0,
+        "occurrence": 314
+      },
+      {
+        "dof": 0,
+        "occurrence": 316
+      },
+      {
+        "dof": 1,
+        "occurrence": 318
+      },
+      {
+        "dof": 0,
+        "occurrence": 320
+      },
+      {
+        "dof": 0,
+        "occurrence": 322
+      },
+      {
+        "dof": 0,
+        "occurrence": 324
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      310
+    ],
+    "floating": [],
+    "joints": [
+      {
+        "a": 310,
+        "b": 324,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 352,
+        "name": "J_Skates_Fixed",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 310,
+        "b": 322,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 353,
+        "name": "J_PCB_Mounted",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 310,
+        "b": 312,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 354,
+        "name": "J_Shell_Fastened",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 312,
+        "b": 314,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            13.0,
+            23.6
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            13.0,
+            23.6
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 355,
+        "name": "J_MainButtons_Anchored",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 312,
+        "b": 316,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            -29.0,
+            3.0,
+            21.8
+          ],
+          "z": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            -29.0,
+            3.0,
+            21.8
+          ],
+          "z": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 356,
+        "name": "J_SideButtons_Captive",
+        "offset": 0.0,
+        "offset_axis_world": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 322,
+        "b": 320,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            5.8,
+            15.8,
+            6.65
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            5.8,
+            15.8,
+            6.65
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 357,
+        "name": "J_ScrollCradle_Pivot",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 320,
+        "b": 318,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            30.0,
+            17.6
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            30.0,
+            17.6
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 358,
+        "name": "J_ScrollWheel_Spin",
+        "offset": 0.0,
+        "offset_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "revolute",
+        "values": [
+          {
+            "dynamics": null,
+            "limits": null,
+            "name": "angle",
+            "unit": "deg",
+            "value": 0.0
+          }
+        ],
+        "visible": true
+      }
+    ],
+    "links": [],
+    "origins": []
+  },
+  "timeline_count": 335,
+  "timeline_errors": [],
+  "timeline_warnings": [
+    {
+      "error": null,
+      "id": 173,
+      "ms": 18.143,
+      "name": "US_SB_RR_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 2 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 176,
+      "ms": 18.3313,
+      "name": "US_SB_FL_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 3 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 177,
+      "ms": 28.0039,
+      "name": "US_SB_FR_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 4 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 180,
+      "ms": 28.0982,
+      "name": "US_BtnAnchorL_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 5 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 181,
+      "ms": 27.5508,
+      "name": "US_BtnAnchorR_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 6 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 182,
+      "ms": 31.3767,
+      "name": "US_SidePCBMount_Rear",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 7 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 183,
+      "ms": 29.5993,
+      "name": "US_SidePCBMount_Front",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 8 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 185,
+      "ms": 36.3449,
+      "name": "US_SplitBaffle_R",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 9 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 188,
+      "ms": 38.3618,
+      "name": "US_SkirtCurtain_L",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 10 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 189,
+      "ms": 44.068000000000005,
+      "name": "US_SkirtCurtain_R",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_us_int`, so `_us_int` is now in 11 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 228,
+      "ms": 9.2602,
+      "name": "BL_Bridge_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_bl_int`, so `_bl_int` is now in 2 separate pieces (New Body makes it a body of its own)"
+    },
+    {
+      "error": null,
+      "id": 261,
+      "ms": 9.6401,
+      "name": "BR_Bridge_Raw",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": "the joined piece doesn't touch `_br_int`, so `_br_int` is now in 2 separate pieces (New Body makes it a body of its own)"
+    }
+  ],
+  "params_count": 74
+}

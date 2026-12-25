@@ -1,0 +1,8306 @@
+(export
+	(version "E")
+	(design
+		(source "e:\\Projects\\3d-mouse\\OpenSource-Mouse\\Electronics\\KiCad\\mouse_electronics.kicad_sch")
+		(date "2026-12-23T18:36:37")
+		(tool "Eeschema 10.0.9")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "OpenSource-Mouse — Main Electronics (Root)")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "mouse_electronics.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/01_USB_C/")
+			(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			(title_block
+				(title "01 USB-C, ESD Protection & PPTC Fuse")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "01_USB_C.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/02_MCU/")
+			(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			(title_block
+				(title "02 RP2040 MCU, QSPI Flash & 12MHz Crystal")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "02_MCU.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/03_Optical_Sensor/")
+			(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			(title_block
+				(title "03 PixArt PMW3360DM-T2QU Optical Sensor")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "03_Optical_Sensor.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/04_Mouse_Buttons/")
+			(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			(title_block
+				(title "04 Main Click Switches & Side-PCB Interconnect")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "04_Mouse_Buttons.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "6")
+			(name "/05_Scroll_Encoder/")
+			(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			(title_block
+				(title "05 Kailh 11mm Scroll Wheel Encoder")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "05_Scroll_Encoder.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "7")
+			(name "/06_Power_Management/")
+			(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			(title_block
+				(title "06 Power Management (3.3V & 1.9V LDOs)")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "06_Power_Management.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "8")
+			(name "/07_Programming_Debug/")
+			(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			(title_block
+				(title "07 BOOTSEL, Reset, SWD & Wireless Expansion")
+				(company "OpenSource-Mouse")
+				(rev "1.0")
+				(date "2026-12-20")
+				(source "07_Programming_Debug.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "H1")
+			(value "M2")
+			(footprint "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "mouse_electronics")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mouse_electronics.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e209b02e-487a-496a-82d2-6c251ab7942e")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2")
+			(footprint "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "mouse_electronics")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mouse_electronics.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0eba8c3b-7f5d-4138-9213-fc062a9b97d9")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M2")
+			(footprint "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "mouse_electronics")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mouse_electronics.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d28501d6-3fb9-4794-9b2e-e3f2e06214da")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M2")
+			(footprint "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "mouse_electronics")
+			)
+			(property
+				(name "Sheetfile")
+				(value "mouse_electronics.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "98a9241c-9353-4b00-a711-22746b4d8cc4")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "USBLC6-2SC6")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(fields
+				(field
+					(name "MPN") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "USBLC6-2SC6")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "USBLC6-2SC6")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "26664387-04d2-4f2d-ae5b-4470add47740")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "500mA")
+			(footprint "Fuse:Fuse_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "MF-FSMF050X-2")
+				(field
+					(name "Footprint") "Fuse:Fuse_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Polyfuse")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "MF-FSMF050X-2")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "16bd4d2a-05f9-4d89-ace5-cffa19ee36cb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "TYPE-C-31-M-12")
+			(footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+			(fields
+				(field
+					(name "MPN") "TYPE-C-31-M-12")
+				(field
+					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "USB_C_Receptacle_USB2.0_16P")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TYPE-C-31-M-12")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "8e4245b5-3c74-4f71-9f16-903cd3fd953c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402JR-070RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402JR-070RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "03f9b274-4086-408b-b7ce-6c5bd31d809e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "e49d224e-0a46-462b-88d4-d8162e5001ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "5.1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-075K1L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-075K1L")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_USB_C")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_USB_C.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_USB_C/")
+				(tstamps "/fe65821a-969b-4dfc-96e4-55ef97f541a8/")
+			)
+			(tstamps "84ffc87d-11cc-4455-af62-ae14fb9b1486")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "15pF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402JRNPO9BN150")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402JRNPO9BN150")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "1fe67ba4-4407-400a-897b-8029c75aae39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "15pF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402JRNPO9BN150")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402JRNPO9BN150")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "a634141a-397a-43a7-93d7-8a8e8588b9de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "97975ccf-d9b1-4ace-900f-b201e05eb1d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "d77abc22-907a-47aa-af40-c82b80405ec8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "c2a4d32c-e727-4887-ad09-240594725941")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "612d2c30-cfd4-4a71-9499-b1d5b0ce3e52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "a292c82b-d9ef-41a5-9671-9f23a55e69f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "a6e9cfc7-7a88-4f63-9ae7-44797e7945af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "1a467c53-1d10-4bce-ae92-23f272c0d316")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CL05A105KA5NQNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL05A105KA5NQNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "68b428a0-143d-44b7-8f04-81d4cd114c0a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "65ac14ab-a8b2-4992-9252-08d3f2b07394")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "7955f37d-496e-4dab-b6d7-afac4695b53e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "GREEN")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "19-217/GHC-YR1S2/3T")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "LED")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "19-217/GHC-YR1S2/3T")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "cd90d00d-6e38-4e1c-ae9a-20e5c69e3e8c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "27R")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0727RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0727RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "c752537d-3ea3-4143-b112-d163abeb4fe5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "27R")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0727RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0727RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "dc31d4fc-6cb6-463c-8430-10d6b736e806")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "d281863c-8539-4526-a608-726c91e2ff8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "5497ea2b-569f-471b-9c79-639c0da1e685")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "0fa2cf36-53d2-4fd5-a2a6-c41bcaa6c4a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "RP2040")
+			(footprint "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias")
+			(fields
+				(field
+					(name "MPN") "RP2040")
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "RP2040")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RP2040")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "854c86c3-a025-400a-b0fc-2d210f56b635")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "W25Q16JVUXIQ")
+			(footprint "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm")
+			(fields
+				(field
+					(name "MPN") "W25Q16JVUXIQ")
+				(field
+					(name "Footprint") "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "W25Q16JVUXIQ")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "W25Q16JVUXIQ")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "5d9193e0-0624-4445-97c6-cf87527b5b41")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "12MHz")
+			(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+			(fields
+				(field
+					(name "MPN") "ABM8-272-T3")
+				(field
+					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Crystal_GND24")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "ABM8-272-T3")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_MCU")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_MCU.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_MCU/")
+				(tstamps "/616f3444-f9c0-4b0d-9b90-3c3da4d98303/")
+			)
+			(tstamps "ec50ba75-fe6d-4120-953d-5c7addf1d9a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "4.7uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A475KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A475KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "da627606-8da6-49de-b909-7b7f51a04855")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "efcf349c-1542-4fff-974c-03c002b8cec4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "8e00925d-6e49-466d-b213-08a445889d50")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "84976a3f-d45b-455b-902b-f43c3213a48f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CL05A105KA5NQNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL05A105KA5NQNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "917d9c42-e95e-48c9-bde2-8e5d7714857f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "0320c607-dc95-4648-b305-11e6a038dd84")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "15R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0715RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0715RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "bf1ad4e3-6402-4803-b447-8ebcb5ae3e91")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "aa822dd3-bb77-43df-827e-d0e08c9a265e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "18add141-a951-44be-b7ba-a23ec157f17c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "847a798a-399b-4d43-bec8-cf57d1d0a998")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "PMW3360DM-T2QU")
+			(footprint "Mouse_Custom:PMW3360DM-T2QU")
+			(fields
+				(field
+					(name "MPN") "PMW3360DM-T2QU")
+				(field
+					(name "Footprint") "Mouse_Custom:PMW3360DM-T2QU")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "PMW3360DM-T2QU")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "PMW3360DM-T2QU")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_Optical_Sensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_Optical_Sensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_Optical_Sensor/")
+				(tstamps "/76a7419f-5d7a-432e-96b6-7e1e8068c2d3/")
+			)
+			(tstamps "5cd684ec-b2bc-481e-9235-7b4f4d761ba6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "7c9b3be2-04a8-4d41-9954-820dc00a6613")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "2b2bf0a3-610f-4fd9-8b5d-b85ddcc92c67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "7893b121-2aa5-42d9-a54c-245ba3bdbe98")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "8daa7287-9f06-47b8-a3ad-8cd4c9036335")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "37859a4b-ba90-490c-b31d-235e661ed520")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "SM04B-SRSS-TB")
+			(footprint "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
+			(fields
+				(field
+					(name "MPN") "SM04B-SRSS-TB(LF)(SN)")
+				(field
+					(name "Footprint") "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Conn_01x04")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SM04B-SRSS-TB(LF)(SN)")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "270b230b-a92c-4626-bc78-5861501bf762")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "MP")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "ac78dd42-431d-4a2f-a567-af3da00c2557")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "cad5de07-103f-46de-95ea-fdfaa982fc46")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "525a914d-cd44-417b-bf30-0ba4318ae2cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "6b406b2e-367a-43d1-9b47-27087d02abbe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "2605888c-c3bf-47c6-8f9d-2b79473d4969")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "f72d9ffe-b5cc-4049-9fb1-118f037a26e9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "D2FC-F-7N")
+			(footprint "Mouse_Custom:SW_Micro_Omron_D2FC-F-7N")
+			(fields
+				(field
+					(name "MPN") "D2FC-F-7N")
+				(field
+					(name "Footprint") "Mouse_Custom:SW_Micro_Omron_D2FC-F-7N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Omron_D2FC-F-7N")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "D2FC-F-7N")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "422eb1a9-64e8-4650-88d6-71478b8c7a64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "D2FC-F-7N")
+			(footprint "Mouse_Custom:SW_Micro_Omron_D2FC-F-7N")
+			(fields
+				(field
+					(name "MPN") "D2FC-F-7N")
+				(field
+					(name "Footprint") "Mouse_Custom:SW_Micro_Omron_D2FC-F-7N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Omron_D2FC-F-7N")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "D2FC-F-7N")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "f62f5a7e-f071-4a63-8f00-ea74e6b6a8d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW3")
+			(value "CMI627301D07")
+			(footprint "Mouse_Custom:SW_Tact_Kailh_CMI627301D07")
+			(fields
+				(field
+					(name "MPN") "CMI627301D07")
+				(field
+					(name "Footprint") "Mouse_Custom:SW_Tact_Kailh_CMI627301D07")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Kailh_CMI627301D07")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CMI627301D07")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "39b1bf2e-f28f-4a56-b50c-27be91c28921")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "TP_DPI")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_Mouse_Buttons")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_Mouse_Buttons.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/04_Mouse_Buttons/")
+				(tstamps "/2b0ba155-eed6-4e6b-b45c-7515321dd817/")
+			)
+			(tstamps "9c0ecc4b-8003-4525-988c-09c41b80915f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_Scroll_Encoder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_Scroll_Encoder.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_Scroll_Encoder/")
+				(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			)
+			(tstamps "d9722d82-21ec-4b55-89dd-d69f05048e13")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C25")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX7R7BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX7R7BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_Scroll_Encoder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_Scroll_Encoder.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_Scroll_Encoder/")
+				(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			)
+			(tstamps "c43b3120-9525-495f-b671-e57038945634")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "ENC1")
+			(value "CEN98_11mm")
+			(footprint "Mouse_Custom:RotaryEncoder_Kailh_CEN98_11mm")
+			(fields
+				(field
+					(name "MPN") "CEN98-11mm")
+				(field
+					(name "Footprint") "Mouse_Custom:RotaryEncoder_Kailh_CEN98_11mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Kailh_CEN98_11mm")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CEN98-11mm")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_Scroll_Encoder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_Scroll_Encoder.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_Scroll_Encoder/")
+				(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			)
+			(tstamps "21c1ef9a-3216-482b-94e5-9266c76d38a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "S1")
+						)
+						(pin
+							(num "S2")
+						)
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+						(pin
+							(num "B")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_Scroll_Encoder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_Scroll_Encoder.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_Scroll_Encoder/")
+				(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			)
+			(tstamps "01becf54-937c-48f7-92dd-927fa3360c48")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_Scroll_Encoder")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_Scroll_Encoder.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_Scroll_Encoder/")
+				(tstamps "/65751761-8964-40ce-b5c9-e0efcc44bbe4/")
+			)
+			(tstamps "61841bf3-2a27-4b79-b5bd-7a95b60ae30c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "4.7uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A475KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A475KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "db802469-b3d7-494e-8571-8a1cbfa79bb4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C27")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "2d14fc58-4f79-40c4-b8ea-4e470074546f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C28")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "30b03f53-6078-4c6b-a316-be9cdc74bc25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "a4f96dbd-f431-4f0d-b7bb-a95e44b13bb9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "c90e6b2f-9e9e-4281-a3cd-62e13665512f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C31")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "45aa4dfb-401d-47ba-bebe-da5d6c685a7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C32")
+			(value "10uF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106KP8NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "1f1813ed-3107-467f-a05c-22c601110718")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C33")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "a61eadd2-2b18-491a-af04-8da3cf045b9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "TP_VBUS")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "6d60ea8b-1d7a-47c0-9b16-c2268ed9d88c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "TP_VDD3V3")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "6f124d2a-3237-4aa7-a255-689bb34446a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "TP_VDD1V9")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "22c2d549-6b02-41af-9554-26fd4d479cc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "TP_GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "f23ed08c-b68c-468a-b659-143865709c45")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "AP2112K-3.3")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "MPN") "AP2112K-3.3TRG1")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "AP2112K-3.3")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "AP2112K-3.3TRG1")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "e3eb6ede-12a4-455b-bca7-788a95da8633")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "TLV75519PDBVR")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "MPN") "TLV75519PDBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TLV75519PDBVR")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TLV75519PDBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_Power_Management")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_Power_Management.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_Power_Management/")
+				(tstamps "/b8a6d657-63cb-4c3d-aa9e-a624913a94a7/")
+			)
+			(tstamps "01d40157-2066-448a-9716-8f0c6e32a4cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C34")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "CC0402KRX5R6BB104")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CC0402KRX5R6BB104")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "515dae94-4ef5-4633-9954-a71f0ff3f16b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "J_SWD_DNP")
+			(footprint "Mouse_Custom:Conn_PadHeader_1x03_P1.27mm_SMD_DNP")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:Conn_PadHeader_1x03_P1.27mm_SMD_DNP")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Conn_01x03")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "c1cf1a3b-8389-4679-899e-99c644dcabbc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "J_EXP_DNP")
+			(footprint "Mouse_Custom:Conn_PadHeader_1x08_P1.27mm_SMD_DNP")
+			(fields
+				(field
+					(name "Footprint") "Mouse_Custom:Conn_PadHeader_1x08_P1.27mm_SMD_DNP")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "Conn_01x08")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "0362b4a5-6273-4aa0-8163-afe9474a13c2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-071KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-071KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "59eac674-3de0-4ea9-bf61-fb0da03dcede")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(fields
+				(field
+					(name "MPN") "RC0402FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "RC0402FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "2c86ddfc-f5cc-4194-80f1-31ac7bb88744")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW4")
+			(value "BOOTSEL")
+			(footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+			(fields
+				(field
+					(name "MPN") "TS-1187A-B-A-B")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "SW_Push")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TS-1187A-B-A-B")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "132fe218-43aa-4843-94e7-9ef5bc54132c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW5")
+			(value "RESET")
+			(footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+			(fields
+				(field
+					(name "MPN") "TS-1187A-B-A-B")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "SW_Push")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "TS-1187A-B-A-B")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "1d3b4232-b785-4f08-87cb-b839fe1b4bdc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "TP_GP15")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mouse_Custom")
+				(part "TestPoint")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_Programming_Debug")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_Programming_Debug.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/07_Programming_Debug/")
+				(tstamps "/eb8a2549-bae6-4db5-88ca-2240d83399f9/")
+			)
+			(tstamps "39707ecc-f340-4a93-aecb-c3c45b33bb9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Mouse_Custom")
+			(part "AP2112K-3.3")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AP2112K-3.3")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "VOUT")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "C")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Conn_01x03")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "SWD")
+				(field
+					(name "Footprint") "Mouse_Custom:Conn_PadHeader_1x03_P1.27mm_SMD_DNP")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Conn_01x04")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "JST_SH_4P")
+				(field
+					(name "Footprint") "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+				(pin
+					(num "MP")
+					(name "MP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Conn_01x08")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "EXP_1x08")
+				(field
+					(name "Footprint") "Mouse_Custom:Conn_PadHeader_1x08_P1.27mm_SMD_DNP")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "8")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Crystal_GND24")
+			(fields
+				(field
+					(name "Reference") "Y")
+				(field
+					(name "Value") "12MHz")
+				(field
+					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "G")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "G")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Kailh_CEN98_11mm")
+			(fields
+				(field
+					(name "Reference") "ENC")
+				(field
+					(name "Value") "CEN98_11mm")
+				(field
+					(name "Footprint") "Mouse_Custom:RotaryEncoder_Kailh_CEN98_11mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "B")
+					(name "B")
+					(type "passive")
+				)
+				(pin
+					(num "C")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "S1")
+					(name "S1")
+					(type "passive")
+				)
+				(pin
+					(num "S2")
+					(name "S2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Kailh_CMI627301D07")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "CMI627301D07")
+				(field
+					(name "Footprint") "Mouse_Custom:SW_Tact_Kailh_CMI627301D07")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "LED")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "MountingHole")
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "M2")
+				(field
+					(name "Footprint") "Mouse_Custom:MountingHole_2.3mm_M2_NPTH")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Omron_D2FC-F-7N")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "D2FC-F-7N")
+				(field
+					(name "Footprint") "Mouse_Custom:SW_Micro_Omron_D2FC-F-7N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "COM")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "NO")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "NC")
+					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "PMW3360DM-T2QU")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "PMW3360DM-T2QU")
+				(field
+					(name "Footprint") "Mouse_Custom:PMW3360DM-T2QU")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC1")
+					(type "no_connect")
+				)
+				(pin
+					(num "2")
+					(name "NC2")
+					(type "no_connect")
+				)
+				(pin
+					(num "3")
+					(name "VDDPIX")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "VDDIO")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "NC6")
+					(type "no_connect")
+				)
+				(pin
+					(num "7")
+					(name "~{NRESET}")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "~{MOTION}")
+					(type "output")
+				)
+				(pin
+					(num "10")
+					(name "SCLK")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "MOSI")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "MISO")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "~{NCS}")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "NC14")
+					(type "no_connect")
+				)
+				(pin
+					(num "15")
+					(name "LED_P")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "NC16")
+					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "Polyfuse")
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Polyfuse")
+				(field
+					(name "Footprint") "Fuse:Fuse_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "R")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "RP2040")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "RP2040")
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IOVDD")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GPIO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "GPIO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GPIO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "GPIO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "GPIO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "GPIO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "GPIO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "GPIO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IOVDD")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GPIO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "GPIO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "GPIO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "GPIO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "GPIO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "GPIO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "GPIO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "GPIO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "TESTEN")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "XIN")
+					(type "input")
+				)
+				(pin
+					(num "21")
+					(name "XOUT")
+					(type "output")
+				)
+				(pin
+					(num "22")
+					(name "IOVDD")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "DVDD")
+					(type "power_in")
+				)
+				(pin
+					(num "24")
+					(name "SWCLK")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "RUN")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "GPIO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "GPIO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "GPIO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "GPIO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "GPIO20")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "GPIO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "IOVDD")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "GPIO22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "GPIO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "GPIO24")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "GPIO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "GPIO26/ADC0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "GPIO27/ADC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "GPIO28/ADC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "GPIO29/ADC3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "IOVDD")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "ADC_AVDD")
+					(type "power_in")
+				)
+				(pin
+					(num "44")
+					(name "VREG_VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "45")
+					(name "VREG_VOUT")
+					(type "power_out")
+				)
+				(pin
+					(num "46")
+					(name "USB_DM")
+					(type "bidirectional")
+				)
+				(pin
+					(num "47")
+					(name "USB_DP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "48")
+					(name "USB_VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "49")
+					(name "IOVDD")
+					(type "passive")
+				)
+				(pin
+					(num "50")
+					(name "DVDD")
+					(type "passive")
+				)
+				(pin
+					(num "51")
+					(name "QSPI_SD3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "52")
+					(name "QSPI_SCLK")
+					(type "output")
+				)
+				(pin
+					(num "53")
+					(name "QSPI_SD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "54")
+					(name "QSPI_SD2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "55")
+					(name "QSPI_SD1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "56")
+					(name "~{QSPI_SS}")
+					(type "output")
+				)
+				(pin
+					(num "57")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "SW_Push")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "TLV75519PDBVR")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TLV75519PDBVR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "OUT")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "TestPoint")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TP")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "USBLC6-2SC6")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IO1_IN")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "IO2_IN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "IO2_OUT")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "IO1_OUT")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "USB_C_Receptacle_USB2.0_16P")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TYPE-C-31-M-12")
+				(field
+					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A6")
+					(name "DP1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A7")
+					(name "DN1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B6")
+					(name "DP2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B7")
+					(name "DN2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mouse_Custom")
+			(part "W25Q16JVUXIQ")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "W25Q16JVUXIQ")
+				(field
+					(name "Footprint") "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~{CS}")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "DO/IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "~{WP}/IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "DI/IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "CLK")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "~{HOLD}/IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "EP")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Mouse_Custom")
+			(uri "${KIPRJMOD}/../Libraries/Symbols/Mouse_Custom.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "BOOT_SW")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "BTN_BACK")
+			(class "Default")
+			(node
+				(ref "C22")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "GPIO9_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "BTN_DPI")
+			(class "Default")
+			(node
+				(ref "R18")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "GPIO11_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "BTN_FORWARD")
+			(class "Default")
+			(node
+				(ref "C23")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "GPIO10_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "BTN_LEFT")
+			(class "Default")
+			(node
+				(ref "C19")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "NO_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "GPIO6_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "BTN_MIDDLE")
+			(class "Default")
+			(node
+				(ref "C21")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "GPIO8_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "BTN_RIGHT")
+			(class "Default")
+			(node
+				(ref "C20")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "NO_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "GPIO7_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "DVDD_1V1")
+			(class "Power,Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "DVDD_23")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "45")
+				(pinfunction "VREG_VOUT_45")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "50")
+				(pinfunction "DVDD_50")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "ENC_A")
+			(class "Default")
+			(node
+				(ref "C24")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ENC1")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "GPIO12_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "ENC_B")
+			(class "Default")
+			(node
+				(ref "C25")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ENC1")
+				(pin "B")
+				(pinfunction "B_B")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "GPIO13_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "EXP_SPI1_CSN")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "GPIO17_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "EXP_SPI1_RX")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "GPIO16_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "EXP_SPI1_SCK")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "GPIO18_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "EXP_SPI1_TX")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "7")
+				(pinfunction "7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "30")
+				(pinfunction "GPIO19_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "EXP_VBAT_ADC")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "38")
+				(pinfunction "GPIO26/ADC0_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "EXP_WAKE")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "8")
+				(pinfunction "8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "GPIO20_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "GND")
+			(class "Power,Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C25")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C27")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C32")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C33")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C34")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ENC1")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "ENC1")
+				(pin "S1")
+				(pinfunction "S1_S1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ENC1")
+				(pin "S2")
+				(pinfunction "S2_S2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "MP")
+				(pinfunction "MP_MP")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "TESTEN_19")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "57")
+				(pinfunction "GND_57")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "EP_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "G_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "LED_A")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "LED_STATUS")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "GPIO14_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "MCU_RUN")
+			(class "Default")
+			(node
+				(ref "C34")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "RUN_26")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(J1-CC1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(J1-CC2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(J1-SHIELD)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "PMW_LED_P")
+			(class "SPI,Default")
+			(node
+				(ref "R9")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "15")
+				(pinfunction "LED_P_15")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "PMW_MISO")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "GPIO0_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "12")
+				(pinfunction "MISO_12")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "26")
+			(name "PMW_MOSI")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "GPIO3_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "11")
+				(pinfunction "MOSI_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "27")
+			(name "PMW_MOTION")
+			(class "SPI,Default")
+			(node
+				(ref "R12")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "GPIO4_6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "~{MOTION}_9")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "28")
+			(name "PMW_NCS")
+			(class "SPI,Default")
+			(node
+				(ref "R10")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "GPIO1_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "13")
+				(pinfunction "~{NCS}_13")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "PMW_NRESET")
+			(class "SPI,Default")
+			(node
+				(ref "R11")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "GPIO5_7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "~{NRESET}_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "PMW_SCLK")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GPIO2_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "SCLK_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "31")
+			(name "QSPI_SCLK")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "52")
+				(pinfunction "QSPI_SCLK_52")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "CLK_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "32")
+			(name "QSPI_SD0")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "53")
+				(pinfunction "QSPI_SD0_53")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "DI/IO0_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "33")
+			(name "QSPI_SD1")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "55")
+				(pinfunction "QSPI_SD1_55")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "DO/IO1_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "34")
+			(name "QSPI_SD2")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "54")
+				(pinfunction "QSPI_SD2_54")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "~{WP}/IO2_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "35")
+			(name "QSPI_SD3")
+			(class "SPI,Default")
+			(node
+				(ref "U1")
+				(pin "51")
+				(pinfunction "QSPI_SD3_51")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "~{HOLD}/IO3_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "36")
+			(name "QSPI_SS_N")
+			(class "SPI,Default")
+			(node
+				(ref "R21")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "56")
+				(pinfunction "~{QSPI_SS}_56")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "~{CS}_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "37")
+			(name "SWCLK")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "SWCLK_24")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "38")
+			(name "SWDIO")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "SWDIO_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "TP_GP15")
+			(class "Default")
+			(node
+				(ref "TP6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "GPIO15_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "40")
+			(name "USB_DM")
+			(class "USB_Diff,Default")
+			(node
+				(ref "D1")
+				(pin "6")
+				(pinfunction "IO1_OUT_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "USB_DM_CONN")
+			(class "USB_Diff,Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "IO1_IN_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "DN1_A7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "DN2_B7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "USB_DM_MCU")
+			(class "USB_Diff,Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "46")
+				(pinfunction "USB_DM_46")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "USB_DP")
+			(class "USB_Diff,Default")
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "IO2_OUT_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "USB_DP_CONN")
+			(class "USB_Diff,Default")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "IO2_IN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "DP1_A6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "DP2_B6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "USB_DP_MCU")
+			(class "USB_Diff,Default")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "47")
+				(pinfunction "USB_DP_47")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "VBUS")
+			(class "Power,Default")
+			(node
+				(ref "C26")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C27")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "47")
+			(name "VBUS_RAW")
+			(class "Power,Default")
+			(node
+				(ref "D1")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "VDD1V9")
+			(class "Power,Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C32")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C33")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "OUT_5")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "49")
+			(name "VDD3V3")
+			(class "Power,Default")
+			(node
+				(ref "C17")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C31")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "IOVDD_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IOVDD_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "IOVDD_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "IOVDD_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "42")
+				(pinfunction "IOVDD_42")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "43")
+				(pinfunction "ADC_AVDD_43")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "44")
+				(pinfunction "VREG_VIN_44")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "48")
+				(pinfunction "USB_VDD_48")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "49")
+				(pinfunction "IOVDD_49")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "VCC_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "VOUT_5")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "IN_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "VDDIO_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "50")
+			(name "VDDPIX")
+			(class "Power,Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "VDDPIX_3")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "51")
+			(name "XTAL_DRV")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "XTAL_IN")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "XIN_20")
+				(pintype "input")
+			)
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "XTAL_OUT")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "XOUT_21")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(J1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(J1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(SW1-NC-Pad3)")
+			(class "Default")
+			(node
+				(ref "SW1")
+				(pin "3")
+				(pinfunction "NC_3")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(SW2-NC-Pad3)")
+			(class "Default")
+			(node
+				(ref "SW2")
+				(pin "3")
+				(pinfunction "NC_3")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U1-GPIO21-Pad32)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "GPIO21_32")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U1-GPIO22-Pad34)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "GPIO22_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U1-GPIO23-Pad35)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "GPIO23_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(U1-GPIO24-Pad36)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "36")
+				(pinfunction "GPIO24_36")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(U1-GPIO25-Pad37)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "37")
+				(pinfunction "GPIO25_37")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U1-GPIO27{slash}ADC1-Pad39)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "39")
+				(pinfunction "GPIO27/ADC1_39")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(U1-GPIO28{slash}ADC2-Pad40)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "40")
+				(pinfunction "GPIO28/ADC2_40")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(U1-GPIO29{slash}ADC3-Pad41)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "41")
+				(pinfunction "GPIO29/ADC3_41")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(U3-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U4-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U5-NC1-Pad1)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "NC1_1")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U5-NC2-Pad2)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "NC2_2")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U5-NC6-Pad6)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "NC6_6")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U5-NC14-Pad14)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "14")
+				(pinfunction "NC14_14")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U5-NC16-Pad16)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "16")
+				(pinfunction "NC16_16")
+				(pintype "no_connect")
+			)
+		)
+	)
+)

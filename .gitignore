@@ -1,0 +1,26 @@
+# Local historical archive (excluded from GitHub repo to keep clone fast & clean)
+_archive/
+
+# KiCad lock, local preferences, backups & caches
+*~lock*
+*.kicad_prl
+*-backups/
+fp-info-cache
+
+# SolidCraft lock, temp copies & backup artifacts
+.~*.lock
+*.sc.bak
+_*copy*.sc
+
+# Python / linters / IDEs
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.qodo/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

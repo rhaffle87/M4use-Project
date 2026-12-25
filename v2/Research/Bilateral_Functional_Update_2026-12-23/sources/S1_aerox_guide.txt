@@ -1,0 +1,1231 @@
+
+--- PDF PAGE 1 ---
+AEROX 3
+WIRELESS
+PRODUCT
+INFORMATION
+GUIDE
+
+--- PDF PAGE 2 ---
+CONTENTS
+
+
+
+
+
+              Product overview                        6–7
+
+              Setup                                  8
+                 Connecting via 2.4 GHz wireless
+                    Pairing via Bluetooth
+
+               Battery level indicator                     9
+
+                Translations
+                 Español                                      10
+                                                                 12         简体中文
+                                                                 14         繁體中文
+                                                               16         日本語
+                                                                18          한국어
+                Deutsch                               20
+                                                     22                Русский
+                   Français                                24
+                      Italiano                                26
+                 Português                              28
+                    Polski                                 30
+
+               Regulatory                              32
+
+--- PDF PAGE 3 ---
+WELCOME TO AEROX 3
+
+
+
+
+Your new mouse is the result of our unyielding pursuit
+of perfection for over 20 years. We poured our hearts
+into creating the best possible ultra lightweight gaming
+mouse, optimizing it for speed and performance. The
+SteelSeries Aerox 3 is engineered to get the fastest
+swipes, so you can beat the competition to the trigger.
+When milliseconds count, speed matters.
+
+
+
+
+
+                                                            3
+
+--- PDF PAGE 4 ---
+   STEELSERIES ENGINE
+
+
+
+
+
+                                  STEELSERIES ENGINE
+
+
+
+
+
+             To enjoy GameSense integration, program macros, and
+              customize lighting effects and other mouse settings on your
+           new Aerox 3 Wireless mouse, download SteelSeries Engine at
+              steelseries.com/engine
+
+
+
+
+
+4
+
+--- PDF PAGE 5 ---
+                                                               find help at support.steelseries.com
+
+
+
+
+PACKAGE CONTENTS         SYSTEM REQUIREMENTS /
+                            COMPATIBILITY
+Aerox 3 Wireless Mouse
+                             PC
+USB Type-C to USB Type-A Super
+Mesh Data/Charging Cable (5’9”/1,8 m)   Mac
+
+USB Type-C Wireless Dongle            Xbox
+
+Extension Adapter                STEELSERIES ENGINE
+                        SOFTWARE REQUIREMENTS
+Product Information Guide
+                                         Platforms
+
+                                     Windows 7+
+
+                                 Mac OS X 10.13+
+
+                                     160 MB of free hard drive space for
+                                                 installation
+
+
+
+
+
+                                                                 5
+
+--- PDF PAGE 6 ---
+   PRODUCT OVERVIEW
+
+
+
+
+
+        1   Left Trigger
+
+      2   Right Trigger                                        1          2
+
+      3   Scroll Wheel
+
+      4   CPI Button                     3
+
+      5   Side Button 1
+                                       4
+
+      6   Side Button 2
+                                    5
+
+                                     6
+
+
+
+
+
+6
+
+--- PDF PAGE 7 ---
+                   Find accessories and replacement parts at steelseries.com/gaming-accessories
+
+
+
+
+
+7   Virgin-grade PTFE Feet
+
+8   Wireless Mode Switch
+
+9  TrueMove Air Sensor
+
+                                     7
+10 USB Type-C to USB Type-A
+    SuperMesh Data/Charging
+    Cable
+
+11  USB Type-C Wireless Dongle         8
+12  Extension Adapter                                                                                                      OFF  2.4G
+
+          10                      9
+
+
+
+
+    11                12
+                                     7
+
+
+
+
+
+                                                                          7
+
+--- PDF PAGE 8 ---
+   SETUP             More detailed product information at steelseries.com/aerox-3-wireless
+
+
+
+
+    CONNECTING VIA              PAIRING VIA
+      2.4 GHZ WIRELESS           BLUETOOTH
+
+        1  Connect the Aerox 3 Wireless             1   Initiate Bluetooth pairing
+         Dongle 11 to an available USB          mode on your Bluetooth 5.0 or
+          port on your device.                       higher enabled device.
+
+      2  Toggle the Wireless Mode            2  Hold the CPI Button 4 and
+         Switch 8 to the “2.4 GHz”                toggle the Wireless Mode
+           position.                               Switch 8 to the Bluetooth
+                                                         position to turn on your
+      3  The mouse and dongle will
+                                              mouse.
+          automatically pair.
+                                         3  The Mouse lighting will start
+      4  To further customize your
+                                                         blinking blue when searching
+         mouse, or re-pair a Wireless
+                                                         for a connection.
+         Dongle 11, download the
+          SteelSeries Engine software          4  Select “Aerox 3 Wireless”
+         from steelseries.com/engine             on your Bluetooth-enabled
+                                                      device.
+
+
+
+
+
+8
+
+--- PDF PAGE 9 ---
+BATTERY LEVEL INDICATOR
+
+
+
+
+
+The mouse lighting will flash
+yellow to notify you about battery
+life:
+
+
+    minute        hours of battery
+ 5           2     intervals      remaining
+
+    minute        hours of battery
+ 2               1.5     intervals      remaining
+
+    minute       hour of battery
+ 1               1     interval       remaining
+
+
+When charging, the lighting will
+flash green for 10 seconds, before
+resuming default lighting.
+
+
+
+
+
+                                                                   9
+
+--- PDF PAGE 10 ---
+   ESPAÑOL
+
+     CONTENIDO DE LA CAJA            VISTA GENERAL DEL PRODUCTO
+       Ratón inalámbrico Aerox 3                      1   Gatillo izquierdo
+       Cable de carga/datos Super Mesh USB     2   Gatillo derecho
+        tipo C a USB tipo A (5'9"/1,8 m)
+                                          3  Rueda de desplazamiento
+       Adaptador inalámbrico USB tipo C
+                                          4  Botón CPI
+       Adaptador de extensión
+                                        5  Botón lateral 1
+       Guía de información sobre el producto
+                                        6  Botón lateral 2
+      REQUISITOS DEL SISTEMA/            7   Pies de Virgin-grade PTFE
+      COMPATIBILIDAD                    8   Interruptor de modo inalámbrico
+     PC / Mac / Xbox
+                                        9  Sensor TrueMove Air
+      REQUISITOS DE SOFTWARE DEL       10  Cable de carga/datos Super Mesh
+     MOTOR STEELSERIES                USB tipo C a USB tipo A
+       Plataformas                                    11  Adaptador inalámbrico USB tipo C
+      Windows 7 o superior                     12  Adaptador de extensión
+     Mac OS X 10.13 o superior              * Podrás encontrar accesorios y piezas
+      160 MB de espacio libre en disco duro       de repuesto en
+       para la instalación                             steelseries.com/gaming-accessories
+      * Ayuda en
+         support.steelseries.com
+
+
+
+
+
+10
+
+--- PDF PAGE 11 ---
+CONFIGURACIÓN                    3  La iluminación del ratón comenzará
+                                           a parpadear en azul cuando busque
+CONEXIÓN VÍA
+                                         una conexión.
+INALÁMBRICA A 2,4 GHZ
+ 1  Conecta el adaptador inalámbrico     4  Selecciona "Aerox 3 Wireless" en el
+    Aerox 3 11 a un puerto USB                 dispositivo con Bluetooth.
+     disponible en tu dispositivo.
+                              INDICADOR DE NIVEL DE BATERÍA
+ 2  Cambia el interruptor de modo                                      La iluminación del ratón parpadeará en
+    inalámbrico 8 a la posición "2,4                                               amarillo para informar de la duración de
+    GHz".                                          la batería:
+ 3   El ratón y el adaptador se
+    emparejarán automáticamente.         5  minutos      2   horas restantes
+                                               (frecuencia)    de batería
+ 4  Para personalizar aún más tu ratón
+    o volver a emparejar el adaptador       2  minutos       1.5  horas restantes
+    inalámbrico 11, descarga el                 (frecuencia)    de batería
+    software              SteelSeries Engine de                                           minuto                                                                     restante                                                                     1   hora                                                 1    steelseries.com/engine                                               (frecuencia)                                                      de batería
+* Información más detallada sobre el
+ producto en                           Durante la carga, la iluminación
+  steelseries.com/aerox-3-wireless         parpadeará en verde durante 10
+                                     segundos antes de reanudar la
+EMPAREJAMIENTO VÍA                  iluminación predeterminada.
+BLUETOOTH
+ 1   Inicia el modo de empareja­miento
+    Bluetooth en el dispo­sitivo con
+    Bluetooth 5.0 o posterior.
+ 2  Mantén presionado el botón CPI
+     4 y cambia el interruptor de
+   modo inalámbrico 8 a la posición
+    Bluetooth  para encender el ratón.
+
+
+
+                                                                                             11
+
+--- PDF PAGE 12 ---
+  简体中文
+    包装内容                产品概览
+       Aerox 3 无线鼠标                       1 左触发器
+     USB Type-C 到 USB Type-A               2 右触发器
+    卓越的编织数据传输/充电线              3 滚轮
+        (5’9”/1.8 m)                           4  CPI 按钮
+     USB Type-C 无线适配器                  5 侧部按钮 1
+    扩展适配器                            6 侧部按钮 2
+    产品信息指南                          7   Virgin-grade PTFE 脚貼
+    系统要求 / 兼容性                       8 无线模式开关      PC / Mac / Xbox                        9  TrueMove Air 传感器
+                                           10  USB Type-C 到 USB Type-A      STEELSERIES ENGINE 软件要求        卓越的编织数据传输/充电线
+    平台                                 11  USB Type-C 无线适配器      Windows 7 +                                           12 扩展适配器      Mac OS X 10.13+                                                   * 如需配件和更换部件，请访问      160 MB 可用硬盘空间供安装使用             steelseries.com/gaming-accessories
+        * 访问 support.steelseries.com    获取帮助
+
+
+
+
+
+12
+
+--- PDF PAGE 13 ---
+设置                  电池电量指示灯
+连接 VIA 2.4 GHZ 无线          鼠标灯将呈黄色闪烁，通知您电池寿命：
+ 1 将 Aerox 3 无线适配器11连接至设备     5               2  的 USB 端口。              分钟间隔    电池剩余小时数
+ 2 将无线模式开关切换8 至“2.4 GHz”     2                     1.5  位置。                 分钟间隔    电池剩余小时数
+ 3 鼠标和适配器将自动配对。                                                 1 分钟          1 4 要进一步定制您的鼠标或为无线适     间隔      电池剩余小时数  配器重新配对11，请从    steelseries.com/engine 下载     充电时，将呈绿色闪烁 10 秒钟，然后恢复    SteelSeries Engine 软件       默认点亮模式。
+* 更多产品信息请访问  steelseries.com/aerox-3-wireless
+通过蓝牙配对 1 在启用蓝牙 5.0 或更高版本的设备上  启动蓝牙配对模式。
+ 2 按住 CPI 按钮4 ，将无线模式开关切  换8 至蓝牙位置，打开鼠标。
+ 3 搜索连接时，鼠标灯将开始闪烁  蓝光。
+ 4 在启用蓝牙的设备上选择“Aerox 3    Wireless”。
+
+
+
+
+
+                                                                              13
+
+--- PDF PAGE 14 ---
+  繁體中文
+    包裝內容物               產品概觀
+       Aerox 3 無線滑鼠                       1 左鍵
+     USB Type-C 轉 USB Type-A               2 右鍵
+    卓越的編織數據傳輸/充電線              3 滾輪
+        (5’9”/1.8 m)                           4  CPI 按鈕
+     USB Type-C 無線接收器                  5 側鍵 1
+    擴充轉接器                            6 側鍵 2
+    產品資訊指南                          7   Virgin-grade PTFE 腳墊
+    系統要求 / 相容性                       8 無線模式開關      PC / Mac / Xbox                        9  TrueMove Air 感應器
+                                           10  USB Type-C 轉 USB Type-A      STEELSERIES ENGINE 軟體要求        卓越的編織數據傳輸/充電線
+    平台                                 11  USB Type-C 無線接收器      Windows 7+                                           12 擴充轉接器      Mac OS X 10.13+                                                   * 在 steelseries.com/gaming-       160 MB 可用於安裝的硬碟空間               accessories 尋找配件與更換部件
+        * 請在 support.steelseries.com    取得更多協助
+
+
+
+
+
+14
+
+--- PDF PAGE 15 ---
+設定                  電池電量指示燈
+透過 2.4 GHZ 無線連接          滑鼠點亮，黃燈閃爍，通知您電池壽命：
+ 1 將 Aerox 3 無線接收器 11接到裝置       5               2  上可用的 USB 連接埠。          分鐘間隔    剩餘電量小時
+                    8 2 將無線模式開關 切換到“2.4          2                     1.5   GHz”位 置。              分鐘間隔    剩餘電量小時
+ 3 滑鼠和接收器將自動配對。                                                 1 分鐘         1 4 若要進一步自訂滑鼠或重新配對無     間隔      剩餘電量小時  線接收器 11，請從    steelseries.com/Engine 下載     充電结束後，綠燈閃爍 10 秒，然後恢復原    SteelSeries Engine 軟體       廠閃燈模式。
+* 如需詳細的產品資訊，請瀏覽  steelseries.com/aerox-3-wireless
+透過藍牙配對
+ 1 在啟用藍牙 5.0 或更高版本的裝置上  啟動藍牙配對模式。
+                   4 2 按住8 CPI 按鈕  並將「無線模式」開  關 切換至藍牙 位置以開啟滑鼠。
+ 3 搜尋連線時，滑鼠燈會開始閃爍  藍色。
+ 4 在啟用藍牙的裝置上選取「Aerox 3    Wireless」。
+
+
+
+
+
+                                                                           15
+
+--- PDF PAGE 16 ---
+  日本語
+    パッケージの内容            製品概要
+       Aerox 3ワイヤレスマウス                  1 左トリガー
+     USB Type-C → USB Type-A スーパーメッ    2 右トリガー
+    シュデータ/充電ケーブル 1.8 m (5’9”)       3 スクロールホイール
+     USB Type - Cワイヤレスドングル            4  CPI ボタン
+    拡張アダプタ                           5 サイドボタン1
+    製品情報ガイド                         6 サイドボタン2
+    システム要件 / 互換性                    7   Virgin-grade PTFE フィート
+      PC / Mac / Xbox                        8 ワイヤレスモードスイッチ
+                                           9  TrueMove Air センサー      STEELSERIES ENGINE    ソフトウェア要件                       10  USB Type-C → USB Type-A                             スーパーメッシュデータ/充電ケ    プラットフォーム                ーブル      Windows 7+                                           11  USB Type - Cワイヤレスドングル      Mac OS X 10.13+                                           12 拡張アダプタ    インストールには 160 MB の空きハード ド                           * アクセサリおよび交換部品は、    ライブ容量が必要                                                  steelseries.com/gaming-accessories        * 詳細は support.steelseries.com のヘ    をご覧ください     ルプを参照してください
+
+
+
+
+
+16
+
+--- PDF PAGE 17 ---
+セットアップ                バッテリーレベルインジケータ
+VIA 2.4 GHZワイヤレスの接続       バッテリー残量を通知するため、マウスの                     ライトが黄色に点滅します。 1  Aerox 3ワイヤレスドングル11をデバ  イスの利用可能なUSBポートに接        5               2 バッテリー残量  続します。               分間隔     時間
+2 ワイヤレスモードスイッチを「8 2.4        2                     1.5 バッテリー残量  GHz」の位置に切り替えます。       分間隔                              時間3 マウスとドングルが自動的にペアリン                                                 1 分             1 バッテリー残量  グされます。                      間隔      時間4 さらにマウスをカスタマイズしたり、  ワイヤレスドングルを再ペアリングす   充電中は、デフォルトのライトが点灯する   るには、11Steel Series Engineソフ    前に、ライトが緑色に10秒間点滅します。  トウェアを    steelseries.com/engineからダウン  ロードしてください。
+* より詳しい製品情報は、  steelseries.com/aerox-3-wireless
+をご覧ください
+BLUETOOTHを介したペアリング
+ 1  Bluetooth 5.0以上が有効になってい   るデバイスでBluetoothペアリングモ  ードを開始します。
+ 2  CPIボタン4 を押したまま、ワイヤレ8   スモードスイッチをBluetooth の   位置に切り替えてマウスの電源を  入れます。
+ 3 接続を検索すると、マウスのライトが  青く点滅し始めます。
+ 4  Bluetooth対応デバイスで「Aerox 3ワ  イヤレス」を選択します。
+                                                                                 17
+
+--- PDF PAGE 18 ---
+  한국어
+    패키지 내용물               제품 개요
+       Aerox 3 무선 마우스                     1 왼쪽 트리거
+     USB 유형-C 대 USB 유형-A 슈퍼 메시         2 오른쪽 트리거
+    데이터/충전 케이블 (1.8 m/5’9”)            3 스크롤 휠
+     USB 유형-C 무선 동글                    4  CPI 버튼
+    연장 어댑터                            5 사이드 버튼 1
+    제품 정보 가이드                        6 사이드 버튼 2
+    시스템 요구 사항 / 호환성                 7   Virgin-grade PTFE 피트
+      PC / Mac / Xbox                        8 무선 모드 스위치
+                                           9  TrueMove Air 센서      STEELSERIES ENGINE    소프트웨어 요구 사항                    10 USB 유형-C 대 USB 유형-A                            슈퍼 메시 데이터/충전 케이블    플랫폼                                          11 USB 유형-C 무선 동글      Windows 7+                                          12 연장 어댑터      Mac OS X 10.13+                                                 * steelseries.com/gaming-accessories    설치용 하드디스크 160MB 여유 공간                          에서 액세서리 및 교체 부분을 찾으세요        * support.steelseries.com에서 도움을     받으세요
+
+
+
+
+
+18
+
+--- PDF PAGE 19 ---
+설치                    배터리 수준 표시기
+2.4 GHZ 무선을 통한 연결          마우스 조명이 노란색으로 점멸하여 배터리                      수명을 알립니다. 1  Aerox 3 무선 동글 11을 장치의 USB  포트에 연결합니다.                    5               2                    8             분 간격     시간 배터리 남음 2 무선 모드 스위치 를 “2.4 GHz”  위치로 전환합니다.                      2                     1.5                        분 간격     시간 배터리 남음 3 마우스와 동글이 자동으로   페어링됩니다.                                                 1 분             1 4 마우스를 추가로 사용자 지정하거나      간격       시간 배터리 남음  무선 동글 11을 다시 페어링하려면    steelseries.com/engine에서      충전 시 기본 조명이 다시 시작하기 전에    SteelSeries 엔진 소프트웨어를     조명이 10초 동안 녹색으로 점멸합니다.  다운로드하십시오
+* 자세한 제품 정보는  steelseries.com/aerox-3-wireless
+를 확인하세요
+블루투스를 통한 페어링
+ 1 블루투스 5.0 이상이 활성화된  장치에서 블루투스 페어링 모드를   시작합니다.
+              4 2  CPI 버튼 을8 누른 상태에서 무선  모드 스위치 를 토글해 블루투스  위치로 전환하여 마우스를 켜십시오.
+ 3 연결을 검색하는 동안 마우스 조명이  파란색으로 깜박이기 시작합니다.
+ 4 블루투스가 활성화된 장치에서 “Aerox    3 Wireless”를 선택합니다.
+
+
+
+                                                                            19
+
+--- PDF PAGE 20 ---
+   DEUTSCH
+
+     PACKUNGSINHALT               PRODUKTÜBERSICHT
+       Aerox 3 Wireless Maus                          1   Linker Auslöser
+     USB Typ-C zu USB Typ-A Super Mesh-     2  Rechter Auslöser
+       Daten-/-Ladekabel (1,8 m)
+                                          3   Scrollrad
+     USB Typ-C Wireless Dongle
+                                          4   CPI-Taste
+       Verlängerungsadapter
+                                        5   Seitliche Taste 1
+       Produktinformationen
+                                         6   Seitliche Taste 2
+     SYSTEMVORAUSSETZUNGEN/         7   Virgin-grade PTFE-Füße
+      KOMPATIBILITÄT                    8   Wireless Modus-Schalter
+     PC / Mac / Xbox
+                                         9  TrueMove Air-Sensor
+      STEELSERIES ENGINE                  10  USB Typ-C zu USB Typ-A
+     SOFTWARE-VORAUSSETZUNGEN          Super-Mesh-Daten-/-Ladekabel
+       Plattformen                                    11  USB Typ-C Wireless Dongle
+      Windows 7+                              12  Verlängerungsadapter
+     Mac OS X 10.13+                     * Zubehör und Ersatzteile finden Sie
+       160 MB freier Festplattenspeicher für        unter
+        die Installation                             steelseries.com/gaming-accessories
+      * Hilfe erhalten Sie unter
+         support.steelseries.com
+
+
+
+
+
+20
+
+--- PDF PAGE 21 ---
+SETUP                             3   Die Mausbeleuchtung blinkt blau,
+                                        während nach einer Verbindung
+ANSCHLUSS VIA 2,4 GHZ
+                                           gesucht wird.
+DRAHTLOS
+ 1  Schließen Sie den Aerox 3 Wireless    4  Wählen Sie auf Ihrem Bluetooth-
+    Dongle 11 an einen freien USB-             fähigen Gerät „Aerox 3 Wireless“.
+    Anschluss Ihres Geräts an.
+                              BATTERIESTANDSANZEIGE
+ 2   Stellen Sie den Wireless Modus-                                         Die Mausbeleuchtung blinkt gelb,
+    Schalter auf 8 die Position „2,4                             um Sie über die verbleibende
+    GHz“.                                 Batteriebetriebsdauer zu informieren:
+ 3  Maus und Dongle koppeln sich
+    automatisch.                        5  Minuten­    2   verbleibende
+                                                      intervalle       Akkustunden
+ 4  Um Ihre Maus weiter anzupassen
+    oder einen Wireless Dongle 11           2  Minuten­     1.5  verbleibende
+    erneut zu koppeln, laden Sie die              intervalle       Akkustunden
+    SteelSeries               Engine-Software                            von                                          Minuten­                                                                     1   verbleibende                                                 1    steelseries.com/engine                            herunter.                                                       intervall                                                        Akkustunde
+* Detailliertere Produktinformationen
+  unter steelseries.com/aerox-3-wireless    Während des Ladevorgangs blinkt die
+                                       Beleuchtung 10 Sekunden lang grün,
+KOPPLUNG PER BLUETOOTH          ehe die Standardbeleuchtung wieder
+                                           eingeschaltet wird.
+ 1   Starten Sie den Bluetooth-
+    Kopplungsmodus auf Ihrem
+     für Bluetooth 5.0 oder höher
+    geeigneten Gerät.
+ 2  Halten Sie die CPI-Taste gedrückt
+     4 und bringen Sie den Wireless
+    Modus-Schalter 8 in die
+    Bluetooth-Position  , um Ihre Maus
+    einzuschalten.
+
+
+
+                                                                              21
+
+--- PDF PAGE 22 ---
+   РУССКИЙ
+     СОДЕРЖИМОЕ УПАКОВКИ          ОБЗОР ИЗДЕЛИЯ
+      Беспроводная мышь Aerox 3            1  Левая кнопка
+      Кабель с USB Type-C на USB Type-A      2  Правая кнопка
+      для зарядки/передачи данных Super    3  Колесо прокрутки      Mesh (5’9”/1,8 м)                                            4  Кнопка CPI      Беспроводной адаптер USB Type-C                                            5  Боковая кнопка 1      Переходник удлинителя                                            6  Боковая кнопка 2      Информация об изделии                                            7  Ножки из Virgin-grade PTFE
+     СИСТЕМНЫЕ ТРЕБОВАНИЯ /           8  Переключатель беспроводного     СОВМЕСТИМОСТЬ                    режима
+     ПК / Mac / Xbox                        9  Сенсор TrueMove Air
+     ТРЕБОВАНИЯ ПРОГРАММНОГО        10  Кабель с USB Type-C на USB     ОБЕСПЕЧЕНИЯ STEELSERIES               Type-A для зарядки/передачи      ENGINE                              данных                                               Super Mesh     ПЛАТФОРМЫ                                           11  Беспроводной адаптер USB      Windows 7+                                                Type-C      Mac OS X 10.13+                                           12  Переходник удлинителя       160 Мб свободного места на жёстком                                                   * Принадлежности и запасные части      диске для установки                                     можно найти на веб-сайте:        * Справочная информация                steelseries.com/gaming-accessories       приведена по адресу         support.steelseries.com
+
+
+
+
+
+22
+
+--- PDF PAGE 23 ---
+НАСТРОЙКА                          положение Bluetooth  , чтобы                                     включить мышь.БЕСПРОВОДНОЕ ПОДКЛЮЧЕНИЕ2,4 ГГЦ                              3  При поиске соединения 1  Подключите беспроводной11                    подсветка мыши начнет мигать    адаптер Aerox 3   к свободному       синим цветом.    USB-порту вашего устройства.      4  Выберите Aerox 3 Wireless своем 2  Переведите переключатель           на устройстве с поддержкой    беспроводного8  режима в                Bluetooth.   положение   2.4 GHz.                            ИНДИКАТОР УРОВНЯ ЗАРЯДА 3  Мышь и адаптер будут                                   Подсветка мыши будет мигать    автоматически сопряжены.                               желтым цветом, чтобы уведомить 4  Для дальнейшей настройки        вас о времени работы от батареи:   мыши или повторного   сопряжения беспроводного         5  -минутные  2  оставшихся    адаптера 11загрузите                интервалы     часов работы   программное обеспечение                           от батареи    SteelSeries              Engine с веб-сайта:                                                     оставшихся                                           2  -минутные  1.5    steelseries.com/engine.                                                      часов работы                                     интервалы* Более подробная информация об                        от батареи изделии:                                     1  -минутный  1  час работы от  steelseries.com/aerox-3-wireless            интервал      батареи
+СОПРЯЖЕНИЕ ЧЕРЕЗ BLUETOOTH     Во время зарядки индикатор будет 1  Запустите режим сопряжения      мигать зеленым светом в течение    Bluetooth на устройстве с          10 секунд, прежде чем вернуться к   поддержкой Bluetooth 5.0 или      подсветке по умолчанию.    выше.
+                                4 2  Удерживайте кнопку CPI  и    переведите переключатель8    беспроводного режима   в
+
+
+                                                                    23
+
+--- PDF PAGE 24 ---
+   FRANÇAIS
+
+     CONTENU DE L’EMBALLAGE        PRÉSENTATION DES PRODUITS
+        Souris sans fil Aerox 3                          1  Bouton gauche
+       Câble de chargement/données Super      2  Bouton droit
+      Mesh USB Type-C vers USB Type-A
+                                         3  Molette de défilement
+        (5’9”/1,8 m)
+                                         4  Bouton CPI
+       Dongle sans fil USB de type C
+                                       5  Bouton latéral 1       Adaptateur d’extension
+       Guide d’informations produit            6  Bouton latéral 2
+                                             7  Pieds en Virgin-grade PTFE
+     CONFIGURATION SYSTÈME           8  Commutateur de mode sans fil
+      REQUISE/COMPATIBILITÉ
+     PC / Mac / Xbox                     9  Capteur TrueMove Air
+                                                10 Câble de chargement/données
+     CONFIGURATION LOGICIELLE            Super Mesh USB Type-C vers USB
+     REQUISE POUR LE MOTEUR              Type-A
+      STEELSERIES                                 11 Dongle sans fil USB de type C
+       Plates-formes                           12 Adaptateur d’extension
+      Windows 7+
+                                                  * Trouvez des accessoires et des pièces
+     Mac OS X 10.13+                        de rechange sur
+       160 Mo d’espace disque disponible pour      steelseries.com/gaming-accessories
+         l’installation
+      * trouver de l’aide sur support.
+         steelseries.com
+
+
+
+
+
+24
+
+--- PDF PAGE 25 ---
+CONFIGURATION                    3   L’éclairage de la souris
+                                      commencera à clignoter en bleu
+CONNEXION VIA 2,4 GHZ SANS FIL
+                                               lorsque vous chercherez une
+ 1  Connectez le dongle sans fil Aerox         connexion.
+    3 11 à un port USB disponible sur
+    votre appareil.                     4   Sélectionnez “Aerox 3 Wireless”
+                                               sur votre appareil Bluetooth.
+ 2  Basculez le commutateur de mode
+     8 sans fil en position “2,4 GHz”.     INDICATEUR DE NIVEAU DE
+ 3  La souris et le dongle s’appaireront    BATTERIE
+    automatiquement.                       L’éclairage de la souris clignote en jaune
+ 4  Pour personnaliser davantage         pour vous informer de la durée de vie
+    votre souris ou appairer à nouveau    de la batterie:
+    un dongle sans fil 11, téléchargez le                         heures de
+     logiciel SteelSeries Engine sur         5                                                     intervalles   2   batterie
+                                        de minutes    steelseries.com/engine                                      restantes
+* Pour plus d’informations sur les                              heures de
+                                                     intervalles    1.5  batterie  produits, rendez-vous sur steelseries.       2                                        de minutes
+  com/aerox-3-wireless                                          restantes
+                                                           heure de
+APPAIRAGE VIA BLUETOOTH               1   intervalle de  1   batterie
+                                           minutes
+ 1  Lancez le mode d’appairage                                 restante
+    Bluetooth sur votre appareil
+                                     Pendant la charge, l’éclairage clignote
+    Bluetooth 5.0 ou supérieur.
+                                    en vert pendant 10 secondes, avant de
+ 2  Maintenez le bouton CPI enfoncé      reprendre l’éclairage par défaut.
+     4 et mettez le commutateur de
+   mode 8 sans fil en  position
+    Bluetooth pour allumer votre
+     souris.
+
+
+
+
+
+                                                                  25
+
+--- PDF PAGE 26 ---
+    ITALIANO
+
+     CONTENUTO DELLA CONFEZIONE    PANORAMICA PRODOTTO
+      Mouse wireless Aerox 3                        1  Trigger sinistro
+      Cavo di ricarica/dati Super Mesh         2  Trigger destro
+       da USB di tipo C a USB di tipo A
+                                          3  Rotella di scorrimento
+        (5’9”/1,8 m)
+                                          4  Pulsante CPI
+       Dongle wireless USB di tipo C
+                                       5  Pulsante laterale 1        Adattatore prolunga
+       Guida alle informazioni sul prodotto       6  Pulsante laterale 2
+                                             7  Piedini in Virgin-grade PTFE
+      REQUISITI DI SISTEMA/              8  Interruttore modalità wireless
+      COMPATIBILITÀ
+     PC / Mac / Xbox                     9  Air Sensor TrueMove
+                                                10 Cavo di ricarica/dati
+      REQUISITI                                super mesh da USB di tipo C a USB
+     SOFTWARE DEL MOTORE                      di tipo A
+      STEELSERIES                                 11 Dongle wireless USB di tipo C
+       Piattaforme                              12  Adattatore prolunga
+      Windows 7+
+                                       * Accessori e ricambi sono disponibili
+     Mac OS X 10.13+                                  all’indirizzo
+       160 MB di spazio libero su disco rigido        steelseries.com/gaming-accessories
+       per l’installazione
+      * assistenza su
+         support.steelseries.com
+
+
+
+
+
+26
+
+--- PDF PAGE 27 ---
+CONFIGURAZIONE                   2  Tenere premuto 4  il pulsante CPI
+COLLEGAMENTO WIRELESS A             e portare l’interruttore della 8
+2,4 GHZ                                      modalità wireless sulla  posizione
+                                             Bluetooth per accendere il mouse.
+ 1   Collegare il dongle wireless Aerox 3
+       11 a una porta USB disponibile sul     3  La spia del mouse inizierà a
+     dispositivo.                              lampeggiare in blu quando il
+                                                   dispositivo è in cerca di una
+ 2   Portare l’interruttore della modalità                                             connessione.
+     wireless 8 sulla posizione “2,4
+    GHz”.                           4   Selezionare “Aerox 3 Wireless” sul
+                                                   dispositivo abilitato per Bluetooth.
+ 3     Il mouse e il dongle si abbineranno
+    automaticamente.                               INDICATORE DI LIVELLO DELLA
+ 4  Per personalizzare ulteriormente il    BATTERIA
+    mouse o accoppiare nuovamente      La spia del mouse lampeggerà in giallo
+    un dongle wireless 11, scaricare il       per avvisare della durata residua della
+    software SteelSeries Engine da         batteria:
+    steelseries.com/engine
+                                               minuti di     2   ore di batteria* Informazioni più dettagliate              5                                                     intervallo        rimanenti
+  sul prodotto sono disponibili su
+  steelseries.com/aerox-3-wireless                                               minuti di      1.5  ore di batteria                                           2
+                                                     intervallo        rimanenti
+ACCOPPIAMENTO TRAMITE
+                                                               ora di carica
+BLUETOOTH
+                                                 1                                                     intervallo di   1   residua della
+ 1   Avviare la modalità di                    minuto           batteria
+    accoppiamento Bluetooth sul
+     dispositivo abilitato Bluetooth 5.0      Durante la ricarica, la spia verde
+    o superiore.                         lampeggia per 10 secondi prima di
+                                           tornare all’illuminazione predefinita.
+
+
+
+
+
+                                                                       27
+
+--- PDF PAGE 28 ---
+   PORTUGUÊS
+
+     CONTEÚDO DA EMBALAGEM        DESCRIÇÃO GERAL DO PRODUTO
+       Rato sem fios Aerox 3                          1  Botão esquerdo
+      Cabo de dados/carregamento Super      2  Botão direito
+      Mesh USB tipo C para USB tipo A
+                                          3  Roda de deslocação
+        (5’9”/1,8 m)
+                                          4  Botão CPI
+       Dongle sem fios USB Tipo C
+                                       5  Botão lateral 1       Adaptador de extensão
+       Guia de informações do produto         6  Botão lateral 2
+                                             7  Pés em Virgin-grade PTFE
+      REQUISITOS DO SISTEMA/           8  Interruptor de modo sem fios
+      COMPATIBILIDADE
+     PC / Mac / Xbox                     9  Sensor central TrueMove Air
+                                                10 Cabo de dados/carregamento Super
+      REQUISITOS DO SOFTWARE DO         Mesh USB Tipo C para USB Tipo A
+     MOTOR STEELSERIES                       11 Dongle sem fios USB Tipo C
+       Plataformas                             12 Adaptador de extensão
+      Windows 7+
+                                                 * Encontre acessórios e peças de
+     Mac OS X 10.13+                             substituição em
+       160 MB de espaço livre no disco rígido        steelseries.com/gaming-accessories
+       para instalação
+        * encontre ajuda em
+         support.steelseries.com
+
+
+
+
+
+28
+
+--- PDF PAGE 29 ---
+CONFIGURAÇÃO                     2  Mantenha premido o botão CPI 4
+LIGAR POR WIRELESS 2,4 GHZ            e mude o interruptor de modo sem
+                                                      fios 8 para a posição Bluetooth
+ 1   Ligue o Dongle sem fios Aerox 3 11                                             para ligar o rato.
+    a uma porta USB disponível no seu
+     dispositivo.                       3  A iluminação do rato começa a
+                                                 piscar a azul quando procura uma
+ 2  Mude o interruptor de modo sem                                                   ligação.
+     fios 8 para a posição “2,4 GHz”.
+                                    4   Selecione “Aerox 3 Wireless” no
+ 3  O rato e o dongle são                                          seu dispositivo com Bluetooth
+    emparelhados automaticamente.                                                 ativado.
+ 4  Para personalizar ainda mais o
+    seu rato ou voltar a emparelhar      INDICADOR DE NÍVEL DA BATERIA
+   um dongle sem fios 11, transfira o    A iluminação do rato pisca a amarelo
+    software SteelSeries Engine em       para avisar sobre a duração da bateria:
+    steelseries.com/engine
+                                           minutos de   2   horas de bateria* Informações mais detalhadas sobre o      5
+                                                   intervalo         restante
+ produto em
+  steelseries.com/aerox-3-wireless                                           minutos de   1.5  horas de bateria                                           2
+                                                   intervalo         restante
+
+                                           minuto                                                           de bateria                                              de    1   horaEMPARELHAMENTO POR                   1                                                   intervalo                                                                restante
+BLUETOOTH
+ 1   Inicie o modo de emparelhamento     Durante o carregamento, a luz pisca a
+    por Bluetooth no dispositivo           verde durante 10 segundos, antes de
+    compatível com Bluetooth 5.0 ou      retomar a iluminação predefinida.
+     superior.
+
+
+
+
+
+                                                                  29
+
+--- PDF PAGE 30 ---
+   POLSKI
+
+     ZAWARTOŚĆ PACZKI            BUDOWA PRODUKTU
+       Aerox 3 Wireless mysz                         1 Lewy przycisk
+       Kabel USB typu C do USB typu A Super    2 Prawy Przycisk
+      Mesh do transmisji danych / ładowania
+                                          3 Rolka przewijania
+        (5’9”/1,8 m)
+                                          4 Przycisk CPI
+      Bezprzewodowy klucz sprzętowy USB
+       typu C                            5 Przycisk boczny 1
+       Adapter przedłużający                 6 Przycisk boczny 2
+       Przewodnik z informacjami o produkcie     7 Nóżki PTFE
+                                         8 Przełącznik trybu bezprzewodowego
+     WYMAGANIA SYSTEMOWE /
+     KOMPATYBILNOŚĆ                  9 Sensor TrueMove Air
+     PC / Mac / Xbox                         10 USB Type-C do USB Type-A Kabel
+                                            do transmisji danych / ładowania
+      STEELSERIES ENGINE                   Super Mesh
+     WYMAGANIA SYSTEMOWE                                                            11 Bezprzewodowy klucz sprzętowy
+       Platformy                        USB typu C
+      Windows 7+                              12 Adapter przedłużający
+      Mac OS X 10.13+                    * Akcesoria i części zamienne dostępne
+       160 MB wolnego miejsca na dysku          na stronie
+      twardym do instalacji                       steelseries.com/gaming-accessories
+         * znajdź pomoc pod adresem
+         support.steelseries.com
+
+
+
+
+
+30
+
+--- PDF PAGE 31 ---
+KONFIGURACJA                     2  Przytrzymaj przycisk CPI
+                                                  4  i ustaw przełącznik Trybu
+POŁĄCZENIE BEZPRZEWODOWE
+                                       Bezprzewodowego 8 w pozycji
+2,4 GHZ
+                                             Bluetooth  , aby włączyć mysz.
+ 1  Podłącz nadajnik Aerox 3 Wireless
+       11 do dostępnego portu USB w       3  Podczas wyszukiwania połączenia
+    Twoim urządzeniu.                         podświetlenie myszy zacznie
+                                         migać na niebiesko.
+ 2  Ustaw przełącznik Trybu
+    Bezprzewodowego 8 w pozycji       4  Na swoim urządzeniu
+    „2,4 GHz”.                             obsługującym Bluetooth wybierz
+                                           „Aerox 3 Wireless”.
+ 3  Mysz i nadajnik zostaną
+    automatycznie sparowane.        WSKAŹNIK POZIOMU BATERII
+ 4  Aby spersonalizować swoją mysz      Podświetlenie myszy będzie migać
+     lub ponownie sparować ją z          na żółto, informując o poziomie
+    Nadajnikiem Bezprzewodowym        naładowania baterii:
+      11, pobierz program SteelSeries                                       5  minutowe    2   godzin pracy na
+    Engine dostępny pod adresem             odstępy           baterii
+    steelseries.com/engine
+* Szczegółowe informacje na temat          2  minutowe    1.5  godzin pracy na
+ produktu dostępne są na stronie             odstępy           baterii
+  steelseries.com/air-3-wireless
+                                                       1  minutowy     1   godzina pracy
+                                           odstęp         na baterii
+PAROWANIE ZA POMOCĄ
+BLUETOOTH
+                                     Podczas ładowania, światełko będzie 1   Zainicjuj tryb parowania Bluetooth
+                                     migać na zielono przez 10 sekund przed
+    na swoim urządzeniu z obsługą
+                                    wznowieniem oświetlenia domyślnego.
+    Bluetooth 5.0 lub wyższą.
+
+
+
+
+
+                                                                               31
+
+--- PDF PAGE 32 ---
+   REGULATORY
+
+
+       Europe – EU Declaration of Conformity
+         Hereby, SteelSeries ApS. declares that the equipment which is compliance with directive RoHS
+         2.0 (2015/863/EU), R.E.D (2014/53/EU), EMC Directive (2014/30/EU), and LVD (2014/35/
+       EU) which are issued by the Commission of the European Community.
+       The full text of the EU declaration of conformity is available at the following internet address:
+         steelseries.com
+         SteelSeries ApS. hereby confirms, to date, based on the feedback from our suppliers indicates
+         that our products shipping to the EU territory comply with REACH (Registration, Evaluation,
+         Authorization, and Restriction of Chemicals - (EC) 1907/2006) compliance program. We are
+           fully committed to offering REACH compliance on the products and posting accurate REACH
+        compliance status for the all of products.
+        Operating Temperature: 0 to + 40°C.
+        Frequency bands and Powers (Mouse and Transceiver)
+           a. Frequency band(s) in which the radio equipment operates:
+             • WIFI: 2.400 – 2.4835 GHz
+          b. Maximum radio-frequency power transmitted in the frequency band(s) in which the radio
+           equipment operates:
+             • EIRP(2.4G):                3.17 dBm (Mouse)             • EIRP(BT): GFSK:л/4-DQPSK:3.29 dBm (Mouse)
+             • EIRP(2.4G):              0.91 dBm (Transceiver)                     л/4-DQPSK:
+           c. Firmware Version: V1.5.9 (Mouse); V1.2.7 (Transceiver)
+
+     UK Declaration of Conformity
+         Hereby, SteelSeries ApS. declares that the following equipment which is compliance with
+         Electromagnetic Compatibility Regulations 2016, Electrical Equipment (Safety) Regulations 2016
+        and The Restriction of the Use of Certain Hazardous Substances in Electrical and Electronic
+        Equipment Regulations 2012 issued by the Department for Business, Energy& Industrial Strategy.
+       The full text of the UK declaration of conformity is available at the following internet address:
+         https://steelseries.com/
+
+
+
+
+32
+
+--- PDF PAGE 33 ---
+WEEE
+This product must not be disposed of with your other household waste or treat them in
+compliance with the local regulations or contact your local city office, your household waste
+disposal service or the shop where you purchased the product.
+
+TURKEY ROHS COMPLIANCE
+Republic of Turkey: In conformity with the EEE Regulation
+Türkiye Cumhuriyeti: EEE Yönetmeliğine Uygundur
+
+Safety Guideline for the Battery
+This battery must not be disposed of with your other household waste or treat them in
+compliance with the local regulations or contact your local city office, your household waste
+disposal service or the shop where you purchased the product.
+
+Federal Communication Commission Interference Statement
+This device complies with Part 15 of the FCC Rules. Operation is subject to the following two
+conditions: (1) This device may not cause harmful interference, and (2) this device must accept
+any interference received, including interference that may cause undesired operation.
+
+
+This equipment has been tested and found to comply with the limits for a Class B digital device,
+pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection
+against harmful interference in a residential installation. This equipment generates, uses and can
+radiate radio frequency energy and, if not installed and used in accordance with the instructions,
+may cause harmful interference to radio communications. However, there is no guarantee
+that interference will not occur in a particular installation. If this equipment does cause harmful
+interference to radio or television reception, which can be determined by turning the equipment
+off and on, the user is encouraged to try to correct the interference by one of the following
+measures:
+
+• Reorient or relocate the receiving antenna.
+• Increase the separation between the equipment and receiver.
+• Connect the equipment into an outlet on a circuit different from that to which the receiver is
+  connected.
+• Consult the dealer or an experienced radio/TV technician for help.
+
+
+
+                                                                   33
+
+--- PDF PAGE 34 ---
+     FCC Caution:
+       Any changes or modifications not expressly approved by the party responsible for compliance
+         could void the user’s authority to operate this equipment.
+         This transmitter must not be co-located or operating in conjunction with any other antenna or
+          transmitter.
+
+       Radiation Exposure Statement:
+       The device has been evaluated to meet general RF exposure requirement, the device can be
+        used in portable exposure condition without restriction.
+      FCC ID: ZHK-M00019 (Mouse)
+      FCC ID: ZHK-M00019TX(Transceiver)
+
+
+        Frequency bands and Powers (Mouse and Transceiver)
+           a. Frequency band(s) in which the radio equipment operates: 2.400 – 2.4835 GHz
+          b. Maximum radio-frequency power transmitted in the frequency band(s) in which the radio
+           equipment operates:
+             • Conducted Average Power/(2.4G):                 -1.0 dBm (Mouse)             • Conducted Average Power/(BT): GFSK:л/4-DQPSK:-0.95 dBm (Mouse)
+             • Conducted Average Power/(2.4G):              -2.32 dBm (Transceiver)                                       л/4-DQPSK:
+           c. Firmware Version: V1.5.9 (Mouse); V1.2.7 (Transceiver)
+
+       Industry Canada Statement
+         This device complies with Industry Canada license-exempt RSS standard(s). Operation is subject
+         to the following two conditions:
+             1.  this device may not cause interference, and
+          2. this device must accept any interference, including interference that may cause undesired
+            operation of the device.
+        Le présent appareil est conforme aux CNR d’Industrie Canada applicables aux appareils radio
+        exempts de licence. L’exploitation est autorisée aux deux conditions suivantes:
+             1.  l’appareil ne doit pas produire de brouillage, et
+          2.  l’utilisateur de l’appareil doit accepter tout brouillage radioélectrique subi, même si le brouillage
+            est susceptible d’en compromettre le fonctionnement.
+
+
+
+34
+
+--- PDF PAGE 35 ---
+This Class B digital apparatus complies with Canadian ICES-003.
+Cet appareil numérique de la classe B est conforme à la norme NMB-003 du Canada.
+This device and its antenna(s) must not be co-located or operating in conjunction with any other
+antenna or transmitter, except tested built-in radios.
+Cet appareil et son antenne ne doivent pas être situés ou fonctionner en conjonction avec une
+autre antenne ou un autre émetteur, exception faites des radios intégrées qui ont été testées.
+
+
+The County Code Selection feature is disabled for products marketed in the US/ Canada.
+La fonction de sélection de l’indicatif du pays est désactivée pour les produits commercialisés aux
+États-Unis et au Canada.
+
+
+The appliance must not be exposed to splashes or drops of water and it should not be used as a
+support for any object filled with liquid, such as a vase.
+L’appareil ne doit pas être exposé à des éclaboussures ou à des gouttes d’eau et il ne doit pas
+servir de support à un quelconque objet rempli de liquide, tel qu’un vase.
+
+
+Radiation Exposure Statement
+The device has been evaluated to meet general RF exposure requirement, The device can be
+used in portable exposure condition without restriction.
+Déclaration d’exposition aux radiations:
+L’appareil a ete evalue pour repondre aux exigencies generals d’ exposition aux radio frequencies.
+L’appareil peut etre utilise en condition d’ exposition portable sans restriction
+
+
+“CAUTION!”
+
+RISK OF EXPLOSION IF BATTERY PACK IS NOT REPLACE BY SAME TYPE AS
+SPECIFIED BY THE MANUFACTURER.
+
+
+Please keep follow all listed important warnings and cautions below while using this battery pack
+to avoid any damage or hazard.
+1.  The battery polarity (+) and (-) shall not be connected and charged reversely. Risk of
+
+
+
+                                                                 35
+
+--- PDF PAGE 36 ---
+         explosion if the battery polarity (+) and (-) is reversed.
+          2.  Please keep this battery pack away from fire and high heat sources due to the explosion that
+        might happen. Do not place your battery pack close to any heater or hot location.
+          3.  This battery pack shall not be hit or impacted. This battery pack shall not be dealt with any
+        sharp or keen objects either.
+          4.  This battery pack shall not be exposed to moisture, dripping or splashing.
+          5.    If any electrolyte flows out of this battery pack when touching the user’s eyes and skin,
+         please seek medical advice immediately.
+
+
+      “MISE EN GARDE!”
+
+      RISQUE D’EXPLOSION SI LE BLOC-PILES N’EST PAS REMPLACÉ PAR LE
+     MÊME TYPE QUE SPÉCIFIÉ PAR LE FABRICANT.
+
+
+          Veuillez suivre tous les avertissements et mises en garde ci-dessous lors de l’utilisation de cette
+          batterie pour éviter tout dommage ou danger.
+             1. La polarité (+) et (-) de la batterie ne doit pas être connectée et chargée à l’envers. Risque
+         d’explosion si la polarité (+) et (-) de la batterie est inversée.
+          2. Gardez cette batterie à l’écart du feu et des sources de chaleur élevées en raison de l’explosion
+         qui pourrait se produire. Ne placez pas votre batterie près d’un radiateur ou d’un endroit chaud.
+          3. Cette batterie ne doit pas être heurtée ni impactée. Ce bloc-batterie ne doit pas non plus être
+           traité avec des objets tranchants ou vifs.
+          4. Cette batterie ne doit pas être exposée à l’humidité, aux gouttes ou aux éclaboussures.
+          5. Si un électrolyte s’écoule de cette batterie lorsque vous touchez les yeux et la peau de
+            l’utilisateur, consultez immédiatement un médecin.
+
+
+          IC: 9638A-M00019 (Mouse)
+          IC: 9638A-M00019TX (Transceiver)
+
+
+
+
+
+36
+
+--- PDF PAGE 37 ---
+해당 무선설비는 운용 중 전파혼신 가능성이 있음
+해당 무선설비는 전파혼신 가능성이 있으므로 인명안전과 관련된 서비스는 할 수 없음
+이 기기는 가정용(B급) 전자파적합기기로서 주로 가정에서 사용하는 것을 목적으로 하며, 모든지역에서 사용할 수 있습니다
+
+                       SteelSeries ApS.1. 상호명:
+                 Mouse / Transceiver2. 기기명칭:
+                 M-00019 / M-00019TX3. 모델명:
+                  R-R-SS4-M-000194. 인증번호:        R-R-SS4-M-00019TX
+                       SteelSeries ApS./China5. 제조사/제조국:
+この装置は、クラスＢ機器です。この装置は、住宅環境で使用することを目的とし ていますが、この装置がラジオやテレビジョン受信機に近接して使用されると、受 信障害を引き起こすことがあります。取扱説明書に従って正しい取り扱いをして下さい。VCCI-B
+この機器の使用周波数帯では、電子レンジ等の産業・科学・医療用機器のほか工場の製造ライン等で使用されている移動体識別用の構内無線局（免許を要する無線局）及び特定小電力無線局（免許を要しない無線局）並びにアマチュア無線局（免許を要する無線局）が運用されています。
+１ この機器を使用する前に、近くで移動体識別用の構内無線局及び特定小電力無線局並びにアマチュア無線局が運用されていないことを確認して下さい。
+２ 万一、この機器から移動体識別用の構内無線局に対して有害な電波干渉の事例が発生した場合には、速やかに使用周波数を変更するか又は電波の発射を停止した上、下記連絡先にご連絡頂き、混信回避のための処置等（例えば、パーティションの設置など）についてご相談して下さい。
+３ その他、この機器から移動体識別用の特定小電力無線局あるいはアマチュア無線局に対して有害な電波干渉の事例が発生した場合など何かお困りのことが起きたときは、次の連絡先へお問い合わせ下さい。
+
+
+
+                                                                       37
+
+--- PDF PAGE 38 ---
+    低功率電波輻射性電機管理辦法    取得審驗證明之低功率射頻器材，非經核准，公司、商號或使用者均不得擅自變更頻率、加大功    率或變更原設計之特性及功能。
+    低功率射頻器材之使用不得影響飛航安全及干擾合法通信；經發現有干擾現象時，應立即停    用，並改善至無干擾時方得繼續使用。
+    前述合法通信，指依電信管理法規定作業之無線電通信。低功率射頻器材須忍受合法通信或工    業、科學及醫療用電波輻射性電機設備之干擾。
+    鋰電池安全使用指南     注意: 電池若未正確更換，可能會爆炸，請用原廠建議之同款的電池來更換。
+    電池不可當作一般的家庭廢棄物棄置，請依據當地法規使用公共回收系統退回、回收或處理    電池。
+     電池極性（+）和（ - ）不得相反連接，充電電池極性如果電池極性反轉，則有爆炸危險。
+    請勿將此電池放在靠近火源或任何高溫的地方，否則可能會因高熱源而發生爆炸。
+    電池組不得受撞擊，也不能用任何尖銳的物體去穿刺。
+    該電池組無防水功能，不得暴露於潮濕場所避免受潮導致兩電池極性短路導致爆炸危險。
+    *報廢電池請按照廢棄物管理辦法回收處理
+    该电子电气产品含有某些有害物质，在环保使用期限内可以放心使用，超过环保使用期限之后    则应该进入回收循环系统。
+   《废弃电器电子产品回收处理管理条例》提示性说明
+    为了更好地关爱及保护地球，当用户不再需要此产品或产品寿命终止时，请遵守国家废弃电    器电子产品回收处理相关法律法规，将其交给当地具有国家认可的回收处理资质的厂商进行    回收处理。
+
+
+
+
+
+38
+
+--- PDF PAGE 39 ---
+锂电池安全使用指南
+注意: 电池若未正确更换，可能会爆炸，请用原厂建议之同款的电池来更换。
+电池不可当作一般的家庭废弃物弃置，请依据当地法规使用公共回收系统退回、回收或处理电池。
+1.电池极性（+）和（ - ）不得相反连接，充电电池极性如果电池极性反转，则有爆炸危险。
+2.请勿将此电池放在靠近火源或任何高温的地方，否则可能会因高热源而发生爆炸。
+3.电池组不得受撞击，也不能用任何尖锐的物体去穿刺。
+4.该电池组无防水功能，不得暴露于潮湿场所避免受潮导致两电池极性短路导致爆炸危险。
+微功率设备产品使用说明：
+ （一）符合“微功率短距离无线电发射设备目录和技术要求”的具体条款和使用场景，采用的天线类型和性能，控制、调整及开关等使用方法；
+ （二）不得擅自改变使用场景或使用条件、扩大发射频率范围、加大发射功率（包括额外加装射频功率放大器），不得擅自更改发射天线；
+ （三）不得对其他合法的无线电台（站）产生有害干扰，也不得提出免受有害干扰保护；
+ （四）应当承受辐射射频能量的工业、科学及医疗（ISM）应用设备的干扰或其他合法的无线电台（站）干扰；
+ （五）如对其他合法的无线电台（站）产生有害干扰时，应立即停止使用，并采取措施消除干扰后方可继续使用；
+ （六）在航空器内和依据法律法规、国家有关规定、标准划设的射电天文台、气象雷达站、卫星地球站（含测控、测距、接收、导航站）等军民用无线电台（站）、机场等的电磁环境保护区域内使用微功率设备，应当遵守电磁环境保护及相关行业主管部门的规定；
+  （七）禁止在以机场跑道中心点为圆心、半径5000米的区域内使用各类模型遥控器；
+  （八）微功率设备使用时温度和电压的环境条件。
+
+
+
+
+
+                                                                  39
+
+--- PDF PAGE 40 ---
+       The RoHS test method is based on the standards JIS C 0950 and CNS 15663.
+
+
+                                                               M-00019      設備名稱:Equipment無線滑鼠name: Wireless Mouse              型號（型式):Type designation: M-00019
+                                          Restricted substances限用物質及其化學符號and its chemical symbols
+
+                / Unit      單元          Lead鉛     Mercury汞     Cadmium鎘       Hexavalent六價鉻      Polybrominated多溴聯苯       Polybrominated多溴二苯醚
+                          (Pb)      (Hg)       (Cd)      chromium(Cr+6)         biphenyls(PBB)          diphenyl(PBDE)ethers
+
+                     /      塑膠部件Plastic
+     電路板及元/ PCBA        -      件
+                   /          -             Cables線材
+
+                     /       -      金屬部件Metal
+       備考1.  “超出0.1 wt %”及“超出0.01 wt %”係指限用物質之百分比含量超出百分比含量基準值。
+          Note    “Exceeding 0.1 wt %” and “exceeding 0.01 wt %” indicate that the percentage content            1： of the
+                     restricted substance exceeds the reference percentage value of presence condition.
+       備考2.  係指該項限用物質之百分比含量未超出百分比含量基準值。
+          Note       indicates that the percentage content of the restricted substance does not exceed          2： the
+                  percentage of reference value of presence.
+
+                        -       備考3.Note     - 係指該項限用物質為排除項目。indicates that the restricted substance corresponds to the exemption          3：
+
+
+
+
+40
+
+--- PDF PAGE 41 ---
+         根据中国大陆《电子电气产品有害物质限制使用标识要求》，          以下部分列出了产品中可能包含的有害物质的名称和含量:
+                        有害物质
+零部件名称
+                (Pb)铅        (Hg)汞        (Cd)镉       (Cr(VI))六价铬   多溴联苯(PBB)    多溴二苯醚(PBDE)
+电路板组件
+ 其他线材
+
+*: 电路板组件包括印刷电路板及其构成的零部件，如电阻、电容、集成电路、连接器等。
+本表格依据SJ/T 11364的规定编制。
+ ：表示该有害物质在该部件所有均质材料中的含量均在 GB/T 26572规定的限量要求以下。
+ ：表示该有害物质至少在该部件的某一均质材料中的含量超出GB/T 26572规定的限量要求；
+上表中打“X”的部件，应功能需要，部分有害物质含量超出GB/T 26572规定的限量要求，但是符合欧盟RoHS法规要求(属于豁免部分)。
+
+
+
+
+
+                                                                            41
+
+--- PDF PAGE 42 ---
+        Region    Address                                          Telephone
+
+           Asia         4F.-4, No. 186, Jian 1st Rd., Zhonghe Dist., New Taipei    +886 2 8227 1999
+                      City 235603, Taiwan    亞洲            新北市中和區建一路186號4樓及4樓之4
+          Europe      Havneholmen 8, 1st Floor,                                +45 702 500 75
+                    2450 Copenhagen SV, Denmark
+
+        USA       656 W Randolph St., Suite 3E,                                     +1 312 258 9467
+                       Chicago, IL 60661, USA
+
+                                            More information and support at steelseries.com
+
+
+
+        Product Name                                Wireless Mouse             (產品名稱/产品名称):              (無線滑鼠/无缐鼠标)
+       Model No.                            M-00019             (型號/型号):
+        Rated                                       5 V   400 mA          (規格/规格):
+        Accessories information                 (配件資訊/配件信息)
+
+        Product Name:                               Transceiver             (產品名稱/产品名称):           (收發器/收发器)
+       Model No.                            M-00019TX             (型號/型号):
+        Rated                                       5 V   30 mA          (規格/规格):
+      Made in China            (中國製造/中国制造)
+        Operating Temperature: 0 to + 40 °C
+                      0 -    產品使用環境溫度:  40度
+
+
+
+
+
+42
+
+--- PDF PAGE 43 ---
+             Malaysia approval (SIRIM)                   Custom Union Compliance.
+                                                             (Russia / Belarus / Kazakhstan /
+HIDF16000265                                               Armenia / Kyrgyzstan)
+
+
+        ACMA Compliance (Australia/                    Direct current
+         New Zealand)
+
+
+  Complies with
+IMDA Standards    Singapore approval (IMDA)
+  DA 106032
+
+
+
+
+             Cet appareil
+              et sa batterie
+             se recyclent
+
+--- PDF PAGE 44 ---
+learn more at steelseries.com

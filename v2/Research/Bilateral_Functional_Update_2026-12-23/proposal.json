@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "ADDITIVE_DESIGN_PROPOSAL_ONLY",
+  "release": "HOLD",
+  "new_native_work_performed": false,
+  "new_hardware_qualification_performed": false,
+  "canonical_promotion": false,
+  "units": "mm",
+  "axes": {"x": "right", "y": "cable_nose", "z": "up"},
+  "nominal_envelope_lwh": [124, 66, 40],
+  "envelope_per_coordinate_tolerance": 0.05,
+  "side_caps": {
+    "centers": [[-30.9, -4, 20], [-30.9, 14, 20], [30.9, -4, 20], [30.9, 14, 20]],
+    "size_xyz": [2.2, 13, 5],
+    "projected_longitudinal_gap": 5,
+    "outer_abs_x": 32
+  },
+  "wheel": {
+    "center": [0, 41, 26],
+    "diameter": 20,
+    "width_x": 7.4,
+    "axis": "x",
+    "opening_x": [-4.2, 4.2],
+    "opening_y": [29, 53],
+    "projected_lateral_margin": 0.5,
+    "projected_longitudinal_margin": 2
+  },
+  "dpi": {
+    "center_xy": [0, 15],
+    "current_top_z_target": 36,
+    "size_xy": [6, 8],
+    "location": "top_behind_wheel",
+    "cpi_stages": [400, 800, 1600, 3200, 6400],
+    "default_cpi": 800,
+    "projected_gap_to_wheel_opening": 10,
+    "physical_switch_local_only": true,
+    "proposed_optional_status_max_s": 1.2
+  },
+  "host_mouse_buttons": 7,
+  "physical_switches_including_dpi": 8,
+  "hand_profiles": ["AMBIDEXTROUS", "RIGHT", "LEFT"],
+  "transports": ["USB_HID_WHILE_QUALIFIED_CHARGING", "PROPRIETARY_2_4_GHZ_RECEIVER", "BLUETOOTH_HID"],
+  "proposed_single_control_mapping_cases": 63,
+  "proposed_ordinary_dpi_press_cases": 15,
+  "light_paths": ["RGBGuide_Left", "RGBGuide_Right", "RearHalo_Unpowered"],
+  "all_light_paths_powered": false,
+  "decorative_rgb_default": "OFF",
+  "proposed_all_off_includes_optional_status": true,
+  "unchanged_gates": {
+    "optical_bottom_z_target": 2.4,
+    "min_structural_wall": 1.6,
+    "min_static_guide_gap": 0.4,
+    "min_cap_perimeter_gap": 0.4,
+    "min_qualified_swept_clearance": 0.2,
+    "typed_exact_allowed_scalar_differences": 0,
+    "print_gate_degrees": 25,
+    "new_native_interval_authorized": false
+  },
+  "qualification": {
+    "arithmetic": "SEE_SEPARATE_PROPOSAL_CHECKS_JSON_DOCUMENT_ARITHMETIC_ONLY",
+    "corrected_combined_cad": "NOT_ACCEPTED",
+    "walls_and_guides": "FAILURES_AND_COVERAGE_OPEN",
+    "moving_mechanisms": "NOT_QUALIFIED",
+    "transports_and_charging": "NOT_HARDWARE_QUALIFIED",
+    "rf_optics_and_rear_feed": "UNRESOLVED",
+    "physical_finish_and_both_hand_use": "NOT_QUALIFIED"
+  }
+}
