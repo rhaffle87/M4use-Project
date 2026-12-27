@@ -1,0 +1,55 @@
+PCB statistics report
+=====================
+- Date: 27/12/2026 12:26:50
+- Project: mouse_v2_side_right
+- Board name: mouse_v2_side_right
+
+Board
+-----
+- Width: 38,0000 mm
+- Height: 12,0000 mm
+- Area: 456,00 mm²
+- Front copper area: 407,144 mm²
+- Back copper area: 421,059 mm²
+- Min track clearance: 0,6152 mm
+- Min track width: 0,2500 mm
+- Min drill diameter: 0,3000 mm
+- Board stackup thickness: 1,6000 mm
+
+- Front footprint area: 113,772 mm²
+- Back footprint area: 48,09 mm²
+- Front component density: 24,95 %
+- Back component density: 10,55 %
+Pads
+----
+- Through hole: 0
+- SMD: 10
+- Connector: 0
+- NPTH: 4
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 8
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |          0 |         0 |     0 |
+|SMD:          |          2 |         1 |     3 |
+|Unspecified:  |          0 |         0 |     0 |
+|Total:        |          2 |         1 |     3 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|     8 | Round | 0,3000 mm | 0,3000 mm |    PTH |     Via |        F.Cu |       B.Cu |
+|     4 | Round | 1,0500 mm | 1,0500 mm |   NPTH |     Pad |        F.Cu |       B.Cu |

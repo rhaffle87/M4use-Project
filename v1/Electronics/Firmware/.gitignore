@@ -1,0 +1,10 @@
+build/
+__pycache__/
+.ruff_cache/
+*.pyc
+*.o
+*.elf
+*.bin
+*.uf2
+*.map
+*.dis

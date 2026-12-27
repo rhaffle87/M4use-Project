@@ -3,6 +3,7 @@ _archive/
 
 # KiCad lock, local preferences, backups & caches
 *~lock*
+~*.lck
 *.kicad_prl
 *-backups/
 fp-info-cache

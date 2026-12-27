@@ -1,0 +1,329 @@
+{
+  "cad_exports": {
+    "mouse_v2_master.sc": {
+      "bytes": 18793036,
+      "sha256": "e37fca7aeb0f3d40b501381cb6df5d7602fded48504526b2d6360d0325ce52a8"
+    },
+    "mouse_v2_assembly.step": {
+      "bytes": 6107777,
+      "sha256": "8ceffe282d106238994ddf84ade90e5622c54406ad37b12daf4d055645025df4"
+    },
+    "mouse_v2_upper_shell.step": {
+      "bytes": 3311806,
+      "sha256": "f1b9690beaa7f5e53d169c478fff9c7e2318508a7875a3ee28e0a2f3d7ad9132"
+    },
+    "mouse_v2_lower_chassis.step": {
+      "bytes": 742033,
+      "sha256": "12c6bf8a640c9a94915ff9de1e4491f6ff8ef12cee476c2ed232f17da445f7de"
+    },
+    "mouse_v2_buttons.step": {
+      "bytes": 1284060,
+      "sha256": "daeb226e919fe26dff393fa89534a4ea036eb25918b262886921f6c5896eaaa1"
+    },
+    "mouse_v2_scroll_wheel.step": {
+      "bytes": 285249,
+      "sha256": "4c01b366b6de534db06e843e6cf99a3687f7934ee055bfbaccc9aec8cccfd6a4"
+    }
+  },
+  "stl_reports": {
+    "mouse_v2_lower_chassis.stl": {
+      "file": "mouse_v2_lower_chassis.stl",
+      "bytes": 819584,
+      "triangles": 16390,
+      "byte_exact": true,
+      "bbox_min": [
+        -32.0658,
+        -62.0,
+        0.0
+      ],
+      "bbox_max": [
+        32.0658,
+        62.0,
+        7.0
+      ],
+      "bed_ready": true
+    },
+    "mouse_v2_upper_shell.stl": {
+      "file": "mouse_v2_upper_shell.stl",
+      "bytes": 2072984,
+      "triangles": 41458,
+      "byte_exact": true,
+      "bbox_min": [
+        -33.3479,
+        -62.0,
+        0.0
+      ],
+      "bbox_max": [
+        33.3498,
+        62.0,
+        34.0001
+      ],
+      "bed_ready": true
+    },
+    "mouse_v2_buttons.stl": {
+      "file": "mouse_v2_buttons.stl",
+      "bytes": 2803684,
+      "triangles": 56072,
+      "byte_exact": true,
+      "bbox_min": [
+        -49.5935,
+        -15.8267,
+        0.005
+      ],
+      "bbox_max": [
+        49.5935,
+        62.0,
+        19.7902
+      ],
+      "bed_ready": true
+    },
+    "mouse_v2_scroll_wheel.stl": {
+      "file": "mouse_v2_scroll_wheel.stl",
+      "bytes": 2389684,
+      "triangles": 47792,
+      "byte_exact": true,
+      "bbox_min": [
+        -10.5965,
+        31.0,
+        0.002
+      ],
+      "bbox_max": [
+        32.45,
+        51.0,
+        15.9581
+      ],
+      "bed_ready": true
+    }
+  },
+  "threemf_report": {
+    "file": "mouse_v2_parts.3mf",
+    "bytes": 2379407,
+    "objects": [
+      {
+        "name": "lower_chassis",
+        "vertices": 8185,
+        "triangles": 16390,
+        "bbox_min": [
+          -74.0658,
+          -62.0,
+          0.0
+        ],
+        "bbox_max": [
+          -9.9342,
+          62.0,
+          7.0
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "upper_shell",
+        "vertices": 20657,
+        "triangles": 41342,
+        "bbox_min": [
+          8.6521,
+          -62.0,
+          0.0
+        ],
+        "bbox_max": [
+          75.3498,
+          62.0,
+          34.0104
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_left",
+        "vertices": 5190,
+        "triangles": 10380,
+        "bbox_min": [
+          84.2768,
+          -1.7,
+          0.0071
+        ],
+        "bbox_max": [
+          109.7,
+          44.0,
+          19.1419
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_right",
+        "vertices": 4828,
+        "triangles": 9656,
+        "bbox_min": [
+          122.3,
+          -1.7,
+          0.0064
+        ],
+        "bbox_max": [
+          147.7239,
+          44.0,
+          19.1419
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_l_back",
+        "vertices": 2572,
+        "triangles": 5140,
+        "bbox_min": [
+          103.4065,
+          -56.6,
+          0.0081
+        ],
+        "bbox_max": [
+          109.9433,
+          -41.4,
+          8.8753
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_l_fwd",
+        "vertices": 2323,
+        "triangles": 4642,
+        "bbox_min": [
+          103.4065,
+          -38.6,
+          0.0082
+        ],
+        "bbox_max": [
+          109.417,
+          -23.4,
+          7.0046
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_r_back",
+        "vertices": 2503,
+        "triangles": 5002,
+        "bbox_min": [
+          130.0567,
+          -56.6,
+          0.0081
+        ],
+        "bbox_max": [
+          136.5934,
+          -41.4,
+          8.8753
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_side_r_fwd",
+        "vertices": 2262,
+        "triangles": 4520,
+        "bbox_min": [
+          130.583,
+          -38.6,
+          0.0082
+        ],
+        "bbox_max": [
+          136.5934,
+          -23.4,
+          7.0046
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "btn_dpi",
+        "vertices": 8326,
+        "triangles": 16648,
+        "bbox_min": [
+          112.0,
+          -53.8267,
+          0.005
+        ],
+        "bbox_max": [
+          120.0,
+          -29.805,
+          19.7902
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "diffuser_flank_l",
+        "vertices": 666,
+        "triangles": 1328,
+        "bbox_min": [
+          -74.0298,
+          -120.0,
+          0.005
+        ],
+        "bbox_max": [
+          -69.7297,
+          -55.0,
+          1.205
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "diffuser_flank_r",
+        "vertices": 666,
+        "triangles": 1328,
+        "bbox_min": [
+          -14.2703,
+          -120.0,
+          0.005
+        ],
+        "bbox_max": [
+          -9.9703,
+          -55.0,
+          1.205
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "diffuser_rear_halo",
+        "vertices": 1141,
+        "triangles": 2278,
+        "bbox_min": [
+          -70.3898,
+          -147.0,
+          0.005
+        ],
+        "bbox_max": [
+          -13.6102,
+          -124.0,
+          1.205
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "scroll_wheel",
+        "vertices": 21916,
+        "triangles": 43852,
+        "bbox_min": [
+          105.4035,
+          56.0,
+          0.0057
+        ],
+        "bbox_max": [
+          126.5965,
+          76.0,
+          15.9611
+        ],
+        "bed_ready": true
+      },
+      {
+        "name": "scroll_cradle",
+        "vertices": 1946,
+        "triangles": 3892,
+        "bbox_min": [
+          135.1,
+          60.2,
+          0.005
+        ],
+        "bbox_max": [
+          152.45,
+          71.8,
+          12.855
+        ],
+        "bed_ready": true
+      }
+    ],
+    "all_bed_ready": true
+  }
+}

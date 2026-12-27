@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>E:\Projects\3d-mouse\OpenSource-Mouse\v1\Electronics\KiCad\side_pcb\mouse_side_pcb.kicad_sch</source>
+    <date>2026-12-26T11:03:26</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>OpenSource-Mouse — Side-Button Sub-PCB (2x Omron D2LS-21)</title>
+        <company>OpenSource-Mouse</company>
+        <rev>1.0</rev>
+        <date>2026-12-20</date>
+        <source>mouse_side_pcb.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>SM04B-SRSS-TB</value>
+      <footprint>Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">SM04B-SRSS-TB(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mouse_Custom" part="Conn_01x04" description=""/>
+      <property name="MPN" value="SM04B-SRSS-TB(LF)(SN)"/>
+      <property name="Sheetname" value="mouse_side_pcb"/>
+      <property name="Sheetfile" value="mouse_side_pcb.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb782848-825c-44b6-93cc-16aa122e92a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>D2LS-21_BACK</value>
+      <footprint>Mouse_Custom:SW_Micro_Omron_D2LS-21</footprint>
+      <fields>
+        <field name="MPN">D2LS-21</field>
+        <field name="Footprint">Mouse_Custom:SW_Micro_Omron_D2LS-21</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mouse_Custom" part="Omron_D2LS-21" description=""/>
+      <property name="MPN" value="D2LS-21"/>
+      <property name="Sheetname" value="mouse_side_pcb"/>
+      <property name="Sheetfile" value="mouse_side_pcb.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0773514-e2d3-4225-9c43-c14affb19b5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>D2LS-21_FWD</value>
+      <footprint>Mouse_Custom:SW_Micro_Omron_D2LS-21</footprint>
+      <fields>
+        <field name="MPN">D2LS-21</field>
+        <field name="Footprint">Mouse_Custom:SW_Micro_Omron_D2LS-21</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mouse_Custom" part="Omron_D2LS-21" description=""/>
+      <property name="MPN" value="D2LS-21"/>
+      <property name="Sheetname" value="mouse_side_pcb"/>
+      <property name="Sheetfile" value="mouse_side_pcb.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>881cb195-5e67-4bdd-89fa-0c79ccb9e236</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Mouse_Custom" part="Conn_01x04">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_SH_4P</field>
+        <field name="Footprint">Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mouse_Custom" part="Omron_D2LS-21">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">D2LS-21</field>
+        <field name="Footprint">Mouse_Custom:SW_Micro_Omron_D2LS-21</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COM" type="passive"/>
+        <pin num="2" name="NO" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Mouse_Custom">
+      <uri>${KIPRJMOD}/../../Libraries/Symbols/Mouse_Custom.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="BTN_BACK" class="Default">
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="NO_2" pintype="passive"/>
+    </net>
+    <net code="2" name="BTN_FORWARD" class="Default">
+      <node ref="J1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="NO_2" pintype="passive"/>
+    </net>
+    <net code="3" name="GND" class="Power,Default">
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J1" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="COM_1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="COM_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

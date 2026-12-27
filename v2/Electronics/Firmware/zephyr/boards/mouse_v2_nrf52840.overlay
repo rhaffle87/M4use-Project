@@ -1,0 +1,274 @@
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Rafli Alif Ihza Hartono (rhaffle87) and M4use-Project contributors.
+ *
+ * Zephyr / nRF Connect SDK Devicetree overlay for OpenSource-Mouse V2
+ * MCU Module: Raytac MDBT50Q-1MV2 (nRF52840, 61-pad SMD)
+ * Source of truth: v2/Documentation/electrical_architecture.md (Stage V2-1 frozen)
+ *
+ * STATUS: Unbuilt target scaffolding (NCS `west` / `arm-none-eabi-gcc` not
+ * installed on the host verification machine). Verify pinctrl syntax and
+ * compatible strings against the exact installed NCS release before building.
+ *
+ * NOTE: No proprietary optical sensor SROM blob is included in this repo.
+ * NOTE: Rear U-halo RGB zone is unpowered / disabled in V2 hardware.
+ * NOTE: P0.04,05,09,10,19,28..31 and P1.00,03..07 are marked NC in
+ *       electrical_architecture.md (do not allocate without PCB revision).
+ */
+
+#include <zephyr/dt-bindings/adc/nrf-saadc.h>
+#include <zephyr/dt-bindings/gpio/gpio.h>
+#include <zephyr/dt-bindings/i2c/i2c.h>
+#include <zephyr/dt-bindings/pinctrl/nrf-pinctrl.h>
+
+/ {
+	model = "OpenSource-Mouse V2 Split-Arc Nocturne (MDBT50Q-1MV2)";
+	compatible = "opensource-mouse,v2-nrf52840";
+
+	aliases {
+		sw-left = &btn_main_left;
+		sw-right = &btn_main_right;
+		sw-middle = &btn_middle;
+		sw-dpi = &btn_dpi;
+		sw-left-rear = &btn_left_rear;
+		sw-left-front = &btn_left_front;
+		sw-right-rear = &btn_right_rear;
+		sw-right-front = &btn_right_front;
+		mode-rf = &sw_mode_rf;
+		mode-ble = &sw_mode_ble;
+		rgb-driver = &lp5018;
+	};
+
+	mouse_buttons: gpio_keys {
+		compatible = "gpio-keys";
+
+		btn_main_left: btn_main_left {
+			gpios = <&gpio0 11 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 27 */
+			label = "BTN_MAIN_LEFT";
+		};
+		btn_main_right: btn_main_right {
+			gpios = <&gpio0 12 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 29 */
+			label = "BTN_MAIN_RIGHT";
+		};
+		btn_middle: btn_middle {
+			gpios = <&gpio0 27 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 16 */
+			label = "BTN_MIDDLE";
+		};
+		btn_dpi: btn_dpi {
+			gpios = <&gpio0 26 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 19 */
+			label = "BTN_DPI";
+		};
+		/* RF-near pins: slow DC / switch signals (<10 kHz) only per Raytac spec. */
+		btn_left_rear: btn_left_rear {
+			gpios = <&gpio1 10 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 3 */
+			label = "BTN_LEFT_REAR";
+		};
+		btn_left_front: btn_left_front {
+			gpios = <&gpio1 11 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 4 */
+			label = "BTN_LEFT_FRONT";
+		};
+		btn_right_rear: btn_right_rear {
+			gpios = <&gpio1 12 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 5 */
+			label = "BTN_RIGHT_REAR";
+		};
+		btn_right_front: btn_right_front {
+			gpios = <&gpio1 13 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 6 */
+			label = "BTN_RIGHT_FRONT";
+		};
+		sw_mode_rf: sw_mode_rf {
+			gpios = <&gpio1 14 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 7 */
+			label = "MODE_RF_N";
+		};
+		sw_mode_ble: sw_mode_ble {
+			gpios = <&gpio1 15 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 8 */
+			label = "MODE_BLE_N";
+		};
+	};
+
+	power_control {
+		compatible = "gpio-leds";
+
+		/* BQ24074RGTR EN1 (P0.08, pad 24) & EN2 (P1.08, pad 25): default USB100 (0/0). */
+		charger_en1: charger_en1 {
+			gpios = <&gpio0 8 GPIO_ACTIVE_HIGH>;
+			label = "CHARGER_EN1";
+		};
+		charger_en2: charger_en2 {
+			gpios = <&gpio1 8 GPIO_ACTIVE_HIGH>;
+			label = "CHARGER_EN2";
+		};
+		/* Fail-safe ~CE gate (P1.09, pad 26): hardware pull keeps charging disabled. */
+		charge_arm: charge_arm {
+			gpios = <&gpio1 9 GPIO_ACTIVE_HIGH>;
+			label = "CHARGE_ARM";
+		};
+		/* LP5018RSMR hardware enable (P0.21, pad 43): pull-down OFF at reset. */
+		rgb_en: rgb_en {
+			gpios = <&gpio0 21 GPIO_ACTIVE_HIGH>;
+			label = "RGB_EN";
+		};
+		/* TLV75519PDBVR 1.9V optical sensor rail enable (P0.22, pad 46). */
+		sensor_rail_en: sensor_rail_en {
+			gpios = <&gpio0 22 GPIO_ACTIVE_HIGH>;
+			label = "SENSOR_RAIL_EN";
+		};
+		/* Gated 2x100k BATTERY_ADC divider enable (P0.23, pad 45). */
+		battery_div_en: battery_div_en {
+			gpios = <&gpio0 23 GPIO_ACTIVE_HIGH>;
+			label = "BATTERY_DIV_EN";
+		};
+	};
+
+	charger_status: charger_status {
+		compatible = "gpio-keys";
+
+		/* RF-near pins: slow DC open-drain status inputs with 3V3 pull-ups. */
+		charger_pgood_n: charger_pgood_n {
+			gpios = <&gpio1 1 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 61 */
+			label = "CHARGER_PGOOD_N";
+		};
+		charger_chg_n: charger_chg_n {
+			gpios = <&gpio1 2 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 50 */
+			label = "CHARGER_CHG_N";
+		};
+	};
+
+	scroll_encoder: scroll_encoder {
+		compatible = "gpio-keys";
+
+		/* Quadrature scroll encoder from elevated J_WHEEL (SM05B-SRSS-TB). */
+		enc_a: enc_a {
+			gpios = <&gpio0 6 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 22 */
+			label = "ENC_A";
+		};
+		enc_b: enc_b {
+			gpios = <&gpio0 7 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 23 */
+			label = "ENC_B";
+		};
+	};
+
+	zephyr,user {
+		io-channels = <&adc 0>, <&adc 1>;
+		io-channel-names = "battery_adc", "pack_temp_adc";
+	};
+};
+
+&pinctrl {
+	/* SPI0 -> U5 PMW3360DM-T2QU (<=2 MHz, VDDIO=3.3V, VDD=1.9V switched) */
+	spi0_default: spi0_default {
+		group1 {
+			psels = <NRF_PSEL(SPIM_SCK, 0, 13)>,  /* Pad 37 */
+				<NRF_PSEL(SPIM_MOSI, 0, 14)>, /* Pad 36 */
+				<NRF_PSEL(SPIM_MISO, 0, 15)>; /* Pad 39 */
+		};
+	};
+	spi0_sleep: spi0_sleep {
+		group1 {
+			psels = <NRF_PSEL(SPIM_SCK, 0, 13)>,
+				<NRF_PSEL(SPIM_MOSI, 0, 14)>,
+				<NRF_PSEL(SPIM_MISO, 0, 15)>;
+			low-power-enable;
+		};
+	};
+
+	/* I2C0 -> U6 LP5018RSMR (400 kHz, ADDR0=ADDR1=GND -> 0x28) */
+	i2c0_default: i2c0_default {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SDA, 0, 24)>,  /* Pad 48 */
+				<NRF_PSEL(TWIM_SCL, 0, 25)>;  /* Pad 49 */
+		};
+	};
+	i2c0_sleep: i2c0_sleep {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SDA, 0, 24)>,
+				<NRF_PSEL(TWIM_SCL, 0, 25)>;
+			low-power-enable;
+		};
+	};
+};
+
+&spi0 {
+	compatible = "nordic,nrf-spim";
+	status = "okay";
+	pinctrl-0 = <&spi0_default>;
+	pinctrl-1 = <&spi0_sleep>;
+	pinctrl-names = "default", "sleep";
+	cs-gpios = <&gpio0 16 GPIO_ACTIVE_LOW>; /* Pad 38 SENSOR_NCS */
+
+	pmw3360: pmw3360@0 {
+		compatible = "vnd,spi-device";
+		reg = <0>;
+		spi-max-frequency = <2000000>;
+		motion-gpios = <&gpio0 17 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>; /* Pad 41 */
+		reset-gpios = <&gpio0 20 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;  /* Pad 44 */
+		/* No proprietary SROM blob is stored in this repository. */
+	};
+};
+
+&i2c0 {
+	compatible = "nordic,nrf-twim";
+	status = "okay";
+	clock-frequency = <I2C_BITRATE_FAST>; /* 400 kHz */
+	pinctrl-0 = <&i2c0_default>;
+	pinctrl-1 = <&i2c0_sleep>;
+	pinctrl-names = "default", "sleep";
+
+	lp5018: lp5018@28 {
+		compatible = "ti,lp5018";
+		reg = <0x28>; /* ADDR1 = GND, ADDR0 = GND */
+		label = "LP5018_FLANK_RGB";
+		/* 6 flank RGB LEDs (LED0..LED5 / OUT0..OUT17). Rear U-halo unpowered. */
+	};
+};
+
+&adc {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	/* P0.02 / AIN0 (Pad 11): BATTERY_ADC via gated 2x100k divider */
+	channel@0 {
+		reg = <0>;
+		zephyr,gain = "ADC_GAIN_1_6";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,input-positive = <NRF_SAADC_AIN0>;
+		zephyr,resolution = <12>;
+	};
+
+	/* P0.03 / AIN1 (Pad 9): PACK_TEMP_ADC (103AT NTC monitoring) */
+	channel@1 {
+		reg = <1>;
+		zephyr,gain = "ADC_GAIN_1_6";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,input-positive = <NRF_SAADC_AIN1>;
+		zephyr,resolution = <12>;
+	};
+};
+
+&usbd {
+	status = "okay"; /* Dedicated USB_DM (pad 34) / USB_DP (pad 35) */
+};
+
+/* External 32.768 kHz crystal on P0.00 (LF_XL1, pad 17) / P0.01 (LF_XL2, pad 18). */
+&clock {
+	status = "okay";
+};
+
+/* Unused peripherals disabled for low sleep current. */
+&uart0 {
+	status = "disabled";
+};
+&uart1 {
+	status = "disabled";
+};
+&i2c1 {
+	status = "disabled";
+};
+&spi1 {
+	status = "disabled";
+};
+&spi2 {
+	status = "disabled";
+};

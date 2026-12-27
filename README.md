@@ -5,7 +5,7 @@
 [![CAD: SolidCraft 0.68](https://img.shields.io/badge/CAD-SolidCraft%20v0.68-334155.svg)](v1/CAD/)
 [![EDA: KiCad 10](https://img.shields.io/badge/EDA-KiCad%2010.0.9-314CB0.svg)](v1/Electronics/KiCad/)
 [![V1 Status: Digital Fab Ready](https://img.shields.io/badge/V1-Digital%20Fab%20Ready-success.svg)](v1/FABRICATION_CHECKLIST.md)
-[![V2 Status: In Development](https://img.shields.io/badge/V2-In%20Development-orange.svg)](v2/Documentation/design_parameters.md)
+[![V2 Status: Digital Fab Ready](https://img.shields.io/badge/V2-Digital%20Fab%20Ready-success.svg)](v2/FABRICATION_CHECKLIST.md)
 
 **M4use-Project** is an open-source, fully parametric computer mouse engineered bottom-up in **SolidCraft v0.68.0** (organic ergonomic CAD & FDM 3D printing) and **KiCad 10.0.9** (multi-layer schematics, PCB layout, controlled-impedance USB routing, Gerbers & 3D STEP integration).
 
@@ -35,7 +35,7 @@
 | **Optical Sensor** | PixArt `PMW3360DM-T2QU` + `LM19-LSI` (`2.40 mm` Z) | `PMW3360DM-T2QU` baseline (`PAW3395` Rev 2B path) |
 | **Power & RGB** | USB `5 V` → `3.3 V` + `1.9 V` LDOs (`98 mA` peak) | `BQ24074` LiPo charger + `TPS63031` + `TLV75519P` + `LP5018` RGB |
 | **PCBs** | 4L main + 2L left side sub-PCB | 4L main (RF keepout) + mirrored 2L L/R side sub-PCBs |
-| **Digital Status** | **100% Digital Fabrication Ready** (`0` ERC err/warn, `0` DRC err/unconnected, `0` strict overlaps, `0` unintended ECAD–MCAD overlaps) | **Stage V2-1 Specs Approved** (KiCad 10 & SolidCraft WIP) |
+| **Digital Status** | **100% Digital Fab Ready + Firmware Host/ARM Verified** (`0` ERC/DRC err, `0` overlaps; `10,781` host checks + `3` `.uf2`) | **100% Digital Fab Ready + Portable C11 Verified** (`0` ERC/DRC err, `0` ECAD–MCAD overlaps, `0` RF hits; `2,515` host checks) |
 
 ---
 
@@ -78,13 +78,15 @@ M4use-Project/
 │   ├── Manufacturing/        # 4 bed-ready STLs + 8-part mouse_parts.3mf
 │   ├── Documentation/        # 10 canonical engineering & review docs
 │   └── Renders/              # 01–09 studio & ECAD-MCAD renders
-├── v2/                       # Active V2 Split-Arc Nocturne wireless mouse
-│   ├── CAD/                  # SolidCraft V2 workspace (WIP)
-│   ├── Electronics/          # KiCad 10 V2 (main 4L + L/R side PCBs), Libraries/, BOM/, specs
-│   ├── Manufacturing/        # Target V2 STLs / 3MF
-│   ├── Documentation/        # Stage V2-1 approved master specs
+├── v2/                       # Complete V2 Split-Arc Nocturne wireless mouse package
+│   ├── README.md
+│   ├── FABRICATION_CHECKLIST.md
+│   ├── CAD/                  # SolidCraft masters, 5 STEPs, scripts/, validation_data/
+│   ├── Electronics/          # KiCad 10 4L main + L/R side, Libraries/, BOM/, Manufacturing/, Validation/, Firmware/
+│   ├── Manufacturing/        # 4 bed-ready STLs + 14-object mouse_v2_parts.3mf
+│   ├── Documentation/        # Stage V2-1 specs + V2-3 guides & review/validation docs
 │   ├── Research/             # Industrial design & wireless benchmarks
-│   └── Renders/              # Target V2 studio renders
+│   └── Renders/              # 01–09 studio & ECAD-MCAD renders
 └── tasks/                    # Shared plan.md & todo.md tracker
 ```
 
@@ -96,4 +98,4 @@ M4use-Project/
 - **Automation & Build Scripts:** **MIT License**
 - Third-party references (Ploopy, PixArt, Raspberry Pi RP2040, Nordic nRF52840, KiCad, SolidCraft) and licenses are documented in [`v1/Documentation/license_and_attribution.md`](v1/Documentation/license_and_attribution.md) and [`v2/Documentation/license_and_attribution.md`](v2/Documentation/license_and_attribution.md).
 
-Firmware is currently specification-only (`v1/Electronics/Firmware/`). Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+V1 `RP2040` wired firmware (`v1/Electronics/Firmware/`, MIT) passes `10,781` host checks, `-fanalyzer`, `15/15` KiCad GPIO checks, and `3/3` ARM `.uf2` builds (no proprietary SROM; not flashed). V2 portable C11 firmware (`v2/Electronics/Firmware/`, MIT) passes `4/4` CTest (`2,515` checks) and `-fanalyzer` (NCS `west` target build pending). Contributions are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md).

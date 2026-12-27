@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "e:\\Projects\\3d-mouse\\OpenSource-Mouse\\v2\\Electronics\\KiCad\\mouse_v2_electronics.kicad_sch")
-		(date "2026-12-25T10:23:51")
+		(date "2026-12-27T12:27:28")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -3911,7 +3911,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "Connector*:*_1x??* Mouse_Custom:*_1x*")
 			)
 			(sheetpath
 				(names "/05_Scroll_Encoder_RGB/")
@@ -5116,7 +5116,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "Connector*:*_1x??* Mouse_Custom:*_1x*")
 			)
 			(sheetpath
 				(names "/06_Power_Charger_LiPo/")
@@ -5179,7 +5179,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "Connector*:*_1x??* Mouse_Custom:*_1x*")
 			)
 			(sheetpath
 				(names "/06_Power_Charger_LiPo/")
@@ -6690,7 +6690,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "Connector*:*_1x??* Mouse_Custom:*_1x*")
 			)
 			(sheetpath
 				(names "/07_Programming_Debug/")
@@ -7265,7 +7265,8 @@
 			(part "Conn_01x02_MP")
 			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(footprints
-				(fp "Connector*:*_1x??_*")
+				(fp "Connector*:*_1x??*")
+				(fp "Mouse_Custom:*_1x*")
 			)
 			(fields
 				(field
@@ -7349,7 +7350,8 @@
 			(part "Conn_01x04_SWD")
 			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(footprints
-				(fp "Connector*:*_1x??_*")
+				(fp "Connector*:*_1x??*")
+				(fp "Mouse_Custom:*_1x*")
 			)
 			(fields
 				(field
@@ -7393,7 +7395,8 @@
 			(part "Conn_01x05_MP")
 			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(footprints
-				(fp "Connector*:*_1x??_*")
+				(fp "Connector*:*_1x??*")
+				(fp "Mouse_Custom:*_1x*")
 			)
 			(fields
 				(field

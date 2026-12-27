@@ -1,0 +1,93 @@
+{
+  "rp2040": {
+    "pass": true,
+    "elf_sha256": "9ec898c271740ff0dac81840e2f5c6dde2f02cc56b739275ea8f0df4ef05e4dd",
+    "elf_bytes": 640436,
+    "bin_sha256": "179c08f8bc0b34806f3f207a997777316aad22e4c6e55deb91d62b884e321534",
+    "bin_bytes": 20552,
+    "uf2": {
+      "blocks": 81,
+      "uf2_bytes": 41472,
+      "family_id": "0xe48bff56",
+      "base_addr": "0x10000000",
+      "uf2_sha256": "798e8a44c3b23185d09f9638c7f0df70dd1f27b3f108e8be5090da6e01ccfad3",
+      "roundtrip_bin_match": true
+    },
+    "report_hex": "05010902a1010901a1000509190129051500250195057501810295017503810305010930093116018026ff7f75109502810609381581257f750895018106c0c0",
+    "device_hex": "1201000200000040feca0040010001020001",
+    "configuration_hex": "09022200010100806409040000010301020009211101000122400007058103080001",
+    "hid_subclass_protocol": [
+      1,
+      2
+    ],
+    "ep1_in_interval_ms": 1,
+    "probe_present": false,
+    "motion_burst_present": false,
+    "srom_data_symbols": [],
+    "srom_fn_symbols": [],
+    "real_tinyusb_and_dcd_symbols": true,
+    "boot2_bytes": 256
+  },
+  "rp2040_probe": {
+    "pass": true,
+    "elf_sha256": "5cae322cafc9304f2b83c425e26ca50f8e479adca36eaa3d6e9005dc7b3f287f",
+    "elf_bytes": 686496,
+    "bin_sha256": "a8f1fc240b4f8e40b0ba15e7b42165e31678c524a716c0d634fa217a5045e32c",
+    "bin_bytes": 22336,
+    "uf2": {
+      "blocks": 88,
+      "uf2_bytes": 45056,
+      "family_id": "0xe48bff56",
+      "base_addr": "0x10000000",
+      "uf2_sha256": "9fe7822450b611e3bc0bd9940ce3ec072f9fa8464093ea0833214d2e6a5a7430",
+      "roundtrip_bin_match": true
+    },
+    "report_hex": "05010902a1010901a1000509190129051500250195057501810295017503810305010930093116018026ff7f75109502810609381581257f750895018106c0c0",
+    "device_hex": "1201000200000040feca0040010001020001",
+    "configuration_hex": "09022200010100806409040000010301020009211101000122400007058103080001",
+    "hid_subclass_protocol": [
+      1,
+      2
+    ],
+    "ep1_in_interval_ms": 1,
+    "probe_present": true,
+    "motion_burst_present": false,
+    "srom_data_symbols": [],
+    "srom_fn_symbols": [],
+    "real_tinyusb_and_dcd_symbols": true,
+    "boot2_bytes": 256
+  },
+  "rp2040_mock_srom": {
+    "pass": true,
+    "elf_sha256": "7fb69cf789334db1dd14f3daac142d1a694f0968b578f7168c2d214050aed200",
+    "elf_bytes": 689000,
+    "bin_sha256": "ef86da24367700b3ac820258b1eb75f988b79456bcd4513dfcd6653c7d032f0d",
+    "bin_bytes": 24048,
+    "uf2": {
+      "blocks": 94,
+      "uf2_bytes": 48128,
+      "family_id": "0xe48bff56",
+      "base_addr": "0x10000000",
+      "uf2_sha256": "fb0155ec3c107f3b0db1f648565ad458101ec67c400fe2d3e0b13bf668db8dac",
+      "roundtrip_bin_match": true
+    },
+    "report_hex": "05010902a1010901a1000509190129051500250195057501810295017503810305010930093116018026ff7f75109502810609381581257f750895018106c0c0",
+    "device_hex": "1201000200000040feca0040010001020001",
+    "configuration_hex": "09022200010100806409040000010301020009211101000122400007058103080001",
+    "hid_subclass_protocol": [
+      1,
+      2
+    ],
+    "ep1_in_interval_ms": 1,
+    "probe_present": true,
+    "motion_burst_present": true,
+    "srom_data_symbols": [
+      "pmw_mock_srom_data"
+    ],
+    "srom_fn_symbols": [
+      "pmw_upload_srom"
+    ],
+    "real_tinyusb_and_dcd_symbols": true,
+    "boot2_bytes": 256
+  }
+}

@@ -1,3 +1,7 @@
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Rafli Alif Ihza Hartono (rhaffle87) and M4use-Project contributors.
+ */
 #include "mouse_policy.h"
 
 static const uint16_t dpi_steps[MOUSE_DPI_STEP_COUNT] = {

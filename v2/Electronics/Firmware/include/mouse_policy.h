@@ -1,3 +1,10 @@
+/*
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Rafli Alif Ihza Hartono (rhaffle87) and M4use-Project contributors.
+ *
+ * Portable V2 mouse policy library: DPI steps, bilateral 7-button mapping,
+ * and tri-mode transport selection (USB > RF/BLE per preference).
+ */
 #ifndef V2_MOUSE_POLICY_H
 #define V2_MOUSE_POLICY_H
 

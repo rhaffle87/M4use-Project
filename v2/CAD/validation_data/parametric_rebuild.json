@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "parameter": "mouse_length",
+      "test_value": "132 mm",
+      "failed_features": 0,
+      "warnings": 3,
+      "upper_shell_bbox": {
+        "max": [
+          33.35523635511622,
+          66.00000000000003,
+          40.017312631353484
+        ],
+        "min": [
+          -33.3552368957573,
+          -66.0,
+          5.9999999999999885
+        ]
+      },
+      "upper_shell_volume_mm3": 19377.23865943275
+    },
+    {
+      "parameter": "shell_thickness",
+      "test_value": "2.1 mm",
+      "failed_features": 0,
+      "warnings": 0,
+      "upper_shell_bbox": {
+        "max": [
+          33.35194913446962,
+          62.000000000000014,
+          40.01675630225058
+        ],
+        "min": [
+          -33.351949748047616,
+          -62.000000000000014,
+          5.999999999999991
+        ]
+      },
+      "upper_shell_volume_mm3": 19985.503881044275
+    }
+  ],
+  "restored_errors": 0,
+  "restored_warnings": 0
+}

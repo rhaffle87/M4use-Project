@@ -1,0 +1,14 @@
+﻿{
+    "stderr":  "",
+    "expected_exit":  0,
+    "command":  [
+                    "cmake",
+                    "--build",
+                    "build/rp2040",
+                    "--parallel",
+                    "4"
+                ],
+    "exit":  0,
+    "cwd":  "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+    "stdout":  "[0/1] Re-running CMake...\nPICO_SDK_PATH is E:/Temp/opencode/v1-fw-deps/pico-sdk\nTarget board (PICO_BOARD) is \u0027mouse_v1\u0027.\nUsing board configuration from E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/boards/mouse_v1.h\nPico Platform (PICO_PLATFORM) is \u0027rp2040\u0027.\nCMake Warning at CMakeLists.txt:39 (message):\n  Using unassigned TinyUSB example IDs 0xCAFE:0x4000.  Not production\n  identities.\nSystem.Management.Automation.RemoteException\nSystem.Management.Automation.RemoteException\nBuild type is Release\nTinyUSB available at E:/Temp/opencode/v1-fw-deps/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040; enabling build support for USB.\n-- Configuring done (3.3s)\n-- Generating done (0.8s)\n-- Build files have been written to: E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/build/rp2040\n[1/5] Building C object CMakeFiles/mouse_logic.dir/src/mouse_core.c.obj\n[2/5] Building C object CMakeFiles/mouse_logic.dir/src/pmw3360.c.obj\n[3/5] Linking C static library libmouse_logic.a\n[4/5] Linking CXX executable mouse_v1.elf; Generating RP2040 UF2 (family 0xe48bff56) via scripts/bin2uf2.py\nWrote E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware\\build\\rp2040\\mouse_v1.uf2 (41472 bytes, 81 blocks, family 0xe48bff56)"
+}

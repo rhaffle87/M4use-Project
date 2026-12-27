@@ -1,0 +1,11 @@
+﻿{
+    "stderr":  "",
+    "expected_exit":  0,
+    "command":  [
+                    "E:/Temp/opencode/v1-fw-deps/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-size.exe",
+                    "build/rp2040_probe/mouse_v1.elf"
+                ],
+    "exit":  0,
+    "cwd":  "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+    "stdout":  "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  22336\t      0\t   2864\t  25200\t   6270\tbuild/rp2040_probe/mouse_v1.elf"
+}

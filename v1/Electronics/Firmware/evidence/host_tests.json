@@ -1,0 +1,15 @@
+{
+  "command": [
+    "ctest",
+    "--test-dir",
+    "build/host",
+    "--output-on-failure",
+    "-V"
+  ],
+  "cwd": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_diagnostic": null,
+  "stdout": "UpdateCTestConfiguration  from :E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/build/host/DartConfiguration.tcl\nTest project E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/build/host\nConstructing a list of tests\nDone constructing a list of tests\nUpdating test list for fixtures\nAdded 0 tests to meet fixture requirements\nChecking test dependency graph...\nChecking test dependency graph end\ntest 1\n    Start 1: portable_logic\n\n1: Test command: E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware\\build\\host\\mouse_tests.exe\n1: Working Directory: E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/build/host\n1: Test timeout computed to be: 10000000\n1: PASS debounce: eager edges, independent channels, bounce, release, timer wrap\n1: PASS quadrature: all 16 transitions, both signs, 2/4 detents, bounce, invalid edges\n1: PASS DPI: 800/1600/3200 cycle (Config1 7/15/31), no hold repeat, bounds\n1: PASS reports & boot: 6B Report, 3B Boot, button mask, wheel preservation, 5000-step conservation\n1: PASS HID descriptor: 64 bytes, 48 input bits, balanced collections, no report ID\n1: PASS axis transform: sign flips, swap_xy, INT16_MIN safety, NULL outputs\n1: PASS LED indicator: idle, wait-SROM, fault blink, DPI 3-pulse burst, wrap-safe\n1: PASS PMW transactions: permission gate, address framing, 1/160/35/180/20 us delays, reentry, CS cleanup\n1: PASS PMW probe: reset deadlines, reset/drain/identity order, wrong IDs, all 16 byte faults, SROM block\n1: PASS SROM & Motion_Burst: 4094B upload (>=15us gap), CRC, ID faults, CPI/LOD, 12B burst (>=35us), conservation, byte faults\n1: PASS all 10781 checks; host mocks only, no USB or physical sensor test\n1/1 Test #1: portable_logic ...................   Passed    0.33 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.43 sec\n",
+  "stderr": ""
+}

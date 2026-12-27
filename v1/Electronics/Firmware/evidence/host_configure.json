@@ -1,0 +1,21 @@
+{
+  "command": [
+    "cmake",
+    "-S",
+    ".",
+    "-B",
+    "build/host",
+    "-G",
+    "Ninja",
+    "-DMOUSE_HOST_TESTS=ON",
+    "-DCMAKE_BUILD_TYPE=Debug",
+    "-DCMAKE_C_COMPILER=C:/ProgramData/mingw64/mingw64/bin/gcc.exe",
+    "-DCMAKE_CXX_COMPILER=C:/ProgramData/mingw64/mingw64/bin/g++.exe"
+  ],
+  "cwd": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_diagnostic": null,
+  "stdout": "-- Configuring done (1.5s)\n-- Generating done (0.6s)\n-- Build files have been written to: E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/build/host\n",
+  "stderr": ""
+}

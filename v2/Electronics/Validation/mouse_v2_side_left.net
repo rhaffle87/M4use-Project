@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "e:\\Projects\\3d-mouse\\OpenSource-Mouse\\v2\\Electronics\\KiCad\\side_left\\mouse_v2_side_left.kicad_sch")
-		(date "2026-12-25T10:24:06")
+		(date "2026-12-27T12:27:49")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")

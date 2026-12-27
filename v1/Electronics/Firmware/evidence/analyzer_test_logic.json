@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\ProgramData\\mingw64\\mingw64\\bin\\gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-fanalyzer",
+    "-I",
+    "include",
+    "-c",
+    "tests/test_logic.c",
+    "-o",
+    "build/host/analyzer_test_logic.o"
+  ],
+  "cwd": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+  "exit": 0,
+  "expected_exit": 0,
+  "expected_diagnostic": null,
+  "stdout": "",
+  "stderr": ""
+}

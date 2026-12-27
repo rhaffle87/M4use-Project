@@ -1,6 +1,6 @@
 # V1 Fabrication & Bring-Up Checklist
 
-**Digital status:** 100% digital gates verified (SolidCraft `0` warnings / `0` errors / `0` strict overlaps, KiCad 10.0.9 `0` ERC errors/warnings on both boards, `0` DRC errors / `0` unconnected items with all rules enabled, `0` unintended ECAD–MCAD overlaps across 15 mechanical × 817 ECAD bodies, bed-ready STL/3MF exports).
+**Digital status:** 100% digital gates verified (SolidCraft `0` warnings / `0` errors / `0` strict overlaps, KiCad 10.0.9 `0` ERC errors/warnings on both boards, `0` DRC errors / `0` unconnected items with all rules enabled, `0` unintended ECAD–MCAD overlaps across 15 mechanical × 817 ECAD bodies, bed-ready STL/3MF exports). **V1 hardware is frozen.** Track A firmware (`v1/Electronics/Firmware/`, MIT, zero proprietary SROM) passes host C11 CTest (`10,781` checks), `-fanalyzer` (`3/3`), `15/15` KiCad GPIO pin checks, `4/4` expected CMake gate rejections, and `3/3` ARM RP2040 `.uf2` builds (`rp2040` `41,472 B` / `81` blk, `rp2040_probe` `45,056 B` / `88` blk, `rp2040_mock_srom` `48,128 B` / `94` blk — synthetic compile-test only, **never flash**).
 
 > Physical/supplier items below are the **only** checks remaining before mass production.
 
@@ -31,4 +31,11 @@
 - [ ] Trim through-hole switch/encoder leads on `B.Cu` to **`≤ 1.5 mm`** after soldering so underside cavity clears chassis ribs/standoffs.
 - [ ] Verify rails with current-limited supply before connecting USB host: `VBUS ≈ 5.0 V`, `VDD3V3 ≈ 3.30 V`, `VDD1V9 ≈ 1.90 V`, `DVDD ≈ 1.10 V`.
 - [ ] Verify M2 heat-set insert retention, button preload/travel, scroll encoder detent/rotation, and lens-to-desk height (`2.40 mm` nominal).
-- [ ] Implement & flash USB HID firmware (see `v1/Electronics/Firmware/` specs), confirm `pid.codes` / USB VID/PID allocation and PixArt SROM licensing before public release.
+- [ ] Flash & physically bench-test the verified `RP2040` firmware (`v1/Electronics/Firmware/`; see `BENCH_ACCEPTANCE.md` and `RIGHTS.md`), supply an authorized PixArt SROM externally (never commit SROM to git), and confirm production `pid.codes` / USB VID/PID allocation (dev builds use `0xCAFE:0x4000` only) before public release.
+
+### Track A Firmware Build Artifacts (Independently Verified, Not Flashed)
+| Build | `.bin` (B) | `.uf2` (B / blocks) | UF2 SHA-256 |
+|---|---:|---:|---|
+| `rp2040` (default, no SROM) | `20,552` | `41,472` / `81` | `798e8a44c3b23185d09f9638c7f0df70dd1f27b3f108e8be5090da6e01ccfad3` |
+| `rp2040_probe` (read-only ID/diag) | `22,336` | `45,056` / `88` | `9fe7822450b611e3bc0bd9940ce3ec072f9fa8464093ea0833214d2e6a5a7430` |
+| `rp2040_mock_srom` (**compile-test only — NEVER flash**) | `24,048` | `48,128` / `94` | `fb0155ec3c107f3b0db1f648565ad458101ec67c400fe2d3e0b13bf668db8dac` |

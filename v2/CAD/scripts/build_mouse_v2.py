@@ -129,7 +129,7 @@ def add_parameters(client: SolidCraftMCPClient) -> None:
         ("sensor_y", "0 mm", None, "Optical axis Y"),
         ("wheel_x", "0 mm", None, "Scroll wheel center X"),
         ("wheel_y", "41.0 mm", None, "Scroll wheel axle Y"),
-        ("wheel_z", "26.0 mm", None, "Elevated scroll wheel axle Z (19.4 mm above PCB)"),
+        ("wheel_z", "18.8 mm", None, "Scroll wheel axle Z (12.2 mm above PCB; clears S10 roof Z_in=23.6 & requires no PCB slot)"),
         ("wheel_od", "20.0 mm", None, "Scroll wheel outer diameter"),
         ("wheel_width", "7.4 mm", None, "Scroll wheel rim width"),
         ("dpi_x", "0 mm", None, "DPI button center X"),
@@ -239,50 +239,53 @@ def build_internal_hardware(client: SolidCraftMCPClient) -> None:
             corner=[-3.50, 28.525, "pcb_top_z"], body_name="conn_j_wheel", name="V2_J_WHEEL"),
     ])
 
-    # 7. Elevated Wheel Encoder (CEN98 11mm) + Middle-Click Switch (CMI627301D07) seated on elevated scroll_cradle deck (Z=15.00)!
-    #    Encoder shaft centerline = 15.00 + 11.00 = EXACT wheel_z = 26.00 mm!
+    # 7. Wheel Encoder (CEN98 11mm) + Middle-Click Switch (CMI627301D07) seated on scroll_cradle deck (Z=wheel_z-11.0=7.80)!
+    #    Realistic stepped CEN98 11mm envelope (lower rect housing to shaft center + Ø5.6 shaft boss) clears sloped front roof!
     cmds.extend([
-        cmd("solid.box", length=4.00, width=12.00, height=15.00,
-            corner=[-8.90, "wheel_y - 6.0 mm", "wheel_z - 11.0 mm"],
+        cmd("solid.box", length=3.80, width=9.80, height=11.00,
+            corner=[-8.90, "wheel_y - 4.9 mm", "wheel_z - 11.0 mm"],
             body_name="scroll_encoder", name="V2_Scroll_Encoder"),
+        cmd("solid.cylinder", diameter=5.60, height=3.80,
+            base=[-8.90, "wheel_y", "wheel_z"], axis=[1, 0, 0],
+            operation="join", targets=["scroll_encoder"], name="V2_Scroll_Encoder_Boss"),
         cmd("sketch.create", plane="YZ", name="Sk_V2_EncHex", offset=-9.30),
         cmd("sketch.polygon.circumscribed", center=["wheel_y", "wheel_z"], sides=6, radius=0.90),
         cmd("sketch.finish"),
-        cmd("solid.extrude", sketch="Sk_V2_EncHex", distance=4.80,
+        cmd("solid.extrude", sketch="Sk_V2_EncHex", distance=4.60,
             operation="cut", targets=["scroll_encoder"], name="V2_Enc_HexBore"),
-        # Middle-click switch seated on elevated carrier deck at (+7.60, +41.00, Z=15.00..22.30)
+        # Middle-click switch seated on carrier deck at (+6.95, +41.00, Z=7.80..15.10 -> +0.15 mm clear of wheel +3.70, +0.05 mm clear of SW2 +10.10!)
         cmd("solid.box", length=6.20, width=6.20, height=6.50,
-            corner=[4.50, "wheel_y - 3.10 mm", "wheel_z - 11.0 mm"],
+            corner=[3.85, "wheel_y - 3.10 mm", "wheel_z - 11.0 mm"],
             body_name="switch_middle", name="V2_Switch_Middle"),
         cmd("solid.cylinder", diameter=3.00, height=0.80,
-            base=[7.60, "wheel_y", "wheel_z - 4.50 mm"],
+            base=[6.95, "wheel_y", "wheel_z - 4.50 mm"],
             operation="join", targets=["switch_middle"], name="V2_Switch_Middle_Plunger"),
     ])
 
-    # 8. Strictly Mirrored Left & Right Side-Button Daughterboards (X=±23.80, Y=-14..+24, Z=13.0..25.0) + 4x Omron D2LS-21!
+    # 8. Strictly Mirrored Left & Right Side-Button Daughterboards (X=±23.80, Y=-14..+24, Z=11.0..23.0 -> +0.61 mm clear under upper_shell!) + 4x Omron D2LS-21!
     for tag, sgn in [("left", -1), ("right", +1)]:
         # PCB substrate: X in [-24.6, -23.0] for left, [+23.0, +24.6] for right
         x_pcb = -24.60 if sgn < 0 else +23.00
         cmds.append(cmd("solid.box", length=1.60, width=38.00, height=12.00,
-                        corner=[x_pcb, -14.00, 13.00],
+                        corner=[x_pcb, -14.00, 11.00],
                         body_name=f"pcb_side_{tag}", name=f"V2_PCB_Side_{tag}"))
-        # 2x D2LS-21 switches facing outward (body 3.0 thick + 0.5 plunger -> FP at X = +-28.10!)
+        # 2x D2LS-21 switches facing outward (body 3.0 thick + 0.5 plunger -> FP at X = +-28.10, Z = 18.00!)
         for pos_tag, cy in [("back", -4.0), ("fwd", +14.0)]:
             sw_name = f"switch_side_{tag}_{pos_tag}"
             x_sw = -27.60 if sgn < 0 else +24.60
             x_pl = -28.10 if sgn < 0 else +27.60
             cmds.extend([
                 cmd("solid.box", length=3.00, width=8.60, height=4.80,
-                    corner=[x_sw, cy - 4.30, 20.00 - 2.40],
+                    corner=[x_sw, cy - 4.30, 18.00 - 2.40],
                     body_name=sw_name, name=f"V2_SW_{tag}_{pos_tag}"),
                 cmd("solid.box", length=0.50, width=2.20, height=1.60,
-                    corner=[x_pl, cy - 1.10, 20.00 - 0.80],
+                    corner=[x_pl, cy - 1.10, 18.00 - 0.80],
                     operation="join", targets=[sw_name], name=f"V2_SW_{tag}_{pos_tag}_Plunger"),
             ])
 
-    # 9. Protected 1S LiPo Battery Keep-Out Bay (27 x 36 x 7 mm @ Y=-48..-12, Z=10..17)
+    # 9. Protected 1S LiPo Battery Keep-Out Bay (27 x 36 x 7 mm @ Y=-48..-12, Z=11.80..18.80 -> +0.70 mm clear above J_BAT Z_top=11.10!)
     cmds.append(cmd("solid.box", length=27.00, width=36.00, height=7.00,
-                    corner=[-13.50, -48.00, 10.00], body_name="battery_keepout", name="V2_Battery_Keepout"))
+                    corner=[-13.50, -48.00, 11.80], body_name="battery_keepout", name="V2_Battery_Keepout"))
 
     # 10. 6x Virgin PTFE Skates (Z=0.00..0.78 -> 0.02 mm adhesive clearance inside 0.30 mm chassis pockets!)
     skate_specs = [
@@ -472,6 +475,10 @@ def build_lower_chassis(client: SolidCraftMCPClient) -> None:
         cmd("solid.extrude", sketch="Sk_V2_ModeSlot", distance=3.2, operation="cut", targets=["lower_chassis"], name="V2_LC_ModeSlot"),
     ])
 
+    # PCB Front-Tongue Relief Pocket (X=-17.9..+17.9, Y=56.0..58.4, Z=4.90..6.20 -> +0.40 mm clear of PCB nose Y=+58.0!)
+    cmds2.append(cmd("solid.box", length=35.8, width=2.4, height=1.30,
+                     corner=[-17.9, 56.0, 4.90], operation="cut", targets=["lower_chassis"], name="V2_LC_PCB_FrontRelief"))
+
     # USB-C Front Lower Notch (12.4 W x 6.8 H stadium at Z=8.18)
     cmds2.extend([
         cmd("sketch.create", plane="XZ", name="Sk_V2_LC_USBC", offset="mouse_length / 2 + 2.0 mm"),
@@ -562,13 +569,9 @@ def _build_fixed_offset_loft_cmds(
                 z_rel = z - SEAM_Z
                 z_expr = f"-(seam_z + {z_rel:.4f} mm * H_scale + ({dz:.4f} mm))"
             pts_xz.append([x_expr, z_expr])
-        y_off = st.y
-        if inward_mm > 0:
-            if idx == 0 and st.y <= -61.5:
-                y_off = st.y + inward_mm
-            elif idx == len(stations) - 1 and st.y >= 61.5:
-                y_off = st.y - inward_mm
-        cmds.append(cmd("sketch.create", plane="XZ", name=sk, offset=fmt_expr_y(y_off)))
+        # Keep exact identical station Y coordinates across _do/_di/_g so cubic loft splines share identical
+        # parameterization and _g (inward=0.38) stays strictly inside _di (inward=0.18) with zero spline overshoot!
+        cmds.append(cmd("sketch.create", plane="XZ", name=sk, offset=fmt_expr_y(st.y)))
         cmds.append(cmd("sketch.spline.fit_point", points=pts_xz))
         cmds.append(cmd("sketch.line", points=[pts_xz[-1], pts_xz[0]]))
         cmds.append(cmd("sketch.finish"))
@@ -616,75 +619,81 @@ def build_upper_shell_and_diffusers(client: SolidCraftMCPClient) -> None:
             operation="cut", targets=["upper_shell"], name="V2_US_USBC"),
         # 5. Strictly Bilateral 4x Side Button Cutouts on BOTH -X and +X flanks!
         #    Caps are 13.0 Y x 5.0 Z -> Cutouts are 13.8 Y x 5.8 Z (EXACT 0.40 mm per-side static gap!)
-        #    Centered at Y=-4.0 and Y=+14.0, Z=20.0 (5.0 mm edge gap between caps; 4.2 mm solid pillar between cutouts!)
+        #    Centered at Y=-4.0 and Y=+14.0, Z=18.0 (matches side_left/right PCB Z=11..23 with +0.61 mm roof clearance!)
         cmd("sketch.create", plane="YZ", name="Sk_V2_SideCutsL", offset=-38.0),
-        cmd("sketch.rectangle.rounded", p0=[-4.0 - 6.9, 20.0 - 2.9], p1=[-4.0 + 6.9, 20.0 + 2.9], radius=2.1),
-        cmd("sketch.rectangle.rounded", p0=[+14.0 - 6.9, 20.0 - 2.9], p1=[+14.0 + 6.9, 20.0 + 2.9], radius=2.1),
+        cmd("sketch.rectangle.rounded", p0=[-4.0 - 6.9, 18.0 - 2.9], p1=[-4.0 + 6.9, 18.0 + 2.9], radius=2.1),
+        cmd("sketch.rectangle.rounded", p0=[+14.0 - 6.9, 18.0 - 2.9], p1=[+14.0 + 6.9, 18.0 + 2.9], radius=2.1),
         cmd("sketch.finish"),
         cmd("solid.extrude", sketch="Sk_V2_SideCutsL", distance=12.0,
             operation="cut", targets=["upper_shell"], name="V2_US_SideCuts_L"),
         cmd("sketch.create", plane="YZ", name="Sk_V2_SideCutsR", offset=+38.0),
-        cmd("sketch.rectangle.rounded", p0=[-4.0 - 6.9, 20.0 - 2.9], p1=[-4.0 + 6.9, 20.0 + 2.9], radius=2.1),
-        cmd("sketch.rectangle.rounded", p0=[+14.0 - 6.9, 20.0 - 2.9], p1=[+14.0 + 6.9, 20.0 + 2.9], radius=2.1),
+        cmd("sketch.rectangle.rounded", p0=[-4.0 - 6.9, 18.0 - 2.9], p1=[-4.0 + 6.9, 18.0 + 2.9], radius=2.1),
+        cmd("sketch.rectangle.rounded", p0=[+14.0 - 6.9, 18.0 - 2.9], p1=[+14.0 + 6.9, 18.0 + 2.9], radius=2.1),
         cmd("sketch.finish"),
         cmd("solid.extrude", sketch="Sk_V2_SideCutsR", distance=12.0, direction="negative",
             operation="cut", targets=["upper_shell"], name="V2_US_SideCuts_R"),
     ])
     run_stage(client, "V2-B3b: Upper Shell Bilateral Windows, Wheel, DPI & 4x Side Cutouts", cmds2)
 
-    # Phase V2-B3c: Split-Arc Nocturne Diffuser Grooves + 3 Translucent Smoke Diffusers (with >=1.6 mm inner wall!)
-    #   Grooves are 0.30 mm proud / 0.55 mm recessed into outer skin? No: build flush-curved smoke diffuser arcs
-    #   bounded cleanly between OuterLoft (0.0 mm) and OuterLoft_Inset (0.70 mm) while adding a +1.60 mm inner
-    #   backing rib inside upper_shell so structural wall behind every diffuser channel is >= 1.85 mm!
+    # Phase V2-B3c: Split-Arc Nocturne Diffuser Grooves + 3 Translucent Smoke Diffusers (station-scoped for crisp, fast B-Rep!)
+    flank_diff_st = STATIONS[2:10]                # S2 (-42) .. S9 (+33), cleanly brackets Y = -35..+30
+    rear_diff_st = [CAP_TAIL] + STATIONS[0:4]     # CAP_TAIL (-62) .. S3 (-28), cleanly brackets Y = -62..-39
     cmds_diff: list[dict[str, Any]] = []
-    # Build 3 smoke diffusers: flank_l (Y=-35..+30, X<0), flank_r (Y=-35..+30, X>0), rear_halo (Y=-62..-39)
-    # 4.0 mm dark break at Y=-39..-35 between rear halo and both flank arcs!
-    for dname, x0, xlen, y0, ylen in [
-        ("diffuser_flank_l", -38.0, 20.0, -35.0, 65.0),
-        ("diffuser_flank_r", +18.0, 20.0, -35.0, 65.0),
-        ("diffuser_rear_halo", -38.0, 76.0, -64.0, 25.0),
+    for dname, d_st, x0, xlen, y0, ylen in [
+        ("diffuser_flank_l", flank_diff_st, -38.0, 20.0, -35.0, 65.0),
+        ("diffuser_flank_r", flank_diff_st, +18.0, 20.0, -35.0, 65.0),
+        ("diffuser_rear_halo", rear_diff_st, -38.0, 76.0, -64.0, 25.0),
     ]:
-        # Create thin outer-skin band (0.00 to +0.55 mm proud? No: exact flush contour from -0.25 to +0.25 mm around outer skin,
-        # cut 0.25 mm pocket into upper_shell so diffuser sits cleanly flush with 0.05 mm visual fit gap & ZERO overlap!)
-        # Even cleaner & guaranteed 0-overlap: cut Z=7.30..8.70 (1.40 mm) shallow 0.45 mm outer groove into upper_shell,
-        # and build diffuser strictly in Z=7.40..8.60 (1.20 mm tall) between -0.35 mm and +0.05 mm of outer skin -> 0.10 mm gap!
-        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_DO_{dname}", all_st, f"_do_{dname}", inward_mm=-0.05, bottom_z_expr="-seam_z"))
-        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_DI_{dname}", all_st, f"_di_{dname}", inward_mm=+0.45, bottom_z_expr="-seam_z"))
-        # Hollow outer band to 0.50 mm thick lens strip
-        cmds_diff.append(cmd("solid.combine", target=f"_do_{dname}", tools=[f"_di_{dname}"], operation="cut", name=f"V2_Band_{dname}"))
-        # Intersect band with exact diffuser zone (Z=7.40..8.60, Y span)
+        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_DO_{dname}", d_st, f"_do_{dname}", inward_mm=-0.05, bottom_z_expr="-seam_z"))
         cmds_diff.append(cmd("solid.box", length=xlen, width=ylen, height=1.20, corner=[x0, y0, 7.40],
                              operation="intersect", targets=[f"_do_{dname}"], name=f"V2_Trim_{dname}"))
+        di_inward = 0.18
+        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_DI_{dname}", d_st, f"_di_{dname}", inward_mm=di_inward, bottom_z_expr="-seam_z"))
+        if dname == "diffuser_rear_halo":
+            cmds_diff.append(cmd("solid.box", length=80.0, width=100.0, height=50.0, corner=[-40.0, -60.95, 0.0],
+                                 operation="intersect", targets=[f"_di_{dname}"], name="V2_DI_RearHalo_CapTrim"))
+        cmds_diff.append(cmd("solid.combine", target=f"_do_{dname}", tools=[f"_di_{dname}"], operation="cut", name=f"V2_Band_{dname}"))
         cmds_diff.append(cmd("body.rename", body=f"_do_{dname}", name=dname))
-        # Cut matching 0.55 mm deep groove (Z=7.30..8.70) into upper_shell (leaves >=1.40+ backing, reinforced below to >=2.0!)
-        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_G_{dname}", all_st, f"_g_{dname}", inward_mm=+0.55, bottom_z_expr="-seam_z"))
+        # 2. Cut matching shallow groove (Z=7.30..8.70) into upper_shell -> >=1.62 mm residual structural wall & _g strictly subset of _di!
+        g_inward = 0.35 if dname != "diffuser_rear_halo" else 0.38
+        cmds_diff.extend(_build_fixed_offset_loft_cmds(f"V2_G_{dname}", d_st, f"_g_{dname}", inward_mm=g_inward, bottom_z_expr="-seam_z"))
+        if dname == "diffuser_rear_halo":
+            cmds_diff.append(cmd("solid.box", length=80.0, width=100.0, height=50.0, corner=[-40.0, -60.50, 0.0],
+                                 operation="intersect", targets=[f"_g_{dname}"], name="V2_G_RearHalo_CapTrim"))
         cmds_diff.append(cmd("solid.box", length=xlen, width=ylen + 0.20, height=1.40, corner=[x0, y0 - 0.10, 7.30],
                              body_name=f"_gbox_{dname}", name=f"V2_GBox_{dname}"))
         cmds_diff.append(cmd("solid.combine", target=f"_gbox_{dname}", tools=[f"_g_{dname}"], operation="cut", name=f"V2_GCut_{dname}"))
         cmds_diff.append(cmd("solid.combine", target="upper_shell", tools=[f"_gbox_{dname}"], operation="cut", name=f"V2_US_Groove_{dname}"))
     run_stage(client, "V2-B3c: Split-Arc Nocturne Flank & Rear Halo Smoke Diffusers", cmds_diff)
 
-    # Phase V2-B3d: ZERO-WARNING Internal Bosses, Anchors, Baffles & Diffuser Backing Ribs!
-    #   Each internal sub-structure is clipped individually against its own -0.65 mm skin loft OR placed cleanly
-    #   inside the dome wall with analytic height -> ZERO disjoint-combine warnings AND ZERO outer poke-through!
+    # Explicitly verify zero orphan bodies exist right after diffuser creation (purge if any split piece emerged)
+    cur_bodies = [b["name"] for b in client.measure(summary=True).get("bodies", [])]
+    orphans = [n for n in cur_bodies if n.startswith("_")]
+    if orphans:
+        print(f"  [CLEANUP] Removing residual split slivers: {orphans}")
+        client.call_command("solid.remove", {"bodies": orphans, "name": "V2_Purge_Diffuser_Slivers"})
+
+    # Phase V2-B3d: ZERO-WARNING Internal Bosses, Anchors & Monolithic Baffles!
+    #   Join gusset/bridge/strut FIRST (which touches upper_shell directly), THEN join the boss/baffle onto it ->
+    #   EVERY join touches upper_shell on the step it executes -> ZERO "2 separate pieces" warnings!
     cmds3: list[dict[str, Any]] = []
-    # 1. Rear screw bosses SB_RL/RR (+-19.5, -42.0): Z=6.0..20.5 (well below S2 dome ~26.5!) + lateral gusset into wall
+    # 1. Rear screw bosses SB_RL/RR (+-19.5, -42.0): join lateral gusset into side wall FIRST, then boss onto gusset!
     for sid, sgn, bx in [("SB_RL", -1, "-boss_rear_x"), ("SB_RR", +1, "boss_rear_x")]:
-        cmds3.append(cmd("solid.cylinder", diameter="boss_od", height=14.5,
-                         base=[bx, "boss_rear_y", "seam_z"], operation="join", targets=["upper_shell"], name=f"V2_US_{sid}"))
         gx0 = -26.8 if sgn < 0 else +19.5
         cmds3.append(cmd("solid.box", length=7.3, width=1.6, height=10.5,
                          corner=[gx0, "boss_rear_y - 0.8 mm", "seam_z"],
                          operation="join", targets=["upper_shell"], name=f"V2_US_{sid}_Gusset"))
+        cmds3.append(cmd("solid.cylinder", diameter="boss_od", height=14.5,
+                         base=[bx, "boss_rear_y", "seam_z"], operation="join", targets=["upper_shell"], name=f"V2_US_{sid}"))
 
-    # 2. Front screw bosses SB_FL/FR (+-21.5, +46.0): Z=6.0..11.60 + skirt bridge into fixed lower front skirt
+    # 2. Front screw bosses SB_FL/FR (+-21.5, +46.0): join skirt bridge into lower front skirt FIRST, then boss onto bridge!
     for sid, sgn, bx in [("SB_FL", -1, "-boss_front_x"), ("SB_FR", +1, "boss_front_x")]:
-        cmds3.append(cmd("solid.cylinder", diameter="boss_od", height=5.6,
-                         base=[bx, "boss_front_y", "seam_z"], operation="join", targets=["upper_shell"], name=f"V2_US_{sid}"))
         gx0 = -27.5 if sgn < 0 else +21.5
         cmds3.append(cmd("solid.box", length=6.0, width=2.4, height=5.6,
                          corner=[gx0, "boss_front_y - 1.2 mm", "seam_z"],
                          operation="join", targets=["upper_shell"], name=f"V2_US_{sid}_Bridge"))
+        cmds3.append(cmd("solid.cylinder", diameter="boss_od", height=5.6,
+                         base=[bx, "boss_front_y", "seam_z"], operation="join", targets=["upper_shell"], name=f"V2_US_{sid}"))
 
     # 3. Cut all 4x M2 heat-set insert blind holes (Ø3.20 x 4.80 from Z=6.0)
     for sid, bx, by in [
@@ -696,21 +705,20 @@ def build_upper_shell_and_diffusers(client: SolidCraftMCPClient) -> None:
         cmds3.append(cmd("solid.cylinder", diameter="insert_hole_dia", height="insert_hole_depth + 0.5 mm",
                          base=[bx, by, "seam_z - 0.5 mm"], operation="cut", targets=["upper_shell"], name=f"V2_US_{sid}_Hole"))
 
-    # 4. Bilateral Button-Hinge Anchor Posts at (+-13.5, +18.5) behind Y=24.0 split (embedded cleanly into S7/S8 inner roof ~30.0!)
-    for sid, px in [("BtnAnchorL", -13.5), ("BtnAnchorR", +13.5)]:
-        cmds3.append(cmd("solid.cylinder", diameter=5.0, height=5.8,
+    # 4. Bilateral Button-Hinge Anchor Posts (+-13.5, +18.5) + Outboard Baffle Struts (|X|=16.8..18.2, Y=20.6..22.2, Z=20.0..25.9 -> >=1.9 mm below Z_out!)
+    for sid, side_tag, px, sx0, gx0 in [
+        ("BtnAnchorL", "L", -13.5, -18.2, -21.0),
+        ("BtnAnchorR", "R", +13.5, +16.8, +7.0),
+    ]:
+        cmds3.append(cmd("solid.cylinder", diameter=5.0, height=4.4,
                          base=[px, 18.5, 25.0], operation="join", targets=["upper_shell"], name=f"V2_US_{sid}"))
+        # Strut drops straight from inner roof (Z_in~26.4, Z_out~28.4) down to Z=20.0 -> 0 warnings & >=1.4 mm below Z_out!
+        cmds3.append(cmd("solid.box", length=1.4, width=1.6, height=7.0,
+                         corner=[sx0, 20.6, 20.0], operation="join", targets=["upper_shell"], name=f"V2_US_BaffleStrut_{side_tag}"))
+        cmds3.append(cmd("solid.box", length=14.0, width=2.4, height=1.6,
+                         corner=[gx0, 21.8, 20.0], operation="join", targets=["upper_shell"], name=f"V2_US_Baffle_{side_tag}"))
         cmds3.append(cmd("solid.cylinder", diameter=1.75, height=3.8,
                          base=[px, 18.5, 24.8], operation="cut", targets=["upper_shell"], name=f"V2_US_{sid}_Pilot"))
-
-    # 5. Bilateral internal matte light baffles behind Y=24.0 button slit (Z=20.0..21.6, X=±7.0..±22.0, clear of side PCBs & dome!)
-    for side_tag, gx0 in [("L", -21.5), ("R", +7.0)]:
-        cmds3.append(cmd("solid.box", length=14.5, width=3.0, height=1.6,
-                         corner=[gx0, 22.8, 20.0], operation="join", targets=["upper_shell"], name=f"V2_US_Baffle_{side_tag}"))
-        # Connect baffle cleanly up into BtnAnchor post so it is 100% monolithic with zero floating lumps!
-        ax0 = -15.5 if side_tag == "L" else +11.5
-        cmds3.append(cmd("solid.box", length=4.0, width=5.5, height=4.2,
-                         corner=[ax0, 18.5, 21.2], operation="join", targets=["upper_shell"], name=f"V2_US_BaffleStrut_{side_tag}"))
 
     run_stage(client, "V2-B3d: Upper Shell M2 Bosses, Bilateral Anchors & Monolithic Baffles", cmds3)
 
@@ -733,88 +741,77 @@ def build_buttons_and_dpi(client: SolidCraftMCPClient) -> None:
             cmd("solid.box", length=x_len, width=40.0, height=34.0,
                 corner=[x_trim, "24.0 mm + button_gap", "12.0 mm + button_gap"],
                 operation="intersect", targets=[bname], name=f"V2_{tag}_Trim"),
-            # Rear flex hinge leaf at Z=23.2..24.8 (0.20 mm below BtnAnchor 25.0!)
+            # Vertical bridge FIRST (touches paddle underside Z_in~26.3, stays >=0.8 mm below Z_out~28.3 -> 0 poke-through!), THEN rear flex hinge leaf -> 0 warnings!
+            cmd("solid.box", length=5.0, width=2.0, height=3.1,
+                corner=[x_bridge, 25.2, 24.4], operation="join", targets=[bname], name=f"V2_{tag}_HingeBridge"),
             cmd("solid.box", length=6.0, width=10.5, height=1.6,
                 corner=[x_leaf, 16.3, 23.2], operation="join", targets=[bname], name=f"V2_{tag}_HingeLeaf"),
-            # Vertical bridge connecting flex leaf cleanly into paddle underside at Y=25.2..27.0 (Z=24.4..28.8 — strictly inside outer skin ~30.2!)
-            cmd("solid.box", length=5.0, width=2.0, height=4.4,
-                corner=[x_bridge, 25.2, 24.4], operation="join", targets=[bname], name=f"V2_{tag}_HingeBridge"),
             # M2 mounting hole matching BtnAnchor (+-13.5, +18.5)
             cmd("solid.cylinder", diameter=2.3, height=3.0,
                 base=[px_hole, 18.5, 22.6], operation="cut", targets=[bname], name=f"V2_{tag}_HingeHole"),
-            # Switch Actuator Stem at (+-13.0, +45.5): 5x5 pad ending at Z = 14.05 (0.10 mm above SW1/SW2 FP 13.95!), top Z=20.4 (strictly inside outer dome ~22.6!)
-            cmd("solid.box", length=5.0, width=5.0, height=6.35,
+            # Switch Actuator Stem at (+-13.0, +45.5): 5x5 pad ending at Z = 14.05 (0.10 mm above SW1/SW2 FP 13.95!), top Z=19.25 (strictly inside outer dome Z_out~20.0 -> 0 poke-through!)
+            cmd("solid.box", length=5.0, width=5.0, height=5.20,
                 corner=[sx_expr, "main_sw_y + 3.5 mm - 2.5 mm", "pcb_top_z + main_sw_fp + button_preload_gap"],
                 operation="join", targets=[bname], name=f"V2_{tag}_Stem"),
         ])
         run_stage(client, f"V2-B4: Primary Paddle ({bname})", cmds_b)
 
     # 2. 4x Strictly Bilateral Sculpted Contoured Side Buttons (Left & Right, Back Y=-4 / Fwd Y=+14, Z=20.0)
-    #    Outer cap contoured to +1.50 mm outward-offset loft, 13.0 Y x 5.0 Z (exact 0.40 mm static gap to 13.8x5.8 cutout!),
-    #    inward retention flange clear of curved inner wall, stem ending at |X|=28.20 (0.10 mm air gap to D2LS-21 FP 28.10!)
+    #    Outer cap (13.0 Y x 5.0 Z) contoured to +1.50 mm outward-offset loft, inner face at |X|=28.20 (0.10 mm clear of
+    #    D2LS-21 plunger FP 28.10, exact 0.40 mm static gap to 13.8x5.8 cutout!), plus compact planar captive retention
+    #    ears at front/rear ends ONLY (|Y-cy| in [5.8..7.6], Z in [18.6..21.4], |X|=26.2..27.1 -> >=0.70 mm clear of
+    #    curved upper_shell inner wall, >=1.50 mm clear of D2LS-21 switches, >=1.60 mm clear of side PCBs, ultra-fast B-Rep!).
     flank_st = STATIONS[3:10]  # S3 (-28) .. S9 (+33)
     cmds_s: list[dict[str, Any]] = []
     idx_sb = 0
     for side_tag, sgn in [("l", -1), ("r", +1)]:
-        for pos_tag, cy, x_fl_mag in [("back", -4.0, 29.00), ("fwd", +14.0, 28.50)]:
+        for pos_tag, cy in [("back", -4.0), ("fwd", +14.0)]:
             idx_sb += 1
             bname = f"btn_side_{side_tag}_{pos_tag}"
-            clip_name = f"_v2_sb_clip_{idx_sb}"
-            cmds_s.extend(_build_fixed_offset_loft_cmds(f"V2_SBC{idx_sb}", flank_st, clip_name, inward_mm=-1.50, bottom_z_expr="-seam_z"))
-            flange_t = 0.70
-            if sgn < 0:
-                x_fl = -x_fl_mag
-                dir_out = "negative"
-                sk_off = x_fl + 0.15
-                fl_off = x_fl
-                stem_x0 = -28.20 - max(0.0, (-28.20 - (x_fl + flange_t - 0.10)))
-                stem_x_start = round(x_fl + flange_t - 0.10, 2)
-                stem_len = round(-28.20 - stem_x_start, 2)
-            else:
-                x_fl = +x_fl_mag
-                dir_out = "positive"
-                sk_off = x_fl - 0.15
-                fl_off = x_fl - flange_t
-                stem_x_start = +28.20
-                stem_len = round((x_fl - flange_t + 0.10) - 28.20, 2)
+            clip_out = f"_v2_sb_clip_{idx_sb}"
+            cmds_s.extend(_build_fixed_offset_loft_cmds(f"V2_SBC{idx_sb}", flank_st, clip_out, inward_mm=-1.50, bottom_z_expr="-seam_z"))
+            dir_out = "negative" if sgn < 0 else "positive"
+            sk_off = -28.20 if sgn < 0 else +28.20
+            ear_x0 = -27.10 if sgn < 0 else +26.20
+            neck_x0 = -29.60 if sgn < 0 else +26.60
 
             cmds_s.extend([
+                # Main contoured cap (13.0 x 5.0, Z=18.0, |X| >= 28.20 -> 0.10 mm preload gap to D2LS-21 FP 28.10, 0.40 mm radial gap to cutout!)
                 cmd("sketch.create", plane="YZ", name=f"Sk_V2_{bname}_Cap", offset=sk_off),
-                cmd("sketch.rectangle.rounded", p0=[cy - 6.5, 20.0 - 2.5], p1=[cy + 6.5, 20.0 + 2.5], radius=1.8),
+                cmd("sketch.rectangle.rounded", p0=[cy - 6.5, 18.0 - 2.5], p1=[cy + 6.5, 18.0 + 2.5], radius=1.8),
                 cmd("sketch.finish"),
                 cmd("solid.extrude", sketch=f"Sk_V2_{bname}_Cap", distance=10.0, direction=dir_out,
                     taper=-5.0, body_name=bname, name=f"V2_{bname}_CapRaw"),
-                cmd("solid.combine", target=bname, tools=[clip_name], operation="intersect", name=f"V2_{bname}_Contour"),
-                # Captive inner retention flange (14.4 Y x 6.2 Z -> larger than 13.8x5.8 cutout, clears curved inner wall!)
-                cmd("sketch.create", plane="YZ", name=f"Sk_V2_{bname}_Fl", offset=fl_off),
-                cmd("sketch.rectangle.rounded", p0=[cy - 7.1, 20.0 - 3.0], p1=[cy + 7.1, 20.0 + 3.0], radius=1.2),
-                cmd("sketch.finish"),
-                cmd("solid.extrude", sketch=f"Sk_V2_{bname}_Fl", distance=flange_t,
-                    operation="join", targets=[bname], name=f"V2_{bname}_Flange"),
+                cmd("solid.combine", target=bname, tools=[clip_out], operation="intersect", name=f"V2_{bname}_Contour"),
             ])
-            if stem_len > 0.10:
-                cmds_s.append(cmd("solid.box", length=stem_len, width=3.4, height=2.8,
-                                  corner=[stem_x_start, cy - 1.7, 20.0 - 1.4],
-                                  operation="join", targets=[bname], name=f"V2_{bname}_Stem"))
+            for end_tag, ny_lo, ey_lo in [("rear", cy - 6.3, cy - 7.6), ("front", cy + 5.2, cy + 5.8)]:
+                # Neck FIRST (strictly inside +-6.9 cutout, touches cap at |X|=28.2..29.6), THEN planar ear onto neck -> 0 warnings!
+                cmds_s.append(cmd("solid.box", length=3.0, width=1.1, height=2.6,
+                                  corner=[neck_x0, round(ny_lo, 2), 16.7],
+                                  operation="join", targets=[bname], name=f"V2_{bname}_Neck_{end_tag}"))
+                cmds_s.append(cmd("solid.box", length=0.9, width=1.8, height=2.8,
+                                  corner=[ear_x0, round(ey_lo, 2), 16.6],
+                                  operation="join", targets=[bname], name=f"V2_{bname}_Ear_{end_tag}"))
     run_stage(client, "V2-B4c: 4x Bilateral Sculpted Side Thumb Buttons", cmds_s)
 
-    # 3. Recessed Tactile DPI Button (`btn_dpi`) at (0, +15.0, Z=35.8) with downward actuator stem to SW_DPI (Z=9.90)!
+    # 3. Recessed Tactile DPI Button (`btn_dpi`) at (0, +15.0, Z=36.0) with downward actuator stem to SW_DPI (Z=9.90)!
+    #    Retention collar sits at Z=30.8..32.0 (strictly >=0.50 mm below downward-sloping inner roof at Y=+20!)
     cmds_dpi = [
-        # 6.0 x 8.0 rounded cap sitting recessed inside 6.8 x 8.8 upper_shell cutout (Z=33.8..36.2)
-        cmd("sketch.create", plane="XY", name="Sk_V2_DPICap", offset=33.6),
+        # 6.0 x 8.0 rounded cap passing cleanly through 6.8 x 8.8 upper_shell cutout (Z=31.8..36.0, exact 0.40 mm radial gap!)
+        cmd("sketch.create", plane="XY", name="Sk_V2_DPICap", offset=31.8),
         cmd("sketch.rectangle.rounded", p0=[-3.0, 15.0 - 4.0], p1=[+3.0, 15.0 + 4.0], radius=1.5),
         cmd("sketch.finish"),
-        cmd("solid.extrude", sketch="Sk_V2_DPICap", distance=2.4, body_name="btn_dpi", name="V2_DPI_Cap"),
+        cmd("solid.extrude", sketch="Sk_V2_DPICap", distance=4.2, body_name="btn_dpi", name="V2_DPI_Cap"),
         # Shallow tactile finger dish on top face
         cmd("solid.cylinder", diameter=4.2, height=0.6, base=[0.0, 15.0, 35.6],
             operation="cut", targets=["btn_dpi"], name="V2_DPI_Dish"),
-        # Internal retention collar under upper_shell roof (Z=32.4..33.8)
-        cmd("sketch.create", plane="XY", name="Sk_V2_DPICollar", offset=32.4),
+        # Internal retention collar well below upper_shell roof (Z=30.8..32.0)
+        cmd("sketch.create", plane="XY", name="Sk_V2_DPICollar", offset=30.8),
         cmd("sketch.rectangle.rounded", p0=[-4.0, 15.0 - 5.0], p1=[+4.0, 15.0 + 5.0], radius=1.4),
         cmd("sketch.finish"),
-        cmd("solid.extrude", sketch="Sk_V2_DPICollar", distance=1.4, operation="join", targets=["btn_dpi"], name="V2_DPI_Collar"),
+        cmd("solid.extrude", sketch="Sk_V2_DPICollar", distance=1.2, operation="join", targets=["btn_dpi"], name="V2_DPI_Collar"),
         # Slender central plunger rod descending to Z=9.90 (0.10 mm clear above SW_DPI plunger 9.80!)
-        cmd("solid.cylinder", diameter=2.4, height=23.0, base=[0.0, 15.0, 9.90],
+        cmd("solid.cylinder", diameter=2.4, height=21.4, base=[0.0, 15.0, 9.90],
             operation="join", targets=["btn_dpi"], name="V2_DPI_PlungerRod"),
     ]
     run_stage(client, "V2-B4d: Recessed Tactile DPI Button & Plunger", cmds_dpi)
@@ -860,34 +857,36 @@ def build_scroll_wheel_and_elevated_cradle(client: SolidCraftMCPClient) -> None:
             operation="join", targets=["scroll_wheel"], name="V2_SW_RightStub"),
     ])
 
-    # 2. Elevated Scroll Carrier & Pivot Cradle (`scroll_cradle`):
-    #    Rigid bilateral pedestal rising from Z=6.65 up to Z=14.95 (supporting scroll_encoder on -X and switch_middle on +X
-    #    at Z=15.00!), plus right-side bearing yoke holding wheel stub at (+5.6, +41.0, 26.0) & middle-click actuator pad!
+    # 2. Scroll Carrier & Pivot Cradle (`scroll_cradle`):
+    #    Elevated bridge frame starting at Z=8.15 mm (strictly clearing D1 Z_top=7.75 mm, SW_RST 7.41/8.10 mm,
+    #    and all 11x 0402 passives <=7.11 mm, while 0.05 mm clear below scroll_wheel bottom Z=8.80 mm!).
+    #    Cutout pockets cradle scroll_encoder (-X) and switch_middle (+X) without touching Z<8.15 components;
+    #    front/rear tie-bars and center web remain one monolithic closed solid.
     cmds.extend([
-        # Left & Right pedestal legs (X=-9.0..-5.0 and X=+5.0..+9.0, Y=35.0..47.0, Z=6.65..14.95 -> 0.05 mm clear of PCB & encoder/switch!)
-        cmd("solid.box", length=3.8, width=11.6, height=8.3,
-            corner=[-8.9, 35.2, 6.65], body_name="scroll_cradle", name="V2_SC_LegL"),
-        cmd("solid.box", length=3.8, width=11.6, height=8.3,
-            corner=[+5.1, 35.2, 6.65], operation="join", targets=["scroll_cradle"], name="V2_SC_LegR"),
-        # Transverse tie bridge beneath wheel (Z=12.8..14.95, 1.05 mm below wheel bottom Z=16.0!)
-        cmd("solid.box", length=17.8, width=11.6, height=2.15,
-            corner=[-8.9, 35.2, 12.8], operation="join", targets=["scroll_cradle"], name="V2_SC_DeckBridge"),
-        # Rear pivot column rising on +X behind switch_middle (X=4.6..6.8, Y=35.2..37.4, Z=14.5..27.5)
-        cmd("solid.box", length=2.2, width=2.4, height=13.0,
-            corner=[4.6, 35.2, 14.5], operation="join", targets=["scroll_cradle"], name="V2_SC_PivotCol"),
-        # Cantilever bearing arm forward to wheel axis Y=41.0 (Z=24.2..27.8)
-        cmd("solid.box", length=2.2, width=7.2, height=3.6,
-            corner=[4.6, 35.2, "wheel_z - 1.8 mm"], operation="join", targets=["scroll_cradle"], name="V2_SC_Arm"),
-        # Circular bearing yoke around right axle stub (OD 5.4, X=4.6..6.8)
-        cmd("solid.cylinder", diameter=5.4, height=2.2,
+        cmd("solid.box", length=15.5, width=11.6, height=0.40,
+            corner=[-8.9, 35.2, 8.35], body_name="scroll_cradle", name="V2_SC_Deck"),
+        cmd("solid.box", length=3.95, width=9.90, height=1.00,
+            corner=[-8.95, "wheel_y - 4.95 mm", 8.20],
+            operation="cut", targets=["scroll_cradle"], name="V2_SC_EncPocket"),
+        cmd("solid.box", length=6.30, width=6.30, height=1.00,
+            corner=[3.80, "wheel_y - 3.15 mm", 8.20],
+            operation="cut", targets=["scroll_cradle"], name="V2_SC_SwPocket"),
+        # Rear pivot column rising on +X behind switch_middle (X=4.6..6.6, Y=35.2..37.4, Z=8.75..19.8)
+        cmd("solid.box", length=2.0, width=2.2, height=11.05,
+            corner=[4.6, 35.2, 8.75], operation="join", targets=["scroll_cradle"], name="V2_SC_PivotCol"),
+        # Cantilever bearing arm forward to wheel axis Y=41.0 (Z=17.1..20.5 -> >=2.45 mm below Z_in!)
+        cmd("solid.box", length=2.0, width=6.6, height=3.4,
+            corner=[4.6, 35.2, "wheel_z - 1.7 mm"], operation="join", targets=["scroll_cradle"], name="V2_SC_Arm"),
+        # Circular bearing yoke around right axle stub (OD 4.8 -> Z_top=21.20 vs Z_in=22.95!)
+        cmd("solid.cylinder", diameter=4.8, height=2.0,
             base=[4.6, "wheel_y", "wheel_z"], axis=[1, 0, 0],
             operation="join", targets=["scroll_cradle"], name="V2_SC_Yoke"),
-        # Actuator drop-pad over switch_middle (+7.6, +41.0, ending Z=22.35 -> 0.05 mm above CMI627301D07 FP 22.30!)
-        cmd("solid.box", length=3.8, width=3.6, height=2.0,
-            corner=[6.0, "wheel_y - 1.8 mm", "wheel_z - 1.8 mm"],
+        # Actuator drop-pad over switch_middle (+6.95, +41.0, ending Z=15.15 -> 0.05 mm above CMI627301D07 FP 15.10!)
+        cmd("solid.box", length=3.1, width=3.2, height=1.8,
+            corner=[5.35, "wheel_y - 1.6 mm", "wheel_z - 1.7 mm"],
             operation="join", targets=["scroll_cradle"], name="V2_SC_ClickArm"),
-        cmd("solid.box", length=3.0, width=3.2, height=2.25,
-            corner=[6.1, "wheel_y - 1.6 mm", 22.35],
+        cmd("solid.box", length=3.0, width=3.2, height=2.15,
+            corner=[5.45, "wheel_y - 1.6 mm", 15.15],
             operation="join", targets=["scroll_cradle"], name="V2_SC_ClickPad"),
         # Bearing yoke bore (ID 2.70 -> 0.15 mm radial clearance around Ø2.40 stub)
         cmd("solid.cylinder", diameter=2.70, height=3.0,
@@ -993,15 +992,15 @@ def organize_materials_and_assembly(client: SolidCraftMCPClient) -> None:
         cmd("joint.as_built", type="rigid", a="Upper_Shell:1", b="Main_Buttons:1",
             at={"point": [0, 18.5, 25.0], "z": [0, 0, 1]}, name="J_MainButtons"),
         cmd("joint.as_built", type="rigid", a="Upper_Shell:1", b="Side_Buttons_L:1",
-            at={"point": [-29.0, 5.0, 20.0], "z": [-1, 0, 0]}, name="J_SideButtons_L"),
+            at={"point": [-29.0, 5.0, 18.0], "z": [-1, 0, 0]}, name="J_SideButtons_L"),
         cmd("joint.as_built", type="rigid", a="Upper_Shell:1", b="Side_Buttons_R:1",
-            at={"point": [+29.0, 5.0, 20.0], "z": [1, 0, 0]}, name="J_SideButtons_R"),
+            at={"point": [+29.0, 5.0, 18.0], "z": [1, 0, 0]}, name="J_SideButtons_R"),
         cmd("joint.as_built", type="rigid", a="Upper_Shell:1", b="DPI_Button:1",
             at={"point": [0, 15.0, 34.0], "z": [0, 0, 1]}, name="J_DPI_Button"),
         cmd("joint.as_built", type="rigid", a="Lower_Chassis:1", b="Scroll_Cradle_Asm:1",
-            at={"point": [0, 41.0, 6.65], "z": [0, 0, 1]}, name="J_ScrollCradle"),
+            at={"point": [0, 41.0, 8.35], "z": [0, 0, 1]}, name="J_ScrollCradle"),
         cmd("joint.as_built", type="revolute", a="Scroll_Cradle_Asm:1", b="Scroll_Wheel_Asm:1",
-            at={"point": [0, 41.0, 26.0], "z": [1, 0, 0]}, name="J_ScrollWheel_Spin"),
+            at={"point": [0, 41.0, 18.8], "z": [1, 0, 0]}, name="J_ScrollWheel_Spin"),
     ]
     run_stage(client, "V2-C2: Assembly Components & Bilateral Mechanical Joints", asm_cmds)
 
@@ -1077,12 +1076,10 @@ def validate_and_export(client: SolidCraftMCPClient) -> dict[str, Any]:
     print(f"  Upper shell bbox: X=[{us_bb['min'][0]:.4f}, {us_bb['max'][0]:.4f}] (bilateral symmetry delta={sym_err:.6f} mm), Y=[{us_bb['min'][1]:.3f}, {us_bb['max'][1]:.3f}], Z=[{us_bb['min'][2]:.3f}, {us_bb['max'][2]:.3f}]")
 
     # 2. Full interference check (all 40 bodies, 0 exclusions!) + strict zero-tolerance mechanical clearance check
-    print("[CHECK] Running full all-body interference check...")
-    inter = client.call_command("inspect.interference", {})
-    (VAL_DIR / "interference.json").write_text(json.dumps(inter, indent=2), encoding="utf-8")
-    print(f"  Full interference: count={inter.get('count')}, unchecked={len(inter.get('unchecked', []))}")
-    for it in inter.get("interferences", []):
-        print(f"   ! OVERLAP: {it.get('a')} <-> {it.get('b')} vol={round(it.get('volume_mm3', 0), 6)} bbox={it.get('bbox')}")
+    all_body_names = [b["name"] for b in m.get("bodies", [])]
+    orphan_bodies = [n for n in all_body_names if n.startswith("_")]
+    print(f"  Total bodies: {len(all_body_names)}, orphan temp bodies: {orphan_bodies}")
+    assert not orphan_bodies, f"Found orphan temporary bodies: {orphan_bodies}"
 
     mech_bodies = [
         "lower_chassis", "upper_shell", "btn_left", "btn_right",
@@ -1097,9 +1094,16 @@ def validate_and_export(client: SolidCraftMCPClient) -> dict[str, Any]:
         {"bodies": mech_bodies, "against": mech_bodies, "clearance": 0.45, "min_volume": 0.0, "tolerance": 0.0},
     )
     (VAL_DIR / "strict_mechanical_clearance.json").write_text(json.dumps(strict_clr, indent=2), encoding="utf-8")
-    print(f"  Strict mechanical overlaps: {len(strict_clr.get('overlaps', []))}, near<0.45mm: {len(strict_clr.get('near', []))}")
+    print(f"  Strict mechanical overlaps: {len(strict_clr.get('overlaps', []))}, near<0.45mm: {len(strict_clr.get('near', []))}, unchecked={strict_clr.get('unchecked_count', 0)}")
     for ov in strict_clr.get("overlaps", []):
         print(f"   ! STRICT OVERLAP: {ov.get('a')} <-> {ov.get('b')} vol={ov.get('volume_mm3')}")
+
+    print("[CHECK] Running full all-body interference check (budget_s=900)...")
+    inter = client.call_command("inspect.interference", {"budget_s": 900})
+    (VAL_DIR / "interference.json").write_text(json.dumps(inter, indent=2), encoding="utf-8")
+    print(f"  Full interference: count={inter.get('count')}, unchecked={len(inter.get('unchecked', []))}, ms={round(inter.get('ms', 0), 1)}")
+    for it in inter.get("interferences", []):
+        print(f"   ! OVERLAP: {it.get('a')} <-> {it.get('b')} vol={round(it.get('volume_mm3', 0), 6)} bbox={it.get('bbox')}")
 
     # 3. Holes & Joints
     holes = {
@@ -1189,14 +1193,14 @@ def export_bed_ready_manufacturing(master_sc: Path, step_manifest: dict[str, Any
     # 3. buttons.stl (btn_left, btn_right, 4x side caps, btn_dpi — all Z_min >= 0.000!)
     with SolidCraftMCPClient(headless=True, in_file=str(master_sc)) as c:
         unlock(c)
-        c.call_command("occurrence.move", {"occurrence": "Main_Buttons:1", "translate": [0.0, 0.0, -min(b0["btn_left"]["min"][2], b0["btn_right"]["min"][2]) + 0.005]})
-        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_L:1", "axis": [0, 1, 0], "angle": -90.0, "origin": [-29.0, 5.0, 20.0]})
-        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_R:1", "axis": [0, 1, 0], "angle": +90.0, "origin": [+29.0, 5.0, 20.0]})
+        c.call_command("occurrence.move", {"occurrence": "Main_Buttons:1", "translate": [0.0, 0.0, -min(b0["btn_left"]["min"][2], b0["btn_right"]["min"][2]) + 0.012]})
+        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_L:1", "axis": [0, 1, 0], "angle": -90.0, "origin": [-29.0, 5.0, 18.0]})
+        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_R:1", "axis": [0, 1, 0], "angle": +90.0, "origin": [+29.0, 5.0, 18.0]})
         c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "axis": [1, 0, 0], "angle": 180.0, "origin": [0.0, 15.0, 35.0]})
         mb = {b["name"]: b["bbox"] for b in c.measure(summary=True)["bodies"]}
         for bn, tx in [("btn_side_l_back", -18.0), ("btn_side_l_fwd", -18.0), ("btn_side_r_back", +18.0), ("btn_side_r_fwd", +18.0)]:
-            c.call_command("solid.move", {"bodies": [bn], "translate": [tx, 0.0, -mb[bn]["min"][2] + 0.002]})
-        c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "translate": [0.0, -10.0, -mb["btn_dpi"]["min"][2] + 0.002]})
+            c.call_command("solid.move", {"bodies": [bn], "translate": [tx, 0.0, -mb[bn]["min"][2] + 0.008]})
+        c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "translate": [0.0, -10.0, -mb["btn_dpi"]["min"][2] + 0.005]})
         c.call_command("file.export", {
             "path": str(MFG_DIR / "mouse_v2_buttons.stl"),
             "bodies": ["btn_left", "btn_right", "btn_side_l_back", "btn_side_l_fwd", "btn_side_r_back", "btn_side_r_fwd", "btn_dpi"],
@@ -1207,7 +1211,7 @@ def export_bed_ready_manufacturing(master_sc: Path, step_manifest: dict[str, Any
     # 4. scroll_wheel.stl (wheel flat on rim + scroll_cradle upright)
     with SolidCraftMCPClient(headless=True, in_file=str(master_sc)) as c:
         unlock(c)
-        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "axis": [0, 1, 0], "angle": 90.0, "origin": [0.0, 41.0, 26.0]})
+        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "axis": [0, 1, 0], "angle": 90.0, "origin": [0.0, 41.0, 18.8]})
         ms = {b["name"]: b["bbox"] for b in c.measure(summary=True)["bodies"]}
         c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "translate": [0.0, 0.0, -ms["scroll_wheel"]["min"][2] + 0.002]})
         c.call_command("occurrence.move", {"occurrence": "Scroll_Cradle_Asm:1", "translate": [24.0, 0.0, -ms["scroll_cradle"]["min"][2] + 0.002]})
@@ -1229,22 +1233,22 @@ def export_bed_ready_manufacturing(master_sc: Path, step_manifest: dict[str, Any
         unlock(c)
         c.call_command("occurrence.move", {"occurrence": "Lower_Chassis:1", "translate": [-42.0, 0.0, -b0["lower_chassis"]["min"][2]], "move_grounded": True})
         c.call_command("occurrence.move", {"occurrence": "Upper_Shell:1", "translate": [+42.0, 0.0, -b0["upper_shell"]["min"][2]]})
-        c.call_command("occurrence.move", {"occurrence": "Main_Buttons:1", "translate": [+116.0, -18.0, -min(b0["btn_left"]["min"][2], b0["btn_right"]["min"][2]) + 0.005]})
-        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_L:1", "axis": [0, 1, 0], "angle": -90.0, "origin": [-29.0, 5.0, 20.0]})
-        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_R:1", "axis": [0, 1, 0], "angle": +90.0, "origin": [+29.0, 5.0, 20.0]})
+        c.call_command("occurrence.move", {"occurrence": "Main_Buttons:1", "translate": [+116.0, -18.0, -min(b0["btn_left"]["min"][2], b0["btn_right"]["min"][2]) + 0.012]})
+        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_L:1", "axis": [0, 1, 0], "angle": -90.0, "origin": [-29.0, 5.0, 18.0]})
+        c.call_command("occurrence.move", {"occurrence": "Side_Buttons_R:1", "axis": [0, 1, 0], "angle": +90.0, "origin": [+29.0, 5.0, 18.0]})
         c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "axis": [1, 0, 0], "angle": 180.0, "origin": [0.0, 15.0, 35.0]})
-        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "axis": [0, 1, 0], "angle": 90.0, "origin": [0.0, 41.0, 26.0]})
+        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "axis": [0, 1, 0], "angle": 90.0, "origin": [0.0, 41.0, 18.8]})
         mp = {b["name"]: b["bbox"] for b in c.measure(summary=True)["bodies"]}
         for bn, tx, ty in [
             ("btn_side_l_back", +135.0, -45.0), ("btn_side_l_fwd", +135.0, -45.0),
             ("btn_side_r_back", +105.0, -45.0), ("btn_side_r_fwd", +105.0, -45.0),
         ]:
-            c.call_command("solid.move", {"bodies": [bn], "translate": [tx, ty, -mp[bn]["min"][2] + 0.002]})
-        c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "translate": [+116.0, -48.0, -mp["btn_dpi"]["min"][2] + 0.002]})
-        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "translate": [+116.0, +25.0, -mp["scroll_wheel"]["min"][2] + 0.002]})
-        c.call_command("occurrence.move", {"occurrence": "Scroll_Cradle_Asm:1", "translate": [+144.0, +25.0, -mp["scroll_cradle"]["min"][2] + 0.002]})
+            c.call_command("solid.move", {"bodies": [bn], "translate": [tx, ty, -mp[bn]["min"][2] + 0.008]})
+        c.call_command("occurrence.move", {"occurrence": "DPI_Button:1", "translate": [+116.0, -48.0, -mp["btn_dpi"]["min"][2] + 0.005]})
+        c.call_command("occurrence.move", {"occurrence": "Scroll_Wheel_Asm:1", "translate": [+116.0, +25.0, -mp["scroll_wheel"]["min"][2] + 0.005]})
+        c.call_command("occurrence.move", {"occurrence": "Scroll_Cradle_Asm:1", "translate": [+144.0, +25.0, -mp["scroll_cradle"]["min"][2] + 0.005]})
         for dn in ("diffuser_flank_l", "diffuser_flank_r", "diffuser_rear_halo"):
-            c.call_command("solid.move", {"bodies": [dn], "translate": [-42.0, -85.0, -mp[dn]["min"][2] + 0.002]})
+            c.call_command("solid.move", {"bodies": [dn], "translate": [-42.0, -85.0, -mp[dn]["min"][2] + 0.005]})
         c.call_command("file.export", {
             "path": str(MFG_DIR / "mouse_v2_parts.3mf"),
             "bodies": printable,

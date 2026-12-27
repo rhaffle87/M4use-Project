@@ -1,0 +1,13 @@
+﻿{
+    "expected_diagnostic":  "03000218",
+    "stderr":  "",
+    "expected_exit":  0,
+    "command":  [
+                    "E:/Temp/opencode/v1-fw-deps/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-objdump.exe",
+                    "-d",
+                    "build/rp2040_probe/pico-sdk/src/rp2040/boot_stage2/bs2_default.elf"
+                ],
+    "exit":  0,
+    "cwd":  "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+    "stdout":  "\nbuild/rp2040_probe/pico-sdk/src/rp2040/boot_stage2/bs2_default.elf:     file format elf32-littlearm\n\n\nDisassembly of section .text:\n\n20041f00 \u003c_stage2_boot\u003e:\n20041f00:\tb500      \tpush\t{lr}\n20041f02:\t4b0c      \tldr\tr3, [pc, #48]\t; (20041f34 \u003cliterals\u003e)\n20041f04:\t2100      \tmovs\tr1, #0\n20041f06:\t6099      \tstr\tr1, [r3, #8]\n20041f08:\t2104      \tmovs\tr1, #4\n20041f0a:\t6159      \tstr\tr1, [r3, #20]\n20041f0c:\t490a      \tldr\tr1, [pc, #40]\t; (20041f38 \u003cliterals+0x4\u003e)\n20041f0e:\t6019      \tstr\tr1, [r3, #0]\n20041f10:\t490a      \tldr\tr1, [pc, #40]\t; (20041f3c \u003cliterals+0x8\u003e)\n20041f12:\t480b      \tldr\tr0, [pc, #44]\t; (20041f40 \u003cliterals+0xc\u003e)\n20041f14:\t6001      \tstr\tr1, [r0, #0]\n20041f16:\t2100      \tmovs\tr1, #0\n20041f18:\t6059      \tstr\tr1, [r3, #4]\n20041f1a:\t2101      \tmovs\tr1, #1\n20041f1c:\t6099      \tstr\tr1, [r3, #8]\n\n20041f1e \u003ccheck_return\u003e:\n20041f1e:\tbc01      \tpop\t{r0}\n20041f20:\t2800      \tcmp\tr0, #0\n20041f22:\td000      \tbeq.n\t20041f26 \u003cvector_into_flash\u003e\n20041f24:\t4700      \tbx\tr0\n\n20041f26 \u003cvector_into_flash\u003e:\n20041f26:\t4807      \tldr\tr0, [pc, #28]\t; (20041f44 \u003cliterals+0x10\u003e)\n20041f28:\t4907      \tldr\tr1, [pc, #28]\t; (20041f48 \u003cliterals+0x14\u003e)\n20041f2a:\t6008      \tstr\tr0, [r1, #0]\n20041f2c:\tc803      \tldmia\tr0, {r0, r1}\n20041f2e:\tf380 8808 \tmsr\tMSP, r0\n20041f32:\t4708      \tbx\tr1\n\n20041f34 \u003cliterals\u003e:\n20041f34:\t18000000 \t.word\t0x18000000\n20041f38:\t001f0300 \t.word\t0x001f0300\n20041f3c:\t03000218 \t.word\t0x03000218\n20041f40:\t180000f4 \t.word\t0x180000f4\n20041f44:\t10000100 \t.word\t0x10000100\n20041f48:\te000ed08 \t.word\t0xe000ed08"
+}

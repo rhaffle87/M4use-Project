@@ -1,0 +1,500 @@
+{
+  "lower_chassis": {
+    "angle_tolerance_deg": 0.001,
+    "groups": [
+      {
+        "countersink": {
+          "angle_deg": 90.0,
+          "diameter": 4.2
+        },
+        "depth": 5.5,
+        "diameter": 2.3,
+        "holes": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "quantity": 4,
+        "through": true
+      },
+      {
+        "depth": 2.8,
+        "diameter": 1.75,
+        "holes": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "quantity": 4,
+        "through": false
+      }
+    ],
+    "holes": [
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          -21.5,
+          46.0,
+          0.5
+        ],
+        "countersink": {
+          "angle_deg": 90.0,
+          "diameter": 4.2
+        },
+        "depth": 5.5,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 119,
+          "name": "V2_LC_ST_FL_Thru"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          -19.5,
+          -42.0,
+          0.5
+        ],
+        "countersink": {
+          "angle_deg": 90.0,
+          "diameter": 4.2
+        },
+        "depth": 5.5,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 115,
+          "name": "V2_LC_ST_RL_Thru"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          -18.5,
+          -14.0,
+          4.965
+        ],
+        "depth": 2.8,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 123,
+          "name": "V2_LC_PCB_M1_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          -18.5,
+          34.0,
+          4.965
+        ],
+        "depth": 2.8,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 125,
+          "name": "V2_LC_PCB_M3_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          18.5,
+          -14.0,
+          4.965
+        ],
+        "depth": 2.8,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 124,
+          "name": "V2_LC_PCB_M2_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          18.5,
+          34.0,
+          4.965
+        ],
+        "depth": 2.8,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 126,
+          "name": "V2_LC_PCB_M4_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          19.5,
+          -42.0,
+          0.5
+        ],
+        "countersink": {
+          "angle_deg": 90.0,
+          "diameter": 4.2
+        },
+        "depth": 5.5,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 117,
+          "name": "V2_LC_ST_RR_Thru"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "lower_chassis",
+        "center": [
+          21.5,
+          46.0,
+          0.5
+        ],
+        "countersink": {
+          "angle_deg": 90.0,
+          "diameter": 4.2
+        },
+        "depth": 5.5,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 121,
+          "name": "V2_LC_ST_FR_Thru"
+        },
+        "through": true
+      }
+    ],
+    "unchecked": []
+  },
+  "upper_shell": {
+    "angle_tolerance_deg": 0.001,
+    "groups": [
+      {
+        "depth": 4.8,
+        "diameter": 3.2,
+        "holes": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "quantity": 4,
+        "through": false
+      },
+      {
+        "depth": 3.6,
+        "diameter": 1.75,
+        "holes": [
+          2,
+          3
+        ],
+        "quantity": 2,
+        "through": false
+      }
+    ],
+    "holes": [
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          -21.5,
+          46.0,
+          6.0
+        ],
+        "depth": 4.8,
+        "diameter": 3.2,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 275,
+          "name": "V2_US_SB_FL_Hole"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          -19.5,
+          -42.0,
+          6.0
+        ],
+        "depth": 4.8,
+        "diameter": 3.2,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 273,
+          "name": "V2_US_SB_RL_Hole"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          -13.5,
+          18.5,
+          25.0
+        ],
+        "depth": 3.6,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 280,
+          "name": "V2_US_BtnAnchorL_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          13.5,
+          18.5,
+          25.0
+        ],
+        "depth": 3.6,
+        "diameter": 1.75,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 284,
+          "name": "V2_US_BtnAnchorR_Pilot"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          19.5,
+          -42.0,
+          6.0
+        ],
+        "depth": 4.8,
+        "diameter": 3.2,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 274,
+          "name": "V2_US_SB_RR_Hole"
+        },
+        "through": false
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body": "upper_shell",
+        "center": [
+          21.5,
+          46.0,
+          6.0
+        ],
+        "depth": 4.8,
+        "diameter": 3.2,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 276,
+          "name": "V2_US_SB_FR_Hole"
+        },
+        "through": false
+      }
+    ],
+    "unchecked": []
+  },
+  "pcb_main": {
+    "angle_tolerance_deg": 0.001,
+    "groups": [
+      {
+        "depth": 1.6,
+        "diameter": 2.3,
+        "holes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "quantity": 4,
+        "through": true
+      }
+    ],
+    "holes": [
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "pcb_main",
+        "center": [
+          -18.5,
+          -14.0,
+          6.6
+        ],
+        "depth": 1.6,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 4,
+          "name": "V2_PCB_Cutouts"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "pcb_main",
+        "center": [
+          -18.5,
+          34.0,
+          6.6
+        ],
+        "depth": 1.6,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 4,
+          "name": "V2_PCB_Cutouts"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "pcb_main",
+        "center": [
+          18.5,
+          -14.0,
+          6.6
+        ],
+        "depth": 1.6,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 4,
+          "name": "V2_PCB_Cutouts"
+        },
+        "through": true
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "body": "pcb_main",
+        "center": [
+          18.5,
+          34.0,
+          6.6
+        ],
+        "depth": 1.6,
+        "diameter": 2.3,
+        "normal_deviation_deg": 0.0,
+        "off_normal": false,
+        "source_feature": {
+          "id": 4,
+          "name": "V2_PCB_Cutouts"
+        },
+        "through": true
+      }
+    ],
+    "unchecked": []
+  }
+}

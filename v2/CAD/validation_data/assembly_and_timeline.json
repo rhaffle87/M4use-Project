@@ -1,0 +1,577 @@
+{
+  "joints": {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 416
+      },
+      {
+        "dof": 0,
+        "occurrence": 418
+      },
+      {
+        "dof": 0,
+        "occurrence": 420
+      },
+      {
+        "dof": 0,
+        "occurrence": 422
+      },
+      {
+        "dof": 0,
+        "occurrence": 424
+      },
+      {
+        "dof": 0,
+        "occurrence": 426
+      },
+      {
+        "dof": 0,
+        "occurrence": 428
+      },
+      {
+        "dof": 1,
+        "occurrence": 430
+      },
+      {
+        "dof": 0,
+        "occurrence": 432
+      },
+      {
+        "dof": 0,
+        "occurrence": 434
+      },
+      {
+        "dof": 0,
+        "occurrence": 436
+      },
+      {
+        "dof": 0,
+        "occurrence": 438
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      416
+    ],
+    "floating": [],
+    "joints": [
+      {
+        "a": 416,
+        "b": 438,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 479,
+        "name": "J_Skates_Fixed",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 416,
+        "b": 434,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            5.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 480,
+        "name": "J_PCB_Mounted",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 416,
+        "b": 436,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            -30.0,
+            10.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            -30.0,
+            10.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 481,
+        "name": "J_Battery_Bay",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 416,
+        "b": 418,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 482,
+        "name": "J_Shell_Fastened",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 418,
+        "b": 428,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            0.0,
+            8.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 483,
+        "name": "J_Diffusers_Seated",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 418,
+        "b": 420,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            18.5,
+            25.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            18.5,
+            25.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 484,
+        "name": "J_MainButtons",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 418,
+        "b": 422,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            -29.0,
+            5.0,
+            18.0
+          ],
+          "z": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            -29.0,
+            5.0,
+            18.0
+          ],
+          "z": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 485,
+        "name": "J_SideButtons_L",
+        "offset": 0.0,
+        "offset_axis_world": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 418,
+        "b": 424,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            29.0,
+            5.0,
+            18.0
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            29.0,
+            5.0,
+            18.0
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 486,
+        "name": "J_SideButtons_R",
+        "offset": 0.0,
+        "offset_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 418,
+        "b": 426,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            15.0,
+            34.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            15.0,
+            34.0
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 487,
+        "name": "J_DPI_Button",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 416,
+        "b": 432,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            41.0,
+            8.35
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            41.0,
+            8.35
+          ],
+          "z": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "id": 488,
+        "name": "J_ScrollCradle",
+        "offset": 0.0,
+        "offset_axis_world": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "rigid",
+        "values": [],
+        "visible": true
+      },
+      {
+        "a": 432,
+        "b": 430,
+        "flip": true,
+        "frame_a": {
+          "origin": [
+            0.0,
+            41.0,
+            18.8
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "frame_b": {
+          "origin": [
+            0.0,
+            41.0,
+            18.8
+          ],
+          "z": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 489,
+        "name": "J_ScrollWheel_Spin",
+        "offset": 0.0,
+        "offset_axis_world": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_xy": [
+          0.0,
+          0.0
+        ],
+        "suppressed": false,
+        "type": "revolute",
+        "values": [
+          {
+            "dynamics": null,
+            "limits": null,
+            "name": "angle",
+            "unit": "deg",
+            "value": 0.0
+          }
+        ],
+        "visible": true
+      }
+    ],
+    "links": [],
+    "origins": []
+  },
+  "timeline_count": 454,
+  "params_count": 84,
+  "timeline_errors": [],
+  "timeline_warnings": [],
+  "bilateral_symmetry_delta_mm": 6.135779955229737e-07
+}

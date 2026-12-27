@@ -80,7 +80,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??* Mouse_Custom:*_1x*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

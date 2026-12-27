@@ -1,0 +1,31 @@
+{
+  "command": [
+    "cmake",
+    "-S",
+    ".",
+    "-B",
+    "build/gate_reserved_usb_identity",
+    "-G",
+    "Ninja",
+    "-DPICO_SDK_PATH=E:\\Temp\\opencode\\v1-fw-deps\\pico-sdk",
+    "-DPICO_TOOLCHAIN_PATH=E:\\Temp\\opencode\\v1-fw-deps\\toolchain\\gcc-arm-none-eabi-10.3-2021.10",
+    "-DPICO_NO_PICOTOOL=ON",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DMOUSE_DEVELOPMENT_USB_IDS=OFF",
+    "-DMOUSE_USB_VID=",
+    "-DMOUSE_USB_PID=",
+    "-DMOUSE_ENABLE_PMW_PROBE=OFF",
+    "-DMOUSE_SENSOR_CIRCUIT_REVIEWED=OFF",
+    "-DMOUSE_EXTERNAL_SROM_HEADER=",
+    "-DMOUSE_WHEEL_TRANSITIONS=4",
+    "-DMOUSE_WHEEL_DIRECTION=1",
+    "-DMOUSE_USB_VID=0x0000",
+    "-DMOUSE_USB_PID=0x0001"
+  ],
+  "cwd": "E:\\Projects\\3d-mouse\\OpenSource-Mouse\\v1\\Electronics\\Firmware",
+  "exit": 1,
+  "expected_exit": 1,
+  "expected_diagnostic": "MOUSE_USB_VID is reserved/invalid",
+  "stdout": "-- The C compiler identification is GNU 10.3.1\n-- The CXX compiler identification is GNU 10.3.1\n-- The ASM compiler identification is GNU\n-- Found assembler: E:/Temp/opencode/v1-fw-deps/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc.exe\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: E:/Temp/opencode/v1-fw-deps/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc.exe - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: E:/Temp/opencode/v1-fw-deps/toolchain/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++.exe - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Configuring incomplete, errors occurred!\n",
+  "stderr": "PICO_SDK_PATH is E:/Temp/opencode/v1-fw-deps/pico-sdk\nTarget board (PICO_BOARD) is 'mouse_v1'.\nUsing board configuration from E:/Projects/3d-mouse/OpenSource-Mouse/v1/Electronics/Firmware/boards/mouse_v1.h\nDefaulting platform (PICO_PLATFORM) to 'rp2040' based on PICO_BOARD setting.\nDefaulting compiler (PICO_COMPILER) to 'pico_arm_cortex_m0plus_gcc' since not specified.\nConfiguring toolchain based on PICO_COMPILER 'pico_arm_cortex_m0plus_gcc'\nDefaulting PICO_GCC_TRIPLE to 'arm-none-eabi'\nCMake Error at CMakeLists.txt:46 (message):\n  MOUSE_USB_VID is reserved/invalid\n\n\n"
+}

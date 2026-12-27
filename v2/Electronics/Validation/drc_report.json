@@ -1,0 +1,2572 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T12:25:10",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-SBU1-PadA8))",
+            "items": [
+                {
+                    "description": "Pad A8 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 98.75,
+                        "y": 49.715
+                    },
+                    "uuid": "760b3e1e-9e0d-46c6-adfe-a1c6bc86fb00"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(J1-SBU2-PadB8))",
+            "items": [
+                {
+                    "description": "Pad B8 [<no net>] of J1 on F.Cu",
+                    "pos": {
+                        "x": 101.75,
+                        "y": 49.715
+                    },
+                    "uuid": "136e2628-f56e-437b-b8ec-763d835df1dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.29-Pad10))",
+            "items": [
+                {
+                    "description": "Pad 10 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 112.6,
+                        "y": 79.1
+                    },
+                    "uuid": "47e21b9b-6ebb-446b-a01c-5481fece8cb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.31-Pad12))",
+            "items": [
+                {
+                    "description": "Pad 12 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 111.8,
+                        "y": 79.1
+                    },
+                    "uuid": "96569a5c-1913-4d96-bc3c-d43f4526fa38"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.28-Pad13))",
+            "items": [
+                {
+                    "description": "Pad 13 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 80.0
+                    },
+                    "uuid": "7875c482-d5c7-4429-9d35-6ee91c281029"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.30-Pad14))",
+            "items": [
+                {
+                    "description": "Pad 14 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 79.1
+                    },
+                    "uuid": "03bcbce2-f2cf-4ea6-936d-4df48086578e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.04-Pad20))",
+            "items": [
+                {
+                    "description": "Pad 20 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 82.15
+                    },
+                    "uuid": "06efeeb3-1eb3-47d3-91c0-1d4e8fe38475"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.05-Pad21))",
+            "items": [
+                {
+                    "description": "Pad 21 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 82.55
+                    },
+                    "uuid": "6a726796-ef54-41a9-8b60-12d940218b67"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-DCCH-Pad31))",
+            "items": [
+                {
+                    "description": "Pad 31 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 86.95
+                    },
+                    "uuid": "597b40cc-381e-489f-ba07-80f4c14ca52e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.19-Pad42))",
+            "items": [
+                {
+                    "description": "Pad 42 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 112.2,
+                        "y": 87.5
+                    },
+                    "uuid": "e1c1f5c4-e1d7-43b8-a73b-37494998f990"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.00-Pad47))",
+            "items": [
+                {
+                    "description": "Pad 47 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 87.5
+                    },
+                    "uuid": "4815f113-755e-417e-a59f-1525b598d541"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.09-Pad52))",
+            "items": [
+                {
+                    "description": "Pad 52 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 87.5
+                    },
+                    "uuid": "9850ac4d-5cef-4c36-8d35-82609cd1d806"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P0.10-Pad54))",
+            "items": [
+                {
+                    "description": "Pad 54 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 87.5
+                    },
+                    "uuid": "48ca200a-af0f-4f28-b650-4b9cea5cea9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.04-Pad56))",
+            "items": [
+                {
+                    "description": "Pad 56 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 81.75
+                    },
+                    "uuid": "cda55834-97fc-4355-a1dc-10ece85cad2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.06-Pad57))",
+            "items": [
+                {
+                    "description": "Pad 57 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 82.55
+                    },
+                    "uuid": "363c14dc-a64a-4baf-b459-5d1e256ae42f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.07-Pad58))",
+            "items": [
+                {
+                    "description": "Pad 58 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 83.35
+                    },
+                    "uuid": "c1a448dc-1cdf-4fb8-af15-902355a2e333"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.05-Pad59))",
+            "items": [
+                {
+                    "description": "Pad 59 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 84.15
+                    },
+                    "uuid": "3e9a8a0f-7911-4b9a-984f-0931320f964b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U1-P1.03-Pad60))",
+            "items": [
+                {
+                    "description": "Pad 60 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 84.95
+                    },
+                    "uuid": "4b97ef09-27a5-42cd-b7b9-63008a0a0f03"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC1-Pad1))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [<no net>] of U5",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 93.77
+                    },
+                    "uuid": "5515aaa3-5f61-4b74-b0c8-ffbd3848a209"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC2-Pad2))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [<no net>] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 95.55
+                    },
+                    "uuid": "883bf534-e3af-4dbc-a5c0-4dfb05110567"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC6-Pad6))",
+            "items": [
+                {
+                    "description": "PTH pad 6 [<no net>] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 102.67
+                    },
+                    "uuid": "36648d4d-a25f-4760-90e5-2edefa55fe66"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC14-Pad14))",
+            "items": [
+                {
+                    "description": "PTH pad 14 [<no net>] of U5",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 97.33
+                    },
+                    "uuid": "1dcb7d30-40c1-40a0-ad08-ff0068e8650f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U5-NC16-Pad16))",
+            "items": [
+                {
+                    "description": "PTH pad 16 [<no net>] of U5",
+                    "pos": {
+                        "x": 109.1,
+                        "y": 93.77
+                    },
+                    "uuid": "30567731-9df0-4198-9b3a-edbdb988548c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW1-NC-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of SW1",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 52.92
+                    },
+                    "uuid": "8b878547-d518-4a50-a798-50feb6a98819"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW2-NC-Pad3))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [<no net>] of SW2",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 52.92
+                    },
+                    "uuid": "33978694-0cc8-4df3-99f9-230a3cbc6fb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(SW_MODE-Pad2))",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] of SW_MODE on F.Cu",
+                    "pos": {
+                        "x": 88.5,
+                        "y": 112.82
+                    },
+                    "uuid": "e0326d4e-596b-49b1-bb57-76ea85512c58"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad19))",
+            "items": [
+                {
+                    "description": "Pad 19 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 105.1
+                    },
+                    "uuid": "43c8be70-9752-4528-9b3e-3c31113eeede"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad20))",
+            "items": [
+                {
+                    "description": "Pad 20 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 104.7
+                    },
+                    "uuid": "37f47e1f-25e1-4b60-ad31-73ea7ad383db"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad21))",
+            "items": [
+                {
+                    "description": "Pad 21 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 104.3
+                    },
+                    "uuid": "885d83c2-54db-4eda-ac33-8c3936177fa9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad22))",
+            "items": [
+                {
+                    "description": "Pad 22 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 103.9
+                    },
+                    "uuid": "dad9412f-6452-4400-b1aa-6d2e4c9e3732"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad23))",
+            "items": [
+                {
+                    "description": "Pad 23 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 103.5
+                    },
+                    "uuid": "f1d43451-9709-41cc-b633-28036878e55c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U6-NC-Pad24))",
+            "items": [
+                {
+                    "description": "Pad 24 [<no net>] of U6 on F.Cu",
+                    "pos": {
+                        "x": 88.7875,
+                        "y": 103.1
+                    },
+                    "uuid": "82e6325e-0cc5-4f85-8e1c-5197aea8a4b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U2-ITERM-Pad15))",
+            "items": [
+                {
+                    "description": "Pad 15 [<no net>] of U2 on F.Cu",
+                    "pos": {
+                        "x": 86.55,
+                        "y": 70.5625
+                    },
+                    "uuid": "fd7b905b-b4e9-4044-aad9-bad187422ee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad missing net given by schematic (unconnected-(U4-NC-Pad4))",
+            "items": [
+                {
+                    "description": "Pad 4 [<no net>] of U4 on F.Cu",
+                    "pos": {
+                        "x": 87.9375,
+                        "y": 88.95
+                    },
+                    "uuid": "f06e8bed-6703-4e60-8fdc-250559aed2e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "mouse_v2_electronics.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 118.0
+                    },
+                    "uuid": "ae04ac2c-6836-47c7-adf4-9ab8a7ddb992"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 118.0
+                    },
+                    "uuid": "2d8b72d0-39bb-414b-b24b-a3e93bd87b69"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [VDD1V9_SENS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.4905,
+                        "y": 92.2682
+                    },
+                    "uuid": "c19d8ea6-10ea-4bc6-9a9b-e8df7c22a059"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT3] on In2.Cu, length 0,1414 mm",
+                    "pos": {
+                        "x": 82.6,
+                        "y": 99.5
+                    },
+                    "uuid": "80d44933-0edc-401d-9bc8-10b219362148"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT4] on F.Cu, length 2,0365 mm",
+                    "pos": {
+                        "x": 80.5,
+                        "y": 100.72
+                    },
+                    "uuid": "a462874d-42d0-40b9-8204-8709940182ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT4] on B.Cu, length 0,0900 mm",
+                    "pos": {
+                        "x": 86.23,
+                        "y": 106.2
+                    },
+                    "uuid": "911cb8ec-4f5f-41d4-8082-be8aca71fc07"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ENC_B] on F.Cu, length 0,8529 mm",
+                    "pos": {
+                        "x": 109.1461,
+                        "y": 83.327
+                    },
+                    "uuid": "2044295e-af73-429f-857e-fcfbfaabbd35"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [ENC_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.999,
+                        "y": 83.327
+                    },
+                    "uuid": "566cc1a5-cfe8-4ecc-9598-9119f238f773"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT16] on B.Cu, length 1,4386 mm",
+                    "pos": {
+                        "x": 116.1214,
+                        "y": 109.2866
+                    },
+                    "uuid": "ec539858-e29e-4460-8e0d-272e0e5252cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.8,
+                        "y": 108.1
+                    },
+                    "uuid": "f65df904-afed-4585-9967-22b94798e9fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.5696,
+                        "y": 68.415
+                    },
+                    "uuid": "b991943b-662d-4447-9fba-e687f8f9f2dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.844,
+                        "y": 67.7931
+                    },
+                    "uuid": "de487083-3a03-4e09-a8f6-39a438321e1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.6,
+                        "y": 108.1
+                    },
+                    "uuid": "f2c81d48-fa7a-4bca-91bb-05c15b98bca8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT0] on F.Cu, length 0,1500 mm",
+                    "pos": {
+                        "x": 83.8,
+                        "y": 99.45
+                    },
+                    "uuid": "cbf41429-730f-4e1a-aae4-0a5d9efa59f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT1] on F.Cu, length 0,7071 mm",
+                    "pos": {
+                        "x": 81.2,
+                        "y": 102.0
+                    },
+                    "uuid": "2e521a2a-5371-46d7-9ad1-f5f2c3f2aab1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT1] on In2.Cu, length 2,5456 mm",
+                    "pos": {
+                        "x": 80.2,
+                        "y": 76.9
+                    },
+                    "uuid": "f741a9ba-8678-46c8-8a49-b1d9b381f9c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT2] on F.Cu, length 3,3941 mm",
+                    "pos": {
+                        "x": 80.95,
+                        "y": 84.6
+                    },
+                    "uuid": "d391bdd9-3dd4-4e86-82d3-3b6f3a0d7a2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.4,
+                        "y": 102.45
+                    },
+                    "uuid": "28c1ddd0-8db4-4ef5-94aa-719e94f85446"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT6] on F.Cu, length 0,0000 mm",
+                    "pos": {
+                        "x": 80.65,
+                        "y": 99.05
+                    },
+                    "uuid": "fe60dfcc-672f-4170-993e-72bbd3353d17"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.65,
+                        "y": 106.8
+                    },
+                    "uuid": "c4b0ed63-faef-4475-9a5c-eb32198d0da3"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT7] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 81.85,
+                        "y": 99.45
+                    },
+                    "uuid": "6e59cece-ae51-4b89-9b0f-080410aecb96"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.4,
+                        "y": 107.3
+                    },
+                    "uuid": "c8a03da6-b359-4cf5-a45f-f0183bfa050f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT8] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 99.45
+                    },
+                    "uuid": "51c2586c-65ed-456a-9699-3e57213a5136"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT13] on B.Cu, length 2,1779 mm",
+                    "pos": {
+                        "x": 90.94,
+                        "y": 111.3
+                    },
+                    "uuid": "a711ba14-1ddb-4a66-b271-bb2968eaafe2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.8013,
+                        "y": 103.1081
+                    },
+                    "uuid": "14649be7-b1e9-446a-a098-2f4bc7968d32"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.8,
+                        "y": 108.85
+                    },
+                    "uuid": "9b578306-1b31-4df9-9f98-61abd16543d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [I2C_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.6,
+                        "y": 101.7
+                    },
+                    "uuid": "ea371043-19ce-4a86-bc3d-bc522b734b7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [VBUS] on F.Cu, length 1,2752 mm",
+                    "pos": {
+                        "x": 106.054,
+                        "y": 89.04
+                    },
+                    "uuid": "3ad853d8-13f8-4716-8ae8-b66f2133b081"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1,2752 mm",
+                    "pos": {
+                        "x": 106.054,
+                        "y": 89.04
+                    },
+                    "uuid": "71a0b8bf-cd61-4c2f-b9d3-6bef0c06c1fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [CHARGE_ARM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.054,
+                        "y": 71.9365
+                    },
+                    "uuid": "6854f172-1406-4b02-8e1a-989cc02caa4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [MODE_BLE_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.7,
+                        "y": 96.0
+                    },
+                    "uuid": "ae443ed6-f77e-4f76-9664-a7702ab970d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [MODE_BLE_N] on In2.Cu, length 0,1000 mm",
+                    "pos": {
+                        "x": 92.9,
+                        "y": 111.0
+                    },
+                    "uuid": "646b9cde-e30a-4584-a89c-3a38174b4758"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CHARGER_EN2] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 105.85,
+                        "y": 83.4
+                    },
+                    "uuid": "2c7bedcb-e96f-4a4f-9529-b0d4633f70fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [CHG_TS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.221,
+                        "y": 73.9051
+                    },
+                    "uuid": "984d6d96-7a3d-4228-aa31-209fbc2735ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [CHARGER_CHG_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.443,
+                        "y": 76.6703
+                    },
+                    "uuid": "2b0adc26-53d3-47c4-b76c-cc7c91d77537"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VDD1V9_SENS] on F.Cu, length 2,1067 mm",
+                    "pos": {
+                        "x": 92.3838,
+                        "y": 92.2682
+                    },
+                    "uuid": "b861f0b0-e86c-44a6-b4b0-6ed73d630338"
+                },
+                {
+                    "description": "Via [VDD1V9_SENS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 92.25
+                    },
+                    "uuid": "1601cb32-593e-4f54-8c06-340f335a1fd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VDD1V9_SENS] on F.Cu, length 1,7471 mm",
+                    "pos": {
+                        "x": 91.1484,
+                        "y": 93.5036
+                    },
+                    "uuid": "bc521ae2-7d0b-4b91-a438-67e4ce61eac2"
+                },
+                {
+                    "description": "Via [VDD1V9_SENS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 92.25
+                    },
+                    "uuid": "1601cb32-593e-4f54-8c06-340f335a1fd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VDD1V9_SENS] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 100.8
+                    },
+                    "uuid": "08f529c5-13be-43ad-905d-0f9e3c0416ee"
+                },
+                {
+                    "description": "Via [VDD1V9_SENS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.8,
+                        "y": 100.875
+                    },
+                    "uuid": "2e6d9baa-a52e-4230-818c-73af681d2cd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VDD3V3] on In2.Cu, length 0,9899 mm",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 100.47
+                    },
+                    "uuid": "bbcc57b8-95e1-427e-8a95-790fce9a5b30"
+                },
+                {
+                    "description": "Via [VDD3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.45,
+                        "y": 100.51
+                    },
+                    "uuid": "68b1ec72-2f22-4d4e-8815-d8f77242afea"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT4] on In2.Cu, length 0,0500 mm",
+                    "pos": {
+                        "x": 80.47,
+                        "y": 100.71
+                    },
+                    "uuid": "5716aa94-935d-4dae-9dd6-d09fa298c606"
+                },
+                {
+                    "description": "Via [RGB_OUT4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.5,
+                        "y": 100.7
+                    },
+                    "uuid": "d9b2bcc0-c6cc-4ecb-be50-cb8c84fe9d74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT4] on In2.Cu, length 0,1273 mm",
+                    "pos": {
+                        "x": 80.56,
+                        "y": 100.98
+                    },
+                    "uuid": "cafdcf87-eac1-43a8-aea5-109c2243bcb1"
+                },
+                {
+                    "description": "Via [RGB_OUT4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.5,
+                        "y": 100.7
+                    },
+                    "uuid": "d9b2bcc0-c6cc-4ecb-be50-cb8c84fe9d74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT4] on In2.Cu, length 0,1800 mm",
+                    "pos": {
+                        "x": 80.47,
+                        "y": 100.89
+                    },
+                    "uuid": "d0532f77-5398-4e2a-8762-b8622612e89f"
+                },
+                {
+                    "description": "Via [RGB_OUT4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.5,
+                        "y": 100.7
+                    },
+                    "uuid": "d9b2bcc0-c6cc-4ecb-be50-cb8c84fe9d74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MAIN_LEFT] on F.Cu, length 1,5100 mm",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 58.48
+                    },
+                    "uuid": "21e5cbb6-4fcb-4047-83fe-61a219dffd64"
+                },
+                {
+                    "description": "Via [BTN_MAIN_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 58.5
+                    },
+                    "uuid": "f7a9e96f-50c0-4ab5-8598-3b50f796fb83"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MAIN_LEFT] on F.Cu, length 0,1513 mm",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 58.48
+                    },
+                    "uuid": "a87bc5c5-6de1-48f0-8e85-03480ddb2bb6"
+                },
+                {
+                    "description": "Via [BTN_MAIN_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 58.5
+                    },
+                    "uuid": "f7a9e96f-50c0-4ab5-8598-3b50f796fb83"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MAIN_LEFT] on F.Cu, length 0,1500 mm",
+                    "pos": {
+                        "x": 90.85,
+                        "y": 58.5
+                    },
+                    "uuid": "c113353a-2a95-4a6b-85c6-3762c16a6ab3"
+                },
+                {
+                    "description": "Via [BTN_MAIN_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 58.5
+                    },
+                    "uuid": "f7a9e96f-50c0-4ab5-8598-3b50f796fb83"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MAIN_LEFT] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 108.55,
+                        "y": 84.9
+                    },
+                    "uuid": "b459bde9-3713-4764-b8dc-3698b78d0810"
+                },
+                {
+                    "description": "Via [BTN_MAIN_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 84.95
+                    },
+                    "uuid": "75b4ec39-58d6-4108-bf47-d0459bc6c2a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MAIN_LEFT] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 84.75
+                    },
+                    "uuid": "f9daffad-02df-407b-a9eb-e296a40df7ec"
+                },
+                {
+                    "description": "Via [BTN_MAIN_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 84.95
+                    },
+                    "uuid": "75b4ec39-58d6-4108-bf47-d0459bc6c2a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [ENC_B] on F.Cu, length 0,4652 mm",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 83.35
+                    },
+                    "uuid": "cdce70a4-22b7-44ad-86ef-85c46488a52a"
+                },
+                {
+                    "description": "Via [ENC_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.55,
+                        "y": 83.4
+                    },
+                    "uuid": "ca8fbbcf-4545-42f8-8896-c80a3f139a7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [ENC_B] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 66.75
+                    },
+                    "uuid": "46af004a-04e3-42b4-bb87-853248522304"
+                },
+                {
+                    "description": "Via [ENC_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 66.7249
+                    },
+                    "uuid": "a66c8ca1-17c6-4095-a147-86eb2affdc5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on F.Cu, length 0,4114 mm",
+                    "pos": {
+                        "x": 115.2384,
+                        "y": 109.9538
+                    },
+                    "uuid": "5dfa566a-f012-4d75-8dbe-17e839b37c29"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 109.95
+                    },
+                    "uuid": "a4ae6654-bec8-41e7-bfdb-a33151e39c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on F.Cu, length 0,4114 mm",
+                    "pos": {
+                        "x": 114.827,
+                        "y": 109.9538
+                    },
+                    "uuid": "ffdfc256-7d31-4b31-91a4-6d87a3167782"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 109.95
+                    },
+                    "uuid": "a4ae6654-bec8-41e7-bfdb-a33151e39c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on B.Cu, length 0,4114 mm",
+                    "pos": {
+                        "x": 114.827,
+                        "y": 109.9538
+                    },
+                    "uuid": "3043384c-7cfe-46c0-91c9-f9dc8585fcc6"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 109.95
+                    },
+                    "uuid": "a4ae6654-bec8-41e7-bfdb-a33151e39c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on B.Cu, length 0,4114 mm",
+                    "pos": {
+                        "x": 115.2384,
+                        "y": 109.9538
+                    },
+                    "uuid": "eaa8b4fc-12de-496e-a379-a058631acda1"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 109.95
+                    },
+                    "uuid": "a4ae6654-bec8-41e7-bfdb-a33151e39c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on In2.Cu, length 0,1500 mm",
+                    "pos": {
+                        "x": 114.55,
+                        "y": 109.8
+                    },
+                    "uuid": "196a8f6f-f810-4b1e-84a3-5f7162b3dd4a"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.827,
+                        "y": 109.9538
+                    },
+                    "uuid": "e60f8dc8-727f-4352-9287-2f04fc4cbe4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on In2.Cu, length 0,1500 mm",
+                    "pos": {
+                        "x": 114.85,
+                        "y": 109.8
+                    },
+                    "uuid": "5f594d68-d298-417f-b393-47cfa79bf8a8"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.827,
+                        "y": 109.9538
+                    },
+                    "uuid": "e60f8dc8-727f-4352-9287-2f04fc4cbe4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT17] on In2.Cu, length 0,1500 mm",
+                    "pos": {
+                        "x": 114.7,
+                        "y": 109.8
+                    },
+                    "uuid": "71424416-6151-41a1-8a58-82bb2579441c"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.827,
+                        "y": 109.9538
+                    },
+                    "uuid": "e60f8dc8-727f-4352-9287-2f04fc4cbe4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BTN_MIDDLE] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 101.05,
+                        "y": 67.05
+                    },
+                    "uuid": "d2c1ac00-36fc-497e-a8b1-df06a759d8f6"
+                },
+                {
+                    "description": "Via [BTN_MIDDLE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 67.0
+                    },
+                    "uuid": "11cfa46c-9848-475b-81e8-3ff173354e9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BAT_DIV_G] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 116.1
+                    },
+                    "uuid": "666b5a5e-8e3c-48c8-9ea4-5fedc2ab2345"
+                },
+                {
+                    "description": "Via [BAT_DIV_G] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.5625,
+                        "y": 116.04
+                    },
+                    "uuid": "74e32c44-bebf-41e7-99b5-ab18d2be9fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [BAT_DIV_G] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 103.45,
+                        "y": 115.95
+                    },
+                    "uuid": "a308f737-e37f-4663-bf2a-f5f7a070591b"
+                },
+                {
+                    "description": "Via [BAT_DIV_G] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.5625,
+                        "y": 116.04
+                    },
+                    "uuid": "74e32c44-bebf-41e7-99b5-ab18d2be9fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT11] on F.Cu, length 1,2281 mm",
+                    "pos": {
+                        "x": 108.844,
+                        "y": 67.7931
+                    },
+                    "uuid": "10786821-9cef-4c94-961e-8df9fd477c85"
+                },
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.07,
+                        "y": 67.79
+                    },
+                    "uuid": "35ae44f9-4cbb-4770-9428-9ce7cb364fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT11] on F.Cu, length 0,8880 mm",
+                    "pos": {
+                        "x": 110.0721,
+                        "y": 67.7931
+                    },
+                    "uuid": "8fdef218-fc6c-4b5f-8d30-d3562397ea56"
+                },
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.07,
+                        "y": 67.79
+                    },
+                    "uuid": "35ae44f9-4cbb-4770-9428-9ce7cb364fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT11] on F.Cu, length 1,2281 mm",
+                    "pos": {
+                        "x": 108.844,
+                        "y": 67.7931
+                    },
+                    "uuid": "a5ca4f0e-d751-4a26-b30e-e1f71213167a"
+                },
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.07,
+                        "y": 67.79
+                    },
+                    "uuid": "35ae44f9-4cbb-4770-9428-9ce7cb364fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT11] on F.Cu, length 1,2281 mm",
+                    "pos": {
+                        "x": 110.0721,
+                        "y": 67.7931
+                    },
+                    "uuid": "bdb9d9fd-1bfb-40d0-8a77-9f5cbf3937d2"
+                },
+                {
+                    "description": "Via [RGB_OUT11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.07,
+                        "y": 67.79
+                    },
+                    "uuid": "35ae44f9-4cbb-4770-9428-9ce7cb364fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [ENC_A] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 82.8
+                    },
+                    "uuid": "8eef3042-3af6-403c-8485-c9aac4eaf167"
+                },
+                {
+                    "description": "Via [ENC_A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 82.95
+                    },
+                    "uuid": "56bf4f72-04e6-4eaf-a563-5abb73565f37"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [ENC_A] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 107.65,
+                        "y": 82.95
+                    },
+                    "uuid": "c92670f3-0720-4c2c-9a41-89638f06a167"
+                },
+                {
+                    "description": "Via [ENC_A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 82.95
+                    },
+                    "uuid": "56bf4f72-04e6-4eaf-a563-5abb73565f37"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT2] on F.Cu, length 0,6364 mm",
+                    "pos": {
+                        "x": 80.35,
+                        "y": 103.5
+                    },
+                    "uuid": "f3d45b51-cace-42bb-a396-c1a43c67ab5c"
+                },
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.3,
+                        "y": 103.6
+                    },
+                    "uuid": "300140a8-a49a-40bb-ab65-90e76b4cab1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT2] on B.Cu, length 0,1000 mm",
+                    "pos": {
+                        "x": 80.3,
+                        "y": 103.6
+                    },
+                    "uuid": "0decd254-1373-4b28-8aa9-b0bfe26bec5b"
+                },
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.35,
+                        "y": 103.5
+                    },
+                    "uuid": "09132c91-ac79-4e7e-864f-00a3eb1faac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT2] on B.Cu, length 0,1414 mm",
+                    "pos": {
+                        "x": 80.3,
+                        "y": 103.7
+                    },
+                    "uuid": "0fecf62b-3b2f-4129-81ba-1ec5c29cc720"
+                },
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.35,
+                        "y": 103.5
+                    },
+                    "uuid": "09132c91-ac79-4e7e-864f-00a3eb1faac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT6] on B.Cu, length 1,0182 mm",
+                    "pos": {
+                        "x": 80.94,
+                        "y": 99.5
+                    },
+                    "uuid": "adc840ef-657f-4647-916c-97ecc67984f9"
+                },
+                {
+                    "description": "Via [RGB_OUT6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.64,
+                        "y": 100.27
+                    },
+                    "uuid": "62431213-963e-47fe-904c-bc1ec1beaccd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT6] on In2.Cu, length 0,1273 mm",
+                    "pos": {
+                        "x": 81.55,
+                        "y": 100.36
+                    },
+                    "uuid": "f5fb8d00-76f9-40c3-b047-31db6f9b0924"
+                },
+                {
+                    "description": "Via [RGB_OUT6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.66,
+                        "y": 100.22
+                    },
+                    "uuid": "5835fe84-c506-4de3-b78a-04da9a3a8c10"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT6] on In2.Cu, length 1,6200 mm",
+                    "pos": {
+                        "x": 81.55,
+                        "y": 101.98
+                    },
+                    "uuid": "fd0da1e4-4658-43e4-9660-f4ba38575264"
+                },
+                {
+                    "description": "Via [RGB_OUT6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.66,
+                        "y": 100.22
+                    },
+                    "uuid": "5835fe84-c506-4de3-b78a-04da9a3a8c10"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT13] on F.Cu, length 0,0141 mm",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.25
+                    },
+                    "uuid": "6cd08de1-54cf-4836-a488-2fbbf0ad5c80"
+                },
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.34
+                    },
+                    "uuid": "408fe34d-2439-48ed-ab7c-52dd44e9bec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT13] on F.Cu, length 1,5300 mm",
+                    "pos": {
+                        "x": 87.47,
+                        "y": 110.26
+                    },
+                    "uuid": "72ef2489-f4b9-466f-af40-8828ec55197f"
+                },
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.34
+                    },
+                    "uuid": "408fe34d-2439-48ed-ab7c-52dd44e9bec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT13] on In2.Cu, length 0,2700 mm",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.07
+                    },
+                    "uuid": "21477796-1e7b-4f08-83a6-e1891cdd4d84"
+                },
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.25
+                    },
+                    "uuid": "4842aa7a-5399-4605-8c90-1cc40105b46b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RGB_OUT13] on In2.Cu, length 0,1273 mm",
+                    "pos": {
+                        "x": 87.39,
+                        "y": 109.98
+                    },
+                    "uuid": "9e0cd689-725a-472a-9727-7efdeb1bb829"
+                },
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.25
+                    },
+                    "uuid": "4842aa7a-5399-4605-8c90-1cc40105b46b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 87.6
+                    },
+                    "uuid": "50da308a-26d1-4b6b-822a-ffc86442c2ec"
+                },
+                {
+                    "description": "Via [I2C_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 87.5
+                    },
+                    "uuid": "e793702b-0b85-4d9e-b559-c485a82933eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 115.45,
+                        "y": 87.45
+                    },
+                    "uuid": "917280be-3c3a-4b15-b462-b7d4f0596063"
+                },
+                {
+                    "description": "Via [I2C_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 87.5
+                    },
+                    "uuid": "e793702b-0b85-4d9e-b559-c485a82933eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGE_ARM] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 84.4,
+                        "y": 68.55
+                    },
+                    "uuid": "3c572265-f455-410f-b747-04ec2754f683"
+                },
+                {
+                    "description": "Via [CHARGE_ARM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.565,
+                        "y": 68.4375
+                    },
+                    "uuid": "ee24d5cb-4036-457a-be1f-c5cdb16cdae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGE_ARM] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 84.55,
+                        "y": 68.4
+                    },
+                    "uuid": "e2a5fcb8-44aa-4972-88a3-cf99684d34ba"
+                },
+                {
+                    "description": "Via [CHARGE_ARM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.565,
+                        "y": 68.4375
+                    },
+                    "uuid": "ee24d5cb-4036-457a-be1f-c5cdb16cdae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [SWDIO] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 99.4,
+                        "y": 115.65
+                    },
+                    "uuid": "82c043d7-b939-4c6c-876c-5e1d7383f2cc"
+                },
+                {
+                    "description": "Via [SWDIO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.365,
+                        "y": 115.6
+                    },
+                    "uuid": "8ca193d5-3852-4cff-a210-7b54be6efaaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGER_EN2] on F.Cu, length 0,0990 mm",
+                    "pos": {
+                        "x": 108.4371,
+                        "y": 84.0375
+                    },
+                    "uuid": "682560e8-a61b-44fd-83ef-d068cb872849"
+                },
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.33,
+                        "y": 84.04
+                    },
+                    "uuid": "5e25dea2-c99c-48ba-867c-bee58e852c70"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGER_EN2] on F.Cu, length 0,0700 mm",
+                    "pos": {
+                        "x": 108.5071,
+                        "y": 84.1075
+                    },
+                    "uuid": "a3e43014-8c82-40bc-84bf-d649d58b0845"
+                },
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.33,
+                        "y": 84.04
+                    },
+                    "uuid": "5e25dea2-c99c-48ba-867c-bee58e852c70"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGER_EN2] on F.Cu, length 0,0284 mm",
+                    "pos": {
+                        "x": 108.5071,
+                        "y": 84.1775
+                    },
+                    "uuid": "d295a6b7-c31e-48f5-a60a-c3be22bd73f1"
+                },
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.33,
+                        "y": 84.04
+                    },
+                    "uuid": "5e25dea2-c99c-48ba-867c-bee58e852c70"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHARGER_EN2] on In2.Cu, length 0,2263 mm",
+                    "pos": {
+                        "x": 108.17,
+                        "y": 83.88
+                    },
+                    "uuid": "92d3196b-c652-4174-af09-09ecdf2703a6"
+                },
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.4371,
+                        "y": 84.0375
+                    },
+                    "uuid": "7935dbbe-3f6f-4734-af09-32c66b41df1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHG_TS] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 112.6,
+                        "y": 92.7
+                    },
+                    "uuid": "e3427a8b-8199-4e96-81e2-dd7bfb5c05fe"
+                },
+                {
+                    "description": "Via [CHG_TS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.65,
+                        "y": 92.65
+                    },
+                    "uuid": "f6eef445-42b8-4051-87fe-979620a4094d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [CHG_TS] on B.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 92.55
+                    },
+                    "uuid": "ea9a4728-de8f-4868-b1af-3002c5402eb5"
+                },
+                {
+                    "description": "Via [CHG_TS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.65,
+                        "y": 92.65
+                    },
+                    "uuid": "f6eef445-42b8-4051-87fe-979620a4094d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [RESET_N] on In2.Cu, length 0,2121 mm",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 87.45
+                    },
+                    "uuid": "7698b63b-46aa-4a90-87f5-49944c023e2b"
+                },
+                {
+                    "description": "Via [RESET_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 87.5
+                    },
+                    "uuid": "a89f4f95-21e2-40c8-b2b4-3db3ea7752ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [VDD3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 100.47
+                    },
+                    "uuid": "3361d3b2-5a71-4a98-bd79-8a946585065f"
+                },
+                {
+                    "description": "Via [VDD3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.45,
+                        "y": 100.51
+                    },
+                    "uuid": "68b1ec72-2f22-4d4e-8815-d8f77242afea"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,1292 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.322942,
+                        "y": 106.729049
+                    },
+                    "uuid": "115c4bc2-6983-47c8-90c2-7aaca4c6a616"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 106.23
+                    },
+                    "uuid": "13a26995-36c3-4edb-b2dd-a0872738999d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,1410 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.7647,
+                        "y": 98.245263
+                    },
+                    "uuid": "af7e4062-cb64-4628-8d80-5ab7669b86de"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.998,
+                        "y": 98.494
+                    },
+                    "uuid": "d0dedbb0-1c4d-4ab8-9de8-f279db95dbf9"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0648 mm)",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.6,
+                        "y": 105.31
+                    },
+                    "uuid": "1c098492-6eac-414f-a13a-d87a0cd3bdde"
+                },
+                {
+                    "description": "Via [RGB_OUT17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.65,
+                        "y": 105.05
+                    },
+                    "uuid": "338eddc7-e83c-48ba-90bc-42610ad8f4ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0518 mm)",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.42,
+                        "y": 102.5
+                    },
+                    "uuid": "6228df6a-cf6f-4971-b09e-1e767ea84db4"
+                },
+                {
+                    "description": "Via [RGB_OUT0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.45,
+                        "y": 102.25
+                    },
+                    "uuid": "bedbc9d3-62cf-4259-a886-9abd79b9614e"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.35,
+                        "y": 103.5
+                    },
+                    "uuid": "09132c91-ac79-4e7e-864f-00a3eb1faac0"
+                },
+                {
+                    "description": "Via [RGB_OUT2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.3,
+                        "y": 103.6
+                    },
+                    "uuid": "300140a8-a49a-40bb-ab65-90e76b4cab1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.66,
+                        "y": 100.22
+                    },
+                    "uuid": "5835fe84-c506-4de3-b78a-04da9a3a8c10"
+                },
+                {
+                    "description": "Via [RGB_OUT6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.64,
+                        "y": 100.27
+                    },
+                    "uuid": "62431213-963e-47fe-904c-bc1ec1beaccd"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.34
+                    },
+                    "uuid": "408fe34d-2439-48ed-ab7c-52dd44e9bec9"
+                },
+                {
+                    "description": "Via [RGB_OUT13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.48,
+                        "y": 110.25
+                    },
+                    "uuid": "4842aa7a-5399-4605-8c90-1cc40105b46b"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,1431 mm)",
+            "items": [
+                {
+                    "description": "Via [I2C_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.99,
+                        "y": 101.243
+                    },
+                    "uuid": "14b2f091-a3ac-4886-9ca1-f64a2178c303"
+                },
+                {
+                    "description": "Via [I2C_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 100.9
+                    },
+                    "uuid": "26a17c50-c1e7-4246-bbd5-02f16b74fb8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,1041 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 70.2
+                    },
+                    "uuid": "38462b0c-4bb0-401c-b764-19a3eb093eb2"
+                },
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.95,
+                        "y": 70.5
+                    },
+                    "uuid": "8cfc99e6-8d66-423c-8765-8237b9e57f78"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [MODE_BLE_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.98,
+                        "y": 111.36
+                    },
+                    "uuid": "1e1917c8-4252-4e10-9757-6d02b539c8f7"
+                },
+                {
+                    "description": "Via [MODE_BLE_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 111.3
+                    },
+                    "uuid": "87e8d91e-de29-4aa0-a41a-84447c8587b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.33,
+                        "y": 84.04
+                    },
+                    "uuid": "5e25dea2-c99c-48ba-867c-bee58e852c70"
+                },
+                {
+                    "description": "Via [CHARGER_EN2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.4371,
+                        "y": 84.0375
+                    },
+                    "uuid": "7935dbbe-3f6f-4734-af09-32c66b41df1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0,2000 mm; actual 0,1292 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.322942,
+                        "y": 106.729049
+                    },
+                    "uuid": "115c4bc2-6983-47c8-90c2-7aaca4c6a616"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U5",
+                    "pos": {
+                        "x": 90.9,
+                        "y": 106.23
+                    },
+                    "uuid": "13a26995-36c3-4edb-b2dd-a0872738999d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Footprint 'Raytac_MDBT50Q' does not match copy in library 'RF_Module'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 114.75,
+                        "y": 83.75
+                    },
+                    "uuid": "83c5d5f7-fba3-47d8-ada2-05f487be39c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 45.67
+                    },
+                    "uuid": "cc5ad9cb-2970-493e-a489-4d13ef2d54f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}
